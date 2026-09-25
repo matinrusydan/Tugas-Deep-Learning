@@ -36,16 +36,22 @@ ke dalam **43 kelas** menggunakan dataset **GTSRB**. Fokus pengerjaan adalah tah
 
 ```
 TUGAS Deep Learning/
-├── data/            # Dataset GTSRB (tidak di-commit)
-├── models/          # Bobot model tersimpan (.pth)
-├── notebooks/       # Notebook eksperimen (.ipynb)
-├── outputs/         # Plot, metrik, dan laporan hasil
-├── paper/           # Draft paper format IEEE
-├── src/             # Utilitas / skrip pendukung
-├── requirements.txt # Dependensi Python
+├── data/                     # Dataset GTSRB (tidak di-commit)
+├── models/                   # Bobot model tersimpan (.pth, tidak di-commit)
+├── notebooks/
+│   └── gtsrb_classification.ipynb   # Notebook utama (EDA → modelling → evaluasi)
+├── outputs/                  # Plot, metrik, laporan hasil (tidak di-commit)
+├── paper/                    # Draft paper format IEEE
+├── src/
+│   └── gtsrb_dataset.py      # Modul Dataset, transform, model, training utils
+├── requirements.txt
 ├── .gitignore
 └── README.md
 ```
+
+> **Catatan:** Dataset, modul Python, dan fungsi training diletakkan di `src/gtsrb_dataset.py`
+> (bukan di dalam notebook) agar `DataLoader(num_workers>1)` dapat bekerja di Windows + Jupyter.
+> Worker multiprocessing perlu mengimpor kelas `Dataset` dari sebuah modul, bukan dari `__main__`.
 
 ## 4. Environment
 
@@ -67,27 +73,40 @@ pip install -r requirements.txt
 python -c "import torch; print(torch.cuda.is_available())"
 ```
 
-## 5. Rencana Eksperimen
+## 5. Alur Eksperimen
 
-1. **EDA** — distribusi kelas, contoh citra, analisis ukuran gambar
-2. **Preprocessing** — resize, normalisasi, stratified train/val/test split
-3. **Augmentasi** — random crop, rotation, color jitter, horizontal flip
+1. **EDA** — distribusi kelas, contoh citra, analisis ukuran gambar & ROI
+2. **Preprocessing** — crop ROI, resize 64×64, normalisasi ImageNet, stratified train/val split
+3. **Augmentasi** — rotation, color jitter, random affine/translate
 4. **Baseline CNN** — arsitektur sederhana (from scratch)
-5. **Transfer Learning** — ResNet18 / EfficientNet-B0 pretrained
-6. **Training** — LR scheduler, early stopping, penyimpanan model terbaik
-7. **Hyperparameter Tuning** — learning rate, batch size, dropout, optimizer
+5. **Transfer Learning** — ResNet18 pretrained (fine-tuning penuh)
+6. **Training** — mixed precision (AMP), LR scheduler, early stopping, penyimpanan model terbaik
+7. **Hyperparameter Tuning** — learning rate, optimizer (Adam/SGD), dropout
 8. **Evaluasi** — Accuracy, Precision, Recall, F1, Confusion Matrix, kurva training
-9. **Analisis** — overfitting/underfitting, visualisasi prediksi salah
+9. **Analisis** — overfitting/underfitting, distribusi confidence, prediksi salah
+10. **Pengembangan** — simulasi *autopilot* (kecepatan menyesuaikan rambu)
 
-## 6. Deliverables
+## 6. Hasil (Model Terbaik — ResNet18 Transfer Learning)
 
-- [ ] Notebook eksperimen lengkap (`notebooks/`)
-- [ ] Model terlatih (`models/`)
-- [ ] Plot & metrik evaluasi (`outputs/`)
+| Metrik | Nilai |
+|--------|-------|
+| Accuracy | **0.9872 (98.72%)** |
+| Precision (macro) | 0.9776 |
+| Recall (macro) | 0.9740 |
+| F1-Score (macro) | 0.9735 |
+| F1-Score (weighted) | 0.9868 |
+
+*Evaluasi pada data test GTSRB (12.630 citra, 43 kelas).*
+
+## 7. Deliverables
+
+- [x] Notebook eksperimen lengkap (`notebooks/gtsrb_classification.ipynb`)
+- [x] Model terlatih (`models/`)
+- [x] Plot & metrik evaluasi (`outputs/`)
 - [ ] Paper format IEEE (`paper/`)
 - [ ] Slide presentasi
 
-## 7. Referensi
+## 8. Referensi
 
 - Stallkamp, J., Schlipsing, M., Salmen, J., & Igel, C. (2011). *The German Traffic Sign Recognition Benchmark: A multi-class classification competition*. IJCNN.
 - IEEE Conference Templates: https://www.ieee.org/conferences/publishing/templates

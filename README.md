@@ -13,10 +13,13 @@ ke dalam **43 kelas** menggunakan dataset **GTSRB**. Fokus pengerjaan adalah tah
 **modelling dan evaluasi** (sesuai ketentuan tugas), meliputi:
 
 - Preprocessing & augmentasi data
-- Perancangan arsitektur CNN (baseline) dan transfer learning (ResNet/EfficientNet)
-- Tuning hyperparameter (learning rate, batch size, dropout)
+- Perancangan arsitektur CNN (baseline) dan transfer learning (ResNet18)
+- Tuning hyperparameter (learning rate, batch size, dropout, optimizer)
 - Penanganan overfitting/underfitting
+- Penanganan **class imbalance** (weighted sampler, weighted loss, focal loss)
+- **Kalibrasi** kepercayaan (mengatasi *overconfidence*) dengan temperature scaling
 - Evaluasi dengan metrik standar: **Accuracy, Precision, Recall, F1-Score, Confusion Matrix**
+- **Pengembangan**: simulasi *autopilot* (kecepatan menyesuaikan rambu)
 
 ## 2. Dataset
 
@@ -24,13 +27,18 @@ ke dalam **43 kelas** menggunakan dataset **GTSRB**. Fokus pengerjaan adalah tah
 |------|------------|
 | Nama | GTSRB — German Traffic Sign Recognition Benchmark |
 | Jumlah kelas | 43 |
-| Format | Citra RGB, ukuran bervariasi (di-resize saat preprocessing) |
+| Ukuran | 39.209 citra latih · 12.630 citra uji |
+| Format | Citra RGB, ukuran bervariasi (di-crop ROI lalu resize 64×64) |
 | Link | https://www.kaggle.com/datasets/meowmeowmeowmeowmeow/gtsrb-german-traffic-sign |
 
 ### Cara mengunduh dataset
 1. Buat API token Kaggle: https://www.kaggle.com/settings → **Create New Token**
-2. Simpan `kaggle.json` ke `C:\Users\<user>\.kaggle\kaggle.json`
-3. Unduh via notebook (sel *Data Acquisition*) atau manual lalu letakkan di folder `data/`.
+2. Simpan token ke `C:\Users\<user>\.kaggle\` (`access_token` atau `kaggle.json`)
+3. Unduh via Kaggle API:
+   ```powershell
+   kaggle datasets download -d meowmeowmeowmeowmeow/gtsrb-german-traffic-sign -p data
+   ```
+   Lalu ekstrak ZIP ke folder `data/`.
 
 ## 3. Struktur Proyek
 
@@ -39,11 +47,18 @@ TUGAS Deep Learning/
 ├── data/                     # Dataset GTSRB (tidak di-commit)
 ├── models/                   # Bobot model tersimpan (.pth, tidak di-commit)
 ├── notebooks/
-│   └── gtsrb_classification.ipynb   # Notebook utama (EDA → modelling → evaluasi)
-├── outputs/                  # Plot, metrik, laporan hasil (tidak di-commit)
-├── paper/                    # Draft paper format IEEE
+│   └── gtsrb_classification.ipynb   # Notebook utama (EDA → modelling → evaluasi → autopilot)
+├── outputs/                  # Plot, metrik, laporan hasil (di-commit)
+├── paper/                    # Paper format IEEE (LaTeX + PDF + DOCX)
+│   ├── main.tex
+│   ├── main.pdf              # PDF hasil compile LaTeX
+│   ├── main.docx             # DOCX format IEEE
+│   ├── build.ps1             # Script build otomatis
+│   ├── build_docx.py         # Script styles+numbering IEEE untuk DOCX
+│   ├── figures/              # Gambar untuk paper
+│   └── references/           # 8 PDF referensi (open access)
 ├── src/
-│   └── gtsrb_dataset.py      # Modul Dataset, transform, model, training utils
+│   └── gtsrb_dataset.py      # Modul Dataset, transform, model, training & kalibrasi
 ├── requirements.txt
 ├── .gitignore
 └── README.md
@@ -56,9 +71,10 @@ TUGAS Deep Learning/
 ## 4. Environment
 
 - **Python:** 3.13.x
-- **Framework:** PyTorch (CUDA 12.6)
+- **Framework:** PyTorch 2.12 (CUDA 12.6)
 - **Virtual environment:** `C:\laragon\www\NLP Version 2\.venv`
 - **GPU:** NVIDIA RTX 3050 Laptop (4 GB VRAM)
+- **Jupyter kernel:** `Python 3.13 (.venv CUDA - GTSRB)` (nama internal: `gtsrb-venv313`)
 
 ### Setup
 
@@ -77,7 +93,7 @@ python -c "import torch; print(torch.cuda.is_available())"
 
 1. **EDA** — distribusi kelas, contoh citra, analisis ukuran gambar & ROI
 2. **Preprocessing** — crop ROI, resize 64×64, normalisasi ImageNet, stratified train/val split
-3. **Augmentasi** — rotation, color jitter, random affine/translate
+3. **Augmentasi** — rotation, color jitter, random affine
 4. **Baseline CNN** — arsitektur sederhana (from scratch)
 5. **Transfer Learning** — ResNet18 pretrained (fine-tuning penuh)
 6. **Training** — mixed precision (AMP), LR scheduler, early stopping, penyimpanan model terbaik
@@ -125,16 +141,48 @@ Perbandingan metode (data test). **Weighted Random Sampler** memberi macro-F1 te
 
 Temperature optimal T = 0.566 (dicari pada validation set).
 
-## 7. Deliverables
+### 6.4 Efisiensi GPU
+
+Optimasi data loading (`num_workers=4` + modul Dataset terpisah) meningkatkan
+utilisasi GPU dan kecepatan training:
+
+| Konfigurasi | Waktu/epoch | GPU Util. |
+|-------------|-------------|-----------|
+| `num_workers=0` | ~62 s | 1–40% |
+| `num_workers=4` | ~19 s | ~97% |
+
+## 7. Paper
+
+Paper ilmiah format **IEEE Conference** tersedia di folder `paper/`:
+
+- `paper/main.pdf` — PDF hasil compile LaTeX (format IEEE asli, 2 kolom)
+- `paper/main.docx` — DOCX format IEEE (heading I/II/III, caption italic, 2 kolom)
+- `paper/main.tex` — sumber LaTeX (IEEEtran)
+- 8 referensi **open access** (arXiv) dapat diunduh di `paper/references/`
+
+Build ulang paper (PDF + DOCX) dengan satu perintah:
+```powershell
+powershell -ExecutionPolicy Bypass -File paper\build.ps1
+```
+
+## 8. Deliverables
 
 - [x] Notebook eksperimen lengkap (`notebooks/gtsrb_classification.ipynb`)
 - [x] Modul pendukung (`src/gtsrb_dataset.py`)
 - [x] Model terlatih (`models/`)
 - [x] Plot & metrik evaluasi (`outputs/`)
-- [ ] Paper format IEEE (`paper/`)
+- [x] Paper format IEEE (`paper/` — LaTeX, PDF, DOCX)
 - [ ] Slide presentasi
 
-## 8. Referensi
+## 9. Referensi
 
-- Stallkamp, J., Schlipsing, M., Salmen, J., & Igel, C. (2011). *The German Traffic Sign Recognition Benchmark: A multi-class classification competition*. IJCNN.
+1. U. Alsiyeu & Z. Duisebekov — *Enhancing Traffic Sign Recognition with Tailored Data Augmentation* (arXiv:2406.03576), 2024.
+2. A. Farzipour et al. — *Traffic Sign Recognition Using Local Vision Transformer* (arXiv:2311.06651), 2023.
+3. A. Sielemann et al. — *Synset Signset Germany* (arXiv:2512.05936), 2025.
+4. S. Kuros & T. Kryjak — *Traffic Sign Classification Using Deep and Quantum Neural Networks* (arXiv:2209.15251), 2022.
+5. L. Vieira — *Comparing Performance of Preprocessing Techniques for TSR* (arXiv:2504.09424), 2025.
+6. L. N. Smith — *Cyclical Focal Loss* (arXiv:2202.08978), 2022.
+7. V. Komisarenko & M. Kull — *Improving Calibration by Relating Focal Loss, Temperature Scaling* (arXiv:2408.11598), 2024.
+8. F. Küppers et al. — *Bayesian Confidence Calibration* (arXiv:2109.10092), 2021.
+
 - IEEE Conference Templates: https://www.ieee.org/conferences/publishing/templates

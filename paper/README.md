@@ -7,23 +7,46 @@ lalu lintas (GTSRB).
 
 | Berkas | Keterangan |
 |--------|------------|
-| `main.tex` | Sumber LaTeX utama (IEEEtran, conference mode) |
+| `main.tex` | Sumber LaTeX utama (IEEEtran V1.8b, conference mode) |
+| `main.pdf` | **PDF hasil compile LaTeX** (format IEEE asli, 2 kolom) |
+| `main.docx` | **DOCX hasil konversi** (dapat diedit di Word) |
+| `main_from_docx.pdf` | PDF alternatif (render dari DOCX via Word) |
+| `IEEEtran.cls` | Kelas LaTeX IEEE resmi (dari template IEEE) |
+| `build.ps1` | Script build otomatis (LaTeX → PDF + DOCX) |
+| `polish_docx.py` | Skrip perapian DOCX (font Times, 2 kolom, margin IEEE) |
 | `IEEE_FORMAT_SPEC.md` | Spesifikasi lengkap format template IEEE |
 | `figures/` | Gambar hasil eksperimen (grafik, confusion matrix, dll) |
 | `references/` | 8 PDF referensi lengkap (open access, dapat diunduh) |
 
-## Cara Kompilasi
+## Cara Build (Otomatis)
 
-### Opsi 1 — LaTeX lokal (TeX Live / MiKTeX)
-```bash
+Jalankan dari folder `paper/`:
+```powershell
+powershell -ExecutionPolicy Bypass -File build.ps1
+```
+Menghasilkan `main.pdf`, `main.docx`, dan `main_from_docx.pdf` sekaligus.
+**Prasyarat:** MiKTeX (pdflatex), Pandoc, Microsoft Word, Python
+(`python-docx` + `pywin32`).
+
+## Cara Kompilasi Manual
+
+### PDF dari LaTeX (paling rapi — format IEEE asli)
+```powershell
 pdflatex main.tex
 pdflatex main.tex   # ulangi untuk referensi silang
 ```
 
-### Opsi 2 — Overleaf (tanpa install)
-1. Buat proyek baru di https://overleaf.com
-2. Unggah `main.tex` dan folder `figures/`
-3. Compile (otomatis)
+### DOCX dari LaTeX (untuk diedit di Word)
+```powershell
+pandoc main.tex -f latex -t docx -o main.docx --resource-path=figures
+python polish_docx.py main.docx
+```
+
+### Overleaf (tanpa install)
+Unggah `main.tex`, `IEEEtran.cls`, dan folder `figures/` ke Overleaf.
+
+> **Catatan:** `main.pdf` (dari LaTeX) adalah versi **paling rapi** dengan format
+> IEEE dua kolom asli. `main.docx` disediakan untuk keperluan pengeditan di Word.
 
 ## Struktur Paper
 

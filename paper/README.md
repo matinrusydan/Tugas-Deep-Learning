@@ -9,11 +9,15 @@ lalu lintas (GTSRB).
 |--------|------------|
 | `main.tex` | Sumber LaTeX utama (IEEEtran V1.8b, conference mode) |
 | `main.pdf` | **PDF hasil compile LaTeX** (format IEEE asli, 2 kolom) |
-| `main.docx` | **DOCX hasil konversi** (dapat diedit di Word) |
+| `main.docx` | **DOCX format IEEE** (2 kolom, heading I/II/III, caption italic) |
 | `main_from_docx.pdf` | PDF alternatif (render dari DOCX via Word) |
-| `IEEEtran.cls` | Kelas LaTeX IEEE resmi (dari template IEEE) |
-| `build.ps1` | Script build otomatis (LaTeX → PDF + DOCX) |
-| `polish_docx.py` | Skrip perapian DOCX (font Times, 2 kolom, margin IEEE) |
+| `IEEEtran.cls` | Kelas LaTeX IEEE resmi |
+| `conference-template-a4.docx` | Template IEEE Word (referensi) |
+| `build.ps1` | **Script build otomatis** (LaTeX → PDF + DOCX) |
+| `build_docx.py` | Terapkan styles+numbering IEEE ke DOCX (pandoc) |
+| `polish_docx.py` | Perapian DOCX (font Times, margin) |
+| `build_docx_jalurA.py` | Alternatif: inject styles template IEEE (arsip) |
+| `inspect_*.py` | Skrip inspeksi style/numbering (arsip) |
 | `IEEE_FORMAT_SPEC.md` | Spesifikasi lengkap format template IEEE |
 | `figures/` | Gambar hasil eksperimen (grafik, confusion matrix, dll) |
 | `references/` | 8 PDF referensi lengkap (open access, dapat diunduh) |
@@ -27,6 +31,16 @@ powershell -ExecutionPolicy Bypass -File build.ps1
 Menghasilkan `main.pdf`, `main.docx`, dan `main_from_docx.pdf` sekaligus.
 **Prasyarat:** MiKTeX (pdflatex), Pandoc, Microsoft Word, Python
 (`python-docx` + `pywin32`).
+
+### Detail DOCX (`main.docx`)
+`build_docx.py` membangun styles + numbering IEEE dalam format **OOXML
+Transitional** (kompatibel Word) lalu menyuntikkannya ke DOCX pandoc:
+- **Heading1**: small caps, numbering I/II/III (center), Times 10pt
+- **Heading2**: italic, numbering A/B/C
+- **Heading3**: numbering 1/2/3
+- **Caption** gambar/tabel: italic 8pt
+- **Body**: Times 10pt, justified
+- Layout **A4**, margin IEEE, **2 kolom
 
 ## Cara Kompilasi Manual
 

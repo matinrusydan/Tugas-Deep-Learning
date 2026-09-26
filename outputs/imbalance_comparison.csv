@@ -1,0 +1,6 @@
+metode,accuracy,precision_macro,recall_macro,f1_macro,f1_weighted
+Weighted Sampler,0.9899,0.9868,0.9799,0.982,0.9897
+Sampler + Weighted Loss,0.9855,0.9769,0.9755,0.9747,0.9853
+Baseline (no handling),0.9847,0.9737,0.9734,0.9724,0.9846
+Focal Loss (gamma=2),0.9778,0.9681,0.972,0.9682,0.9778
+Weighted Loss,0.985,0.969,0.9698,0.966,0.9849

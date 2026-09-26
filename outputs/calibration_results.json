@@ -1,0 +1,6 @@
+{
+  "temperature_optimal": 0.5658,
+  "ece_before": 0.0954,
+  "ece_after": 0.0047,
+  "ece_improvement_pct": 95.12
+}

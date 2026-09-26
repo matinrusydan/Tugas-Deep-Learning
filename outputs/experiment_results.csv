@@ -1,0 +1,7 @@
+eksperimen,lr,optimizer,dropout,val_acc_akhir,val_loss_akhir,best_val_loss,waktu_detik
+dropout_0.2,0.001,adam,0.2,0.9402,0.2073,0.2073,77.0
+lr_1e-3_adam,0.001,adam,0.4,0.891,0.3232,0.3232,76.4
+lr_1e-2_adam,0.01,adam,0.4,0.8637,0.4353,0.4353,74.9
+dropout_0.5,0.001,adam,0.5,0.8092,0.5717,0.5717,77.1
+lr_1e-4_adam,0.0001,adam,0.4,0.3954,1.9086,1.9086,77.1
+lr_1e-3_sgd,0.001,sgd,0.4,0.2285,2.7308,2.7308,76.2

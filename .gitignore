@@ -49,7 +49,9 @@ models/
 *.joblib
 
 # ===== Outputs / hasil eksperimen =====
-outputs/
+# outputs/ IKUT di-commit (plot, metrik, laporan hasil eksperimen)
+# kecuali file log besar:
+outputs/*.log
 *.log
 runs/
 tensorboard/

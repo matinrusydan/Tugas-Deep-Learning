@@ -85,22 +85,50 @@ python -c "import torch; print(torch.cuda.is_available())"
 8. **Evaluasi** — Accuracy, Precision, Recall, F1, Confusion Matrix, kurva training
 9. **Analisis** — overfitting/underfitting, distribusi confidence, prediksi salah
 10. **Pengembangan** — simulasi *autopilot* (kecepatan menyesuaikan rambu)
+11. **Penanganan Class Imbalance** — Weighted Loss, Weighted Sampler, Focal Loss (dibandingkan)
+12. **Kalibrasi & Overconfidence** — Label Smoothing + Temperature Scaling, diukur dengan ECE
 
-## 6. Hasil (Model Terbaik — ResNet18 Transfer Learning)
+## 6. Hasil
+
+### 6.1 Model Klasifikasi (ResNet18 Transfer Learning)
 
 | Metrik | Nilai |
 |--------|-------|
-| Accuracy | **0.9872 (98.72%)** |
-| Precision (macro) | 0.9776 |
-| Recall (macro) | 0.9740 |
-| F1-Score (macro) | 0.9735 |
-| F1-Score (weighted) | 0.9868 |
+| Accuracy | **0.9847** |
+| Precision (macro) | 0.9737 |
+| Recall (macro) | 0.9734 |
+| F1-Score (macro) | 0.9724 |
+| F1-Score (weighted) | 0.9846 |
 
 *Evaluasi pada data test GTSRB (12.630 citra, 43 kelas).*
+
+### 6.2 Penanganan Class Imbalance
+
+Perbandingan metode (data test). **Weighted Random Sampler** memberi macro-F1 terbaik.
+
+| Metode | Accuracy | Macro F1 |
+|--------|----------|----------|
+| **Weighted Sampler** | **0.9899** | **0.9820** |
+| Sampler + Weighted Loss | 0.9855 | 0.9747 |
+| Baseline (tanpa handling) | 0.9847 | 0.9724 |
+| Focal Loss (γ=2) | 0.9778 | 0.9682 |
+| Weighted Loss | 0.9850 | 0.9660 |
+
+### 6.3 Kalibrasi (mengatasi Overconfidence)
+
+**Temperature Scaling** menurunkan Expected Calibration Error (ECE) secara signifikan:
+
+| Metrik | Sebelum | Sesudah |
+|--------|---------|---------|
+| ECE | 0.0954 | **0.0047** |
+| Perbaikan | — | **↓ 95.12%** |
+
+Temperature optimal T = 0.566 (dicari pada validation set).
 
 ## 7. Deliverables
 
 - [x] Notebook eksperimen lengkap (`notebooks/gtsrb_classification.ipynb`)
+- [x] Modul pendukung (`src/gtsrb_dataset.py`)
 - [x] Model terlatih (`models/`)
 - [x] Plot & metrik evaluasi (`outputs/`)
 - [ ] Paper format IEEE (`paper/`)

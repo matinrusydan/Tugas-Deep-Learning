@@ -61,6 +61,9 @@ events.out.tfevents.*
 .kaggle/
 kaggle.json
 
+# ===== Library generate DOCX (lokal, tidak di-commit) =====
+generate_docs/
+
 # ===== OS / Editor =====
 .DS_Store
 Thumbs.db

@@ -42,11 +42,23 @@ Klasifikasi Rambu Lalu Lintas dengan Transfer Learning ResNet18}
 Tasikmalaya, Indonesia \\
 237006030@student.unsil.ac.id}
 \and
-\IEEEauthorblockN{Anggota Tim 2}
+\IEEEauthorblockN{Nama Author 2}
 \IEEEauthorblockA{\textit{Program Studi Informatika} \\
 \textit{Universitas Siliwangi}\\
 Tasikmalaya, Indonesia \\
-anggota2@student.unsil.ac.id}
+email2@student.unsil.ac.id}
+\and
+\IEEEauthorblockN{Nama Author 3}
+\IEEEauthorblockA{\textit{Program Studi Informatika} \\
+\textit{Universitas Siliwangi}\\
+Tasikmalaya, Indonesia \\
+email3@student.unsil.ac.id}
+\and
+\IEEEauthorblockN{Nama Author 4}
+\IEEEauthorblockA{\textit{Program Studi Informatika} \\
+\textit{Universitas Siliwangi}\\
+Tasikmalaya, Indonesia \\
+email4@student.unsil.ac.id}
 }
 
 \maketitle
@@ -270,12 +282,12 @@ ResNet18 (fine-tune penuh) & \textbf{0,9987} \\
 \end{tabular}
 \end{table}
 
-Strategi ResNet18 dengan \emph{backbone} yang dibekukan (\emph{frozen}) hanya
-mencapai akurasi validasi sekitar 0,60 dan tidak dilanjutkan, sedangkan
-\emph{fine-tuning} penuh memberikan peningkatan yang sangat signifikan.
-Evaluasi akhir pada data uji dilakukan terhadap model terpilih, yaitu ResNet18
-dengan \emph{fine-tuning} penuh, yang menghasilkan akurasi 0,9847
-(macro F1 0,9724) sebelum penanganan ketidakseimbangan kelas.
+CNN \emph{from-scratch} mencapai akurasi validasi terbaik 0,9811,
+sedangkan ResNet18 dengan \emph{fine-tuning} penuh mencapai 0,9987 ---
+peningkatan yang signifikan. Evaluasi akhir pada data uji dilakukan terhadap
+model terpilih, yaitu ResNet18 dengan \emph{fine-tuning} penuh, yang
+menghasilkan akurasi 0,9847 (macro F1 0,9724) sebelum penanganan
+ketidakseimbangan kelas.
 
 Gambar \ref{fig:history} memperlihatkan kurva pelatihan ResNet18. Kedua kurva
 (loss pelatihan dan validasi) konvergen dengan \emph{gap} yang sangat kecil,

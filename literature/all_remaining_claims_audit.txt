@@ -1,0 +1,846 @@
+==================== kuppers2021bayesian (2021Kuppers_BayesianConfidenceCalibration.pdf) ====================
+  [P1] Term 'ECE': precision. Recent work has introduced methods for post-hoc
+  [P1] Term 'ECE': either for classiﬁcation [3], [5], [1], [4] or more recently for
+  [P1] Term 'ECE': observed frequency or to even reject a sample if necessary.
+  [P1] Term 'ECE': review of the recent advances in conﬁdence calibration and
+  [P1] Term 'Bayesian': Bayesian Conﬁdence Calibration for Epistemic Uncertainty Modelling
+  [P1] Term 'Bayesian': We introduce Bayesian conﬁdence calibration - a framework
+  [P1] Term 'Bayesian': an uncertainty of the calibration method. Commonly, Bayesian
+  [P1] Term 'Bayesian': For this reason, we introduce Bayesian conﬁdence cali-
+  [P1] Term 'Bayesian': bration. Similar to Bayesian neural networks, our approach
+  [P1] Term 'Bayesian': a Bayesian way using stochastic variational inference (SVI)
+  [P1] Term 'Bayesian': Bayesian uncertainty modelling. Second, we introduce our
+  [P1] Term 'calibration': Bayesian Conﬁdence Calibration for Epistemic Uncertainty Modelling
+  [P1] Term 'calibration': ibrated in terms of conﬁdence calibration, i.e., their predicted
+  [P1] Term 'calibration': conﬁdence calibration for classiﬁcation as well as for object
+  [P1] Term 'calibration': a model. But what if the calibration method itself is uncertain,
+  [P1] Term 'calibration': We introduce Bayesian conﬁdence calibration - a framework
+  [P1] Term 'calibration': an uncertainty of the calibration method. Commonly, Bayesian
+  [P1] Term 'calibration': conﬁdence calibration. For this purpose, we use stochastic vari-
+  [P1] Term 'calibration': ational inference to build a calibration mapping that outputs a
+  [P1] Term 'calibration': Using this approach, we achieve state-of-the-art calibration per-
+  [P1] Term 'calibration': formance for object detection calibration. Finally, we show that
+  [P1] Term 'calibration': and available at https://github.com/EFS-OpenSource/calibration-
+  [P1] Term 'calibration': research has focused on improving conﬁdence calibration
+  [P1] Term 'calibration': object detection [6], [4]. Those calibration methods map an
+  [P1] Term 'calibration': same way as neural networks, a calibration mapping must
+  [P1] Term 'calibration': uncertainty within the calibration mapping. We use the
+  [P1] Term 'calibration': position-dependent calibration framework of [4] but place
+  [P1] Term 'calibration': distributions over the calibration parameters to infer a sample
+  [P1] Term 'calibration': been covered by the training set of the calibration model.
+  [P1] Term 'calibration': With position-dependent calibration [4], this can lead to a
+  [P1] Term 'calibration': behavior. Therefore, it is desirable for a calibration method
+  [P1] Term 'calibration': a calibration mapping. Using this approach, it is possible
+  [P1] Term 'calibration': calibration mapping itself. We treat the model parameters in
+  [P1] Term 'calibration': review of the recent advances in conﬁdence calibration and
+  [P1] Term 'calibration': concept of using SVI within a calibration mapping and
+  [P2] Term 'ECE': the binning calibration methods. Recent work has shown that
+  [P2] Term 'ECE': introduce the detection expected calibration error (D-ECE)
+  [P2] Term 'ECE': error (ECE) [3]. The D-ECE computes the miscalibration not
+  [P2] Term 'ECE': mapping. Recently, [22] showed that epistemic uncertainty
+  [P2] Term 'ECE': of a BNN has recently been introduced by [23] named
+  [P2] Term 'Bayesian': Bayesian conﬁdence calibration. This is the ﬁrst work dis-
+  [P2] Term 'Bayesian': evaluation of uncertainty obtained by a Bayesian neural
+  [P2] Term 'Bayesian': epistemic uncertainty obtained by a Bayesian model within
+  [P2] Term 'Bayesian': Bayesian neural networks. The most common way
+  [P2] Term 'Bayesian': detection is to treat a model as a Bayesian neural network
+  [P2] Term 'Bayesian': by Bayesian regression models [22], [7], [8], [9], [10]. In
+  [P2] Term 'calibration': Calibration
+  [P2] Term 'calibration': shape. This information is used for position & scale dependent conﬁdence calibration [4]. Instead of maximum likelihood
+  [P2] Term 'calibration': this sample distribution reﬂects the observed frequency and on the other hand the epistemic uncertainty of the calibrati
+  [P2] Term 'calibration': Bayesian conﬁdence calibration. This is the ﬁrst work dis-
+  [P2] Term 'calibration': calibration to the best of our knowledge. Furthermore, the
+  [P2] Term 'calibration': Conﬁdence calibration. Most calibration methods are
+  [P2] Term 'calibration': logistic calibration aka Platt scaling [12] and beta calibration
+  [P2] Term 'calibration': the binning calibration methods. Recent work has shown that
+  [P2] Term 'calibration': [14], [4]. The authors in [4] showed that miscalibration in
+  [P2] Term 'calibration': calibration and to beta calibration to also include the regres-
+  [P2] Term 'calibration': sion branch into a calibration mapping. Our investigations
+  [P2] Term 'calibration': introduce the detection expected calibration error (D-ECE)
+  [P2] Term 'calibration': that is an extension of the well-known expected calibration
+  [P2] Term 'calibration': error (ECE) [3]. The D-ECE computes the miscalibration not
+  [P2] Term 'calibration': address miscalibration within model training is proposed by
+  [P2] Term 'calibration': that the uncertainty is highly correlated to miscalibration.
+  [P2] Term 'calibration': focus on post-hoc calibration methods for object detection.
+  [P2] Term 'calibration': within a calibration method is highly limited, thus modelling
+  [P2] Term 'calibration': aleatoric uncertainty is currently not feasible for a calibration
+  [P2] Term 'calibration': focused on the calibration of uncertainty estimates obtained
+  [P2] Term 'calibration': most papers, perfect uncertainty calibration for regression is
+  [P2] Term 'calibration': respectively. In contrast to common conﬁdence calibration,
+  [P2] Term 'calibration': calibration because the authors show that the ’regular’
+  [P3] Term 'ECE': Recently, the authors in [4] have shown that calibration
+  [P3] Term 'ECE': with the detection expected calibration error (D-ECE) [3],
+  [P3] Term 'ECE': D-ECE. The epistemic uncertainty can be expressed by a
+  [P3] Term 'Bayesian': Bayesian
+  [P3] Term 'Bayesian': to perform Bayesian model averaging.
+  [P3] Term 'Bayesian': Bayesian conﬁdence calibration. For all scaling methods,
+  [P3] Term 'Bayesian': In contrast to Bayesian neural networks (BNNs), we
+  [P3] Term 'Bayesian': Alternatively, in Bayesian terms, a prediction interval can
+  [P3] Term 'calibration': isotonic calibration method. A prior distribution is used to
+  [P3] Term 'calibration': III. CONFIDENCE CALIBRATION USING VARIATIONAL
+  [P3] Term 'calibration': for a certain conﬁdence level. The term of calibration in
+  [P3] Term 'calibration': miscalibrated. For classiﬁcation, calibration methods aim
+  [P3] Term 'calibration': a certain conﬁdence level. Such a calibration method g is
+  [P3] Term 'calibration': to learn a mapping g : ˆP →ˆQ with calibration parameters
+  [P3] Term 'calibration': Recently, the authors in [4] have shown that calibration
+  [P3] Term 'calibration': They provide an extension to existing calibration methods
+  [P3] Term 'calibration': to build a calibration mapping ˆπ(M| ˆP, ˆY , ˆR, ˆθ) that also
+  [P3] Term 'calibration': denote S = ( ˆP, ˆR) and stick to the calibration only for a
+  [P3] Term 'calibration': single class ”pedestrian” so that our calibration methods are
+  [P3] Term 'calibration': Bayesian conﬁdence calibration. For all scaling methods,
+  [P3] Term 'calibration': the calibration parameters ˆθ are commonly obtained by
+  [P3] Term 'calibration': the most probable calibration parameters given the network
+  [P3] Term 'calibration': model epistemic uncertainty of the calibration mapping. The
+  [P3] Term 'calibration': distribution fi obtained by calibration for a sample with
+  [P3] Term 'calibration': miscalibration in the scope of object detection is measured
+  [P3] Term 'calibration': with the detection expected calibration error (D-ECE) [3],
+  [P4] Term 'ECE': precision for each sample similar to the D-ECE calculation
+  [P4] Term 'ECE': calibrated in terms of the D-ECE or PICP but is also un-
+  [P4] Term 'ECE': all N samples [9]. Using D-ECE, PICP and MPIW, we are
+  [P4] Term 'ECE': and for D-ECE calculation. This has the advantage of exam-
+  [P4] Term 'ECE': of the D-ECE calculation, bins with less than 8 samples are
+  [P4] Term 'ECE': ML estimates. Minor differences of the D-ECE may also
+  [P4] Term 'Bayesian': models. Therefore, we conclude that Bayesian conﬁdence
+  [P4] Term 'calibration': after logistic calibration using SVI. We propose to use the
+  [P4] Term 'calibration': Given a calibration model g that outputs a PDF fi for an
+  [P4] Term 'calibration': [4]. For perfect uncertainty calibration, it is required that
+  [P4] Term 'calibration': of [7], it is not sufﬁcient for a probabilistic calibration model
+  [P4] Term 'calibration': thus able to measure the quality of the calibration mapping
+  [P4] Term 'calibration': logistic calibration aka Platt scaling (LC) [12] and beta
+  [P4] Term 'calibration': calibration (BC) [5] using the calibration framework pro-
+  [P4] Term 'calibration': optimizer provided by Pyro [38] to infer calibration param-
+  [P4] Term 'calibration': https://github.com/EFS-OpenSource/calibration-framework.
+  [P4] Term 'calibration': We use different subsets of the output data for calibration
+  [P4] Term 'calibration': ining the performance of the calibration methods for different
+  [P4] Term 'calibration': Finally, we use all available information within calibration
+  [P4] Term 'calibration': Similar to the training of a neural network, all calibration
+  [P4] Term 'calibration': calibration mapping and into test set (30%) for evaluation.
+  [P4] Term 'calibration': Calibration
+  [P4] Term 'calibration': evaluation. We compare the calibration
+  [P4] Term 'calibration': observe that the calibration performance of both methods
+  [P4] Term 'calibration': beta calibration have superior performance compared to
+  [P4] Term 'calibration': calibration offers the same performance compared to the
+  [P4] Term 'calibration': each result. Thus, we can provide an extended calibration
+  [P5] Term 'ECE': single table denotes which subset of data has been used for calibration and for measuring the D-ECE. Note that only scor
+  [P5] Term 'ECE': D-ECE [%] on MS COCO validation set [33] with IoU 0.50 (left) and 0.75 (right)
+  [P5] Term 'ECE': D-ECE [%] on Cityscapes validation set [36] with IoU 0.50 (left) and 0.75 (right)
+  [P5] Term 'calibration': TABLE I: Calibration results of ML estimation with the respective differences to SVI estimation using multidimensional
+  [P5] Term 'calibration': histogram binning (HB), conditional dependent logistic calibration (LC) and beta calibration (BC) [4]. Each column of a
+  [P5] Term 'calibration': single table denotes which subset of data has been used for calibration and for measuring the D-ECE. Note that only scor
+  [P5] Term 'calibration': of a single column can be compared to each other since each column uses a different binning to evaluate the miscalibrati
+  [P5] Term 'calibration': approach without any loss of calibration performance.
+  [P5] Term 'calibration': dimensions used for calibration increases. We assume that
+  [P5] Term 'calibration': measure the uncertainty of a calibration mapping for MS
+  [P5] Term 'calibration': distribution during calibration training. Samples in sparsely
+  [P5] Term 'calibration': of-calibration-training distribution during inference.
+  [P5] Term 'calibration': Miscalibration/uncertainty under covariate shift
+  [P5] Term 'calibration': and build a calibration mapping (top row) with a certain
+  [P5] Term 'calibration': the trained calibration mapping. Each point (left column)
+  [P5] Term 'calibration': respective calibration error. The orange dotted lines divide
+  [P5] Term 'calibration': we observe an increasing calibration error as the prediction
+  [P6] Term 'ECE': tection expected calibration error (D-ECE) compared to the
+  [P6] Term 'Bayesian': state-of-the-art calibration performance using Bayesian con-
+  [P6] Term 'Bayesian': In this paper we present a novel Bayesian framework
+  [P6] Term 'Bayesian': Probabilities Using Bayesian Binning,” in Proceedings of the 29th
+  [P6] Term 'calibration': width (MPIW) for conditional dependent logistic calibration (LC) and beta calibration (BC) [4] using SVI estimation. The
+  [P6] Term 'calibration': state-of-the-art calibration performance using Bayesian con-
+  [P6] Term 'calibration': ﬁdence calibration. We further observe only minor differ-
+  [P6] Term 'calibration': ences between logistic and beta calibration. Most important,
+  [P6] Term 'calibration': for conﬁdence calibration to quantify epistemic uncertainty
+  [P6] Term 'calibration': within a calibration mapping. We extend common calibration
+  [P6] Term 'calibration': inference (SVI) to infer distributions as the calibration
+  [P6] Term 'calibration': for a quantiﬁcation of the calibration mapping’s intrinsic
+  [P6] Term 'calibration': achieves state-of-the-art calibration performance on the de-
+  [P6] Term 'calibration': tection expected calibration error (D-ECE) compared to the
+  [P6] Term 'calibration': possible covariate shift between calibration training data and
+  [P6] Term 'calibration': for calibration veriﬁcation. Our framework is therefore use-
+  [P6] Term 'calibration': [1] C. Guo, G. Pleiss, Y. Sun, and K. Q. Weinberger, “On Calibration of
+  [P6] Term 'calibration': ate conﬁdence calibration for object detection,” in Proceedings of the
+  [P7] Term 'Bayesian': timates from Decision Trees and Naive Bayesian Classiﬁers,” in
+  [P7] Term 'Bayesian': [20] Y. Gal and Z. Ghahramani, “Dropout as a Bayesian Approximation:
+  [P7] Term 'Bayesian': [21] A. Kendall and Y. Gal, “What Uncertainties Do We Need in Bayesian
+  [P7] Term 'Bayesian': [26] M.-L. Allikivi and M. Kull, “Non-parametric bayesian isotonic cal-
+  [P7] Term 'calibration': [5] M. Kull, T. Silva Filho, and P. Flach, “Beta calibration: a well-founded
+  [P7] Term 'calibration': and easily implemented improvement on logistic calibration for binary
+  [P7] Term 'calibration': cient Conﬁdence Auto-Calibration for Safe Pedestrian Detection,” in
+  [P7] Term 'calibration': [8] H. Song, M. Kull, and P. Flach, “Non-parametric calibration of
+  [P7] Term 'calibration': [10] H. Song, T. Diethe, M. Kull, and P. Flach, “Distribution calibration for
+  [P7] Term 'calibration': “Can we trust you? on calibration of a probabilistic object detector
+  [P7] Term 'calibration': Calibration in Deep Neural Networks Through Stochastic Inferences,”
+  [P7] Term 'calibration': “Calibration methods for estimating quantiles,” Metrika, vol. 66, no. 3,
+  [P7] Term 'calibration': calibration and sharpness,” Journal of the Royal Statistical Society:
+
+==================== kuros2022deep (2022Kuros_DeepQuantumNN.pdf) ====================
+  [P1] Term 'accuracy': Convolutuional Neural Networks), yet still provide an accuracy of over
+  [P6] Term 'accuracy': Due to their fast convergence and high accuracy, quantum neural networks
+  [P7] Term 'accuracy': attack. The implementations used achieved high accuracy (more than 90%).
+  [P8] Term '95': 0.9957 0.9254 0.9914 0.9211 0.9918 0.9310 0.9912 0.9216
+  [P8] Term '95': 0.9957 0.9383 0.9959 0.9983 0.9957 0.9423 0.9954 0.9378
+  [P8] Term '95': 0.9986 0.9354 0.9959 0.9354 0.9957 0.9381 0.9956 0.9351
+  [P8] Term '97': 0.9971 0.9426 1.0000 0.9426 1.0000 0.9453 1.0000 0.9419
+  [P8] Term '97': 0.9986 0.9440 0.9973 0.9440 0.9986 0.9494 0.9979 0.9446
+  [P8] Term '97': 0.9943 0.9369 0.9973 0.9369 0.9971 0.9428 0.9971 0.9382
+  [P8] Term 'accuracy': Accuracy
+  [P8] Term 'accuracy': the accuracy metric. The ﬁnal step was to verify the quality of the learning by
+  [P9] Term 'accuracy': up to 99.86% accuracy for batch sizes of 32, 128, 512. For the network with
+  [P9] Term 'accuracy': quantum convolution, the highest obtained result for accuracy is 94.40% for batch
+  [P9] Term 'accuracy': accuracy. Although the classical network in the worst case achieved an accuracy
+  [P9] Term 'accuracy': accuracy than it was in the case of [18], whereby in our experiment, classiﬁcation
+  [P10] Term 'accuracy': Fig. 2. Comparison of the accuracy obtained with a batch size of 16 for the classical
+  [P10] Term 'accuracy': Fig. 3. Comparison of the accuracy obtained with a batch size of 128 for the classical
+  [P11] Term 'accuracy': accuracy (more than 94%) for a neural network with quantum convolution,
+  [P11] Term 'accuracy': accuracy and the potential overﬁtting eﬀect in the comparison of the classical
+  [P12] Term '95': Zeitschrift f¨ur Naturforschung A 8(7), 448–450 (1953), https://doi.org/10.1515/
+  [P12] Term '95': zna-1953-0710
+
+==================== lee2022faust (2022Lee_SFUDAUncertaintyTSR.pdf) ====================
+  [P5] Term 'SYNSIG': Signs (SYNSIG) [49] and the German Traﬃc Sign Recognition
+  [P5] Term 'SYNSIG': Benchmark (GTSRB) [50], sharing 43 classes. SYNSIG con-
+  [P5] Term 'SYNSIG': of SYNSIG→GTSRB (SG).
+  [P6] Term '95.8': 95.80.2
+  [P6] Term 'accuracy': size. We report the mean accuracy (and the standard deviation
+  [P6] Term 'accuracy': highest average accuracy of 72.0%. This result shows that the
+  [P6] Term 'accuracy': the accuracy is improved by a large margin over the source-only
+  [P6] Term 'accuracy': average accuracy of 85.2%. This result of source-free FAUST
+  [P6] Term 'accuracy': Table 1: Classiﬁcation accuracy (%) on Digit and Sign. +U indicates that the
+  [P6] Term 'accuracy': tainty loss Lu to FAUST slightly raises the accuracy. Table 3
+  [P6] Term 'accuracy': formance. The accuracy is increased by 0.4% with v=2. We
+  [P6] Term 'accuracy': a higher average accuracy of 62.0% than the best multi-source
+  [P7] Term 'accuracy': Table 2: Classiﬁcation accuracy (%) on Oﬃce-Home (ResNet-50).
+  [P7] Term 'accuracy': Table 3: Classiﬁcation accuracy (%) on VisDA (ResNet-101).
+  [P7] Term 'accuracy': Classiﬁcation accuracy (%) on miniDomainNet (ResNet-18). R de-
+  [P7] Term 'accuracy': in accuracy. However, SHOT-IM exhibits drastic performance
+  [P7] Term 'accuracy': change of the target accuracy and training loss over the number
+  [P8] Term '95.8': 95.8
+  [P8] Term 'accuracy': Table 6: Accuracy (%) on Oﬃce-Home dataset with diﬀerent levels of perturbation. The performance of SHOT-IM drops sharpl
+  [P8] Term 'accuracy': (a) Target accuracy
+  [P8] Term 'accuracy': Figure 3: (Best viewed in color) The learning curves of (a) target accuracy and
+  [P8] Term 'accuracy': However, the accuracy collapses on challenging tasks such as
+  [P8] Term 'accuracy': loss (Li + Lf ) consistently shows improved accuracy on var-
+  [P8] Term 'accuracy': ther boost the accuracy.
+  [P8] Term 'accuracy': and Sign, we observe no clear diﬀerence in the accuracy with
+
+==================== cao2023ocsort (2023Cao_OCSORTObservationCentricTracking.pdf) ====================
+  [P1] Term '700': at 700+ FPS on a single CPU. It achieves state-of-the-art
+  [P7] Term '77.5': 77.5
+  [P7] Term '77.5': 77.5
+  [P7] Term '63.2': 63.2
+  [P7] Term '63.2': 63.2
+  [P7] Term '793': off-the-shelf detections, OC-SORT runs at 793 FPS on an
+
+==================== devos2023effectiveness (2023DeVos_ISATruckDriversSimulator.pdf) ====================
+  [P1] Term '40': DriveSimSolutions, 2440 Geel, Belgium
+  [P1] Term '60': a speed limit of 70 km/h (60 km/h for trucks). Further research is needed to validate this effect on
+  [P1] Term 'speeding': Real-Time Speeding Interventions for
+  [P1] Term 'speeding': with Real-Time Speeding Interventions for Truck Drivers:
+  [P1] Term 'speeding': Abstract: Speeding is one of the leading risk factors in road safety. Not only is it one of the leading
+  [P1] Term 'speeding': drivers received information and warnings about speeding while driving on a rural 1 × 1 road with
+  [P1] Term 'speeding': Keywords: truck simulator; speeding; intelligent speed assistance; interventions; driving behavior
+  [P1] Term 'speeding': result of speeding or inappropriate speed [1]. Increased speed increases not only the chance
+  [P1] Term 'rural': drivers received information and warnings about speeding while driving on a rural 1 × 1 road with
+  [P2] Term 'speeding': (ADAS) that aims to reduce speeding behavior by providing drivers with feedback about
+  [P3] Term '40': and varied between 25 fps and 40 fps. The built-in speaker of the center monitor provided
+  [P3] Term '60': a 135◦ﬁeld of view with a resolution of 5760 × 1080 pixels. The simulation software did
+  [P3] Term 'speeding': road types on speeding behavior for professional truck drivers. To the best of our knowl-
+  [P4] Term '40': of 320 × 240 pixels [23]. Auditory interventions were provided in high-risk situations
+  [P4] Term '60': trafﬁc signs (see Table 1). For instance, on the road section with a speed limit of 60 km/h
+  [P4] Term '60': 60 km/h
+  [P4] Term 'speeding': headway and speeding interventions were enabled, where sleepiness was used as a condi-
+  [P4] Term 'speeding': tion to modify the speeding thresholds. However, for this paper, only speeding behavior
+  [P4] Term 'speeding': was analyzed. The ISA system includes speeding warnings as multilevel interventions. The
+  [P4] Term 'rural': Rural road with 2 lanes (1 × 1)
+  [P4] Term 'rural': Rural road with 4 lanes (2 × 2), divided
+  [P5] Term 'speeding': Speeding, tailgating, forward collision
+  [P5] Term 'speeding': Speeding, tailgating, forward collision
+  [P5] Term 'speeding': that their speeding behavior would be measured. They were just asked to drive as they
+  [P5] Term 'speeding': To prevent a situation where participants would already know that speeding was
+  [P5] Term 'speeding': were set to a constant value to avoid the unintentional modiﬁcation of speeding thresholds.
+  [P5] Term 'speeding': overview of the resulting thresholds for speeding that were used during the experiment
+  [P6] Term '60': 60 km/h
+  [P6] Term '60': 60 km/h
+  [P6] Term 'speeding': Table 3. Thresholds of the real-time intervention for speeding.
+  [P6] Term 'speeding': Speeding Threshold 1
+  [P6] Term 'speeding': Speeding Threshold 2
+  [P6] Term 'speeding': tions upon exceedance of speeding thresholds, with increasing intrusiveness and usage of
+  [P6] Term 'speeding': Table 4. Overview of warnings for speeding and sleepiness used during the experiment [28].
+  [P6] Term 'speeding': segments without leading vehicles that were used for the evaluation of speeding behavior.
+  [P6] Term 'rural': 5.2 [21]; see Figure 3 for screenshots. Three types of road sections were considered: a rural
+  [P6] Term 'rural': environment with a 1 × 1 road and speed limit signs of 70 km/h; a rural environment with
+  [P7] Term 'rural': Figure 3. Screenshots of the different road types used during the experiment: (a) rural road with
+  [P7] Term 'rural': 1 × 1 lanes and a speed sign of 70 km/h; (b) rural road with 2 × 2 lanes and a speed sign of 90 km/h;
+  [P8] Term '40': 13.405
+  [P8] Term '40': 0.940
+  [P8] Term '60': effects between drives on both sections with a speed limit of 60 km/h. This was the case for
+  [P8] Term '60': Rural—60 km/h—1
+  [P8] Term '60': Rural—60 km/h—2
+  [P8] Term '60': 60 km/h revealed a signiﬁcant reduction in average speed between drive 1 and drive 2
+  [P8] Term 'speeding': 3.1. Speeding Behavior
+  [P8] Term 'speeding': A repeated-measures analysis of variance was used to analyze speeding behavior
+  [P8] Term 'speeding': Table 5. Within-subject effects for driving parameters related to speeding across different road sections.
+  [P8] Term 'rural': Rural—60 km/h—1
+  [P8] Term 'rural': Rural—60 km/h—2
+  [P8] Term 'rural': Rural—90 km/h
+  [P9] Term '40': 91.40
+  [P9] Term '60': second rural section, with a speed limit of 60 km/h: a reduction in the average speed
+  [P9] Term '60': Rural—60
+  [P9] Term '60': Rural—60
+  [P9] Term '60': 60.771,2
+  [P9] Term '60': sections with a speed limit of 60 km/h. For the baseline drive, it is clear that in general, the
+  [P9] Term '60': average speed is above the speed limit of 60 km/h. There is a roughly even distribution
+  [P9] Term '60': much more concentrated around the speed limit, 60 km/h. The shift in distribution might
+  [P9] Term 'rural': second rural section, with a speed limit of 60 km/h: a reduction in the average speed
+  [P9] Term 'rural': Rural—60
+  [P9] Term 'rural': Rural—60
+  [P9] Term 'rural': Rural—90
+  [P10] Term '60': 60 km/h—2, drive 1
+  [P10] Term '60': 60 km/h—2, drive 2
+  [P10] Term '60': Distribution of average speed—rural 60
+  [P10] Term '60': Figure 5. Distribution of average speed for the rural road section with a speed limit of 60 km/h
+  [P10] Term '60': limit of 60 km/h, it seems drivers less intended to drive above the speed limit. When
+  [P10] Term 'speeding': inﬂuence on the speeding behavior for several drivers, with more drivers having lower
+  [P10] Term 'rural': Distribution of average speed—rural
+  [P10] Term 'rural': Distribution of average speed—rural
+  [P10] Term 'rural': Distribution of average speed—rural 60
+  [P10] Term 'rural': Figure 5. Distribution of average speed for the rural road section with a speed limit of 60 km/h
+  [P10] Term 'rural': Figure 6 shows the distribution of the average speed among drivers for the rural road
+  [P10] Term 'rural': the speed limit, but not much above that. Compared with the rural road type with a speed
+  [P10] Term 'rural': Distribution of average speed—rural
+  [P10] Term 'rural': Distribution of average speed—rural
+  [P10] Term 'rural': Distribution of average speed—rural 90
+  [P10] Term 'rural': Figure 6. Distribution of average speed for the rural road section with a speed limit of 90 km/h:
+  [P11] Term '60': 60 km/h and not on road sections with a speed limit of 90 km/h. Before any conclusions
+  [P11] Term '60': with a speed limit of 60 km/h, trafﬁc signs with a speed limit of 70 km/h were placed along
+  [P11] Term '60': enforced the speed limit of 60 km/h for trucks where a speed sign of 70 km/h was shown.
+  [P11] Term 'speeding': The purpose of this experiment was to analyze the effect of an ISA system on speeding
+  [P11] Term 'speeding': driving parameters between a drive without ISA or speeding interventions and between a
+  [P11] Term 'speeding': drive with ISA and speeding interventions, but only for road sections with a speed limit of
+  [P11] Term 'speeding': on this effect can be drawn, it is useful to consider common reasons for speeding. Previous
+  [P11] Term 'speeding': conclusions can be drawn on the effectiveness of the ISA system to reduce speeding caused
+  [P11] Term 'speeding': Sleep quality and sleep deprivation may also be related to the speeding behavior of
+  [P11] Term 'speeding': modiﬁed thresholds for sleepiness, inﬂuences speeding behavior among sleepy drivers.
+  [P11] Term 'speeding': Speeding might also occur because drivers are unaware either of their current speed
+  [P11] Term 'speeding': or of the current speed limit. This type of speeding is mostly unintentional and limited in
+  [P11] Term 'speeding': terms of speed limit exceedance [33]. Additionally, speeding might be normative, where it
+  [P11] Term 'speeding': Given the abovementioned reasons for speeding, this study tried to explain the speed-
+  [P12] Term '60': It is possible that participants were not aware of the enforced speed limit of 60 km/h
+  [P12] Term '60': were aware of the 60 km/h speed limit given that they mainly stayed below 70 km/h during
+  [P12] Term '60': the baseline drive for road sections with a speed limit of 60 km/h. Additionally, driving
+  [P12] Term '60': the differences in speeding behavior between road types with a speed limit of 60 km/h and
+  [P12] Term 'speeding': on speeding behavior.
+  [P12] Term 'speeding': were used in this experiment has very little effect on speeding behavior. A statistical
+  [P12] Term 'speeding': presented ISA system, this experiment proved it could help to reduce speeding in certain
+  [P12] Term 'speeding': the differences in speeding behavior between road types with a speed limit of 60 km/h and
+  [P12] Term 'speeding': system and how the ISA system might inﬂuence speeding in a more naturalistic driving
+  [P13] Term '60': of four road sections: two rural sections where the enforced speed limit for trucks (60 km/h)
+  [P13] Term '60': both rural road sections with a speed limit of 60 km/h, suggesting that the ISA system is
+  [P13] Term '60': rural roads with a speed limit of 60 km/h where the speed limit is inferred from context
+  [P13] Term 'speeding': insight into how the ISA system inﬂuences speeding behavior in the long term.
+  [P13] Term 'speeding': Speeding is one of the leading causes of trafﬁc accidents. ISA systems are designed to
+  [P13] Term 'speeding': reduce speeding by providing drivers with warnings and feedback. From 2022 onward,
+  [P13] Term 'speeding': in Belgium, where speeding behavior during a drive without ISA was compared with
+  [P13] Term 'speeding': when speeding was detected, and two sets of thresholds were tested. Each drive consisted
+  [P13] Term 'speeding': an effective method of reducing speeding behavior for this speciﬁc type of road. However,
+  [P13] Term 'rural': of four road sections: two rural sections where the enforced speed limit for trucks (60 km/h)
+  [P13] Term 'rural': was different from the speed limit displayed on trafﬁc signs (70 km/h), one rural section
+  [P13] Term 'rural': both rural road sections with a speed limit of 60 km/h, suggesting that the ISA system is
+  [P13] Term 'rural': rural roads with a speed limit of 60 km/h where the speed limit is inferred from context
+  [P14] Term '40': occupants and vulnerable road users. Off. J. Eur. Union 2019, L325, 1–40.
+  [P14] Term '40': technical units. Off. J. Eur. Union 2021, 409, 1–161.
+  [P14] Term '40': Transp. Res. Part F 2016, 40, 68–77. [CrossRef]
+  [P14] Term '60': level driver behaviour. Transp. Res. Part F 2019, 60, 202–216. [CrossRef]
+  [P14] Term '60': T. Human Factors Design Guidance for Driver-Vehicle Interfaces (Report No. DOT HS 812 360); National Highway Trafﬁc Safe
+  [P14] Term '60': vehicle HMIs. Transp. Res. Part F 2019, 60, 121–136. [CrossRef]
+  [P14] Term 'speeding': European Commission. Road Safety Thematic Report—Speeding; European Road Safety Observatory; European Comission;
+  [P15] Term 'speeding': Tseng, C.M.; Yeh, M.S.; Tseng, L.Y.; Liu, H.H.; Lee, M.C. A comprehensive analysis of factors leading speeding offenses 
+  [P15] Term 'speeding': factors inﬂuencing speeding among young drivers. J. Saf. Res. 2022, 81, 36–44. [CrossRef] [PubMed]
+  [P15] Term 'speeding': Fleiter, J.; Watson, B.; Lennon, A.; Ioni, L. Signiﬁcant Others, Who Are They? Examining Normative Inﬂuences on Speeding
+
+==================== farzipour2023local (2023Farzipour_LocalVisionTransformer.pdf) ====================
+  [P1] Term 'accuracy': models and some of the best convolutional networks in accuracy.
+  [P1] Term 'accuracy': Specifically, our proposed final model reached 99.66% accuracy
+  [P2] Term 'accuracy': model, which raised accuracy. This paper has been arranged
+  [P2] Term 'accuracy': image. This model achieved an accuracy of 98.41% with only
+  [P2] Term 'accuracy': 99% accuracy.
+  [P2] Term 'accuracy': larly, the test phase accuracy on the GTSRB dataset for the
+  [P5] Term '99.1': 99.11
+  [P5] Term '99.1': 99.18
+  [P5] Term '99.1': 99.15
+  [P5] Term 'accuracy': Accuracy (%)
+  [P5] Term 'accuracy': Accuracy (%)
+  [P5] Term 'accuracy': the GTSRB dataset, including the accuracy, whole amount
+  [P5] Term 'accuracy': Local Vision Transformer (Next-LVT), achieved an accuracy
+  [P5] Term 'accuracy': model achieved the highest accuracy of 99.8%. The differences
+  [P6] Term 'accuracy': proposed model achieves improved accuracy in traffic sign
+
+==================== hu2023survey (2023Hu_SurveySim2RealAutonomousDriving.pdf) ====================
+  [P12] Term 'ETS2': GTA5/ETS2
+
+==================== alhindawi2024evaluation (2024AlHindawi_ACCInCARLASimulator.pdf) ====================
+  [P1] Term 'PID': Integral–Derivative (PID) control of autonomous vehicles using
+  [P1] Term 'PID': conditions than in dry conditions. Also, PID control prevents
+  [P1] Term 'PID': of a PID for an autonomous vehicle that consists of a vision-
+  [P1] Term 'rain': leading vehicle and the ego vehicle when it rains. In addition,
+  [P1] Term 'rain': longer travel time was observed for both vehicles in rainy
+  [P1] Term 'rain': real-world environments continues to narrow, trained models
+  [P1] Term 'collision': the leading vehicle from rear collisions.
+  [P2] Term 'PID': Derivative (PID) variable capabilities for crash prevention
+  [P2] Term 'PID': locations, as illustrated in Fig.1. Using the PID control
+  [P2] Term 'rain': normal modular pipeline, an end-to-end model trained using
+  [P2] Term 'rain': imitation learning, and an end-to-end model trained with
+  [P2] Term 'rain': computational expenses, their approach limited training to 10
+  [P2] Term 'rain': unsignalized intersection: (a) Heavy rain at noon. (b) No rain at noon.
+  [P2] Term 'rain': (a) Heavy rain at noon
+  [P2] Term 'rain': (b) No rain at noon
+  [P2] Term 'collision': model has failed collision tests in junction scenarios, traffic
+  [P2] Term 'collision': collision. However, changing the vehicle's speed and
+  [P3] Term 'PID': The PID technique is used to divide the driving task into
+  [P3] Term 'PID': tailored to urban areas. A PID controller manages the throttle
+  [P3] Term 'PID': achieve the ideal spacing and constant speed. PID controllers
+  [P3] Term 'PID': ACC system. In this research, we use the PID model because
+  [P3] Term 'PID': The PID controller modifies the acceleration and
+  [P3] Term 'rain': heavy rain, and no rain.
+  [P3] Term 'rain': that could serve as inputs for the training model. These tough
+  [P3] Term 'rain': in the heavy rain at noon at a curving intersection. Scene (2):
+  [P3] Term 'collision': Also, a collision detector was used to prevent collisions
+  [P3] Term 'collision': Stopping Safe Distance (SSD) or a collision occurs in real
+  [P3] Term 'collision': coming to a full stop to prevent collision with the leading
+  [P4] Term 'PID': 10, we employ the PID technique with two weather
+  [P4] Term 'PID': longitudinal PID controller is used to implement ACC. Fig.4
+  [P4] Term 'rain': Driving in rainy weather is frequently affected, making
+  [P4] Term 'rain': including heavy rain and the absence of precipitation
+  [P4] Term 'rain': greater difficulty in the heavy rain scenario. The plot shows
+  [P4] Term 'rain': that the travel time was as follows: Ego vehicle no rain: 23
+  [P4] Term 'rain': seconds, leading vehicle 1 no rain: 22.5 seconds, leading
+  [P4] Term 'rain': vehicle 2 no rain: 11 seconds, ego vehicle heavy rain: 39
+  [P4] Term 'rain': seconds, leading vehicle 1 heavy rain: 30 seconds, and
+  [P4] Term 'rain': leading vehicle 2 heavy rain: 24 seconds.
+  [P4] Term 'rain': their destination under heavy rain increased by 69.57% when
+  [P4] Term 'rain': compared to no rain at noon. Furthermore, the travel time in
+  [P4] Term 'rain': destination in heavy rain compared to no rain at noon.
+  [P4] Term 'rain': at the destination in heavy rain compared to no rain at noon.
+  [P4] Term 'rain': This demonstrates that under heavy rain, the vehicles take a
+  [P4] Term 'rain': intersection: (a) Heavy rain at noon. (b) No rain at noon.
+  [P4] Term 'rain': vehicle 2 in heavy rain and no rain at noon. Speeds were
+  [P4] Term 'rain': rain at noon. (b) No rain at noon.
+  [P4] Term 'rain': (a) Heavy rain at noon
+  [P4] Term 'rain': (b) No rain at noon
+  [P4] Term 'rain': (a) Heavy rain at noon
+  [P4] Term 'rain': (b) No rain at noon
+  [P5] Term 'rain':  An ego vehicle in heavy rain at noon has a median
+  [P5] Term 'rain': absence of rain at noon, the Ego vehicle has a median
+  [P5] Term 'rain':  Leading vehicle 1 in heavy rain at noon has a median
+  [P5] Term 'rain': 1 at noon in the absence of rain has a median speed of
+  [P5] Term 'rain': noon, but its IQR is 40.30 km/h in heavy rain at noon.
+  [P5] Term 'rain': vehicles between heavy rain and no rain at noon
+  [P5] Term 'rain': percentage for leading vehicle 1 between heavy rain and no
+  [P5] Term 'rain': rain at noon is around 48.11%, at the same time for leading
+  [P5] Term 'rain': among the three vehicles during heavy rain and the absence
+  [P5] Term 'rain': of rain at noon. The observed patterns provide useful insights
+  [P5] Term 'rain': different weather conditions (no rain vs. heavy rain) on the
+  [P5] Term 'rain': The p-value of the F-test in the no rain condition is 0.2501,
+  [P5] Term 'rain': the three vehicles' speeds. However, under heavy rain, the p-
+  [P5] Term 'rain': This suggests that the heavy rain has a more significant
+  [P5] Term 'rain': patterns was studied over 40 seconds in both no-rain and
+  [P5] Term 'rain': heavy-rain circumstances as shown in Fig.6. The x-axis
+  [P5] Term 'rain': Heavy rain at noon. (b) No rain at noon.
+  [P5] Term 'rain': what happens in the absence of rain, where the three vehicles
+  [P5] Term 'rain': remains continuously shorter. In the case of no rain, the
+  [P5] Term 'rain': of heavy rain, it extends to approximately 22 seconds. Then,
+  [P5] Term 'rain': how varying weather conditions (no rain vs. heavy rain)
+  [P5] Term 'rain': (a) Heavy rain at noon
+  [P5] Term 'rain': (b) No rain at noon
+  [P6] Term 'PID': Simulation findings demonstrate that AV using PID
+  [P6] Term 'PID': Evaluation of PID Controller for an Automobile Cruise Control
+  [P6] Term 'PID': review of PID control, tuning methods and applications’, Int J Dyn
+  [P6] Term 'rain': three vehicles. The F-test's p-value in the no-rain scenario is
+  [P6] Term 'rain': Furthermore, under heavy rain, the p-value for the F-test is
+  [P6] Term 'rain': significant distances between the vehicles. In heavy rain, the
+  [P6] Term 'rain': changes noted under severe rain conditions at noon.
+  [P6] Term 'rain': speed of the lead and ego vehicles when it heavy rain. Thus,
+  [P6] Term 'rain': scenario. The drop percentage in the heavy rain scenario for
+  [P6] Term 'rain': their destination during severe rain it was increased by
+  [P6] Term 'rain': 69.57% when compared to no rain at noon. Furthermore, the
+  [P6] Term 'rain': arriving at the destination in heavy rain versus no rain at
+  [P6] Term 'rain': to arrive at the location in rain at noon conditions. This
+  [P6] Term 'rain': indicates that in heavy rain, vehicles take longer to finish
+  [P6] Term 'rain': longer to travel than when it is not raining to prevent the
+  [P6] Term 'rain': C. Gómez-Huélamo et al., ‘Train here, drive there: ROS based end-to-
+  [P6] Term 'collision': three vehicles' spacing distance to avoid collision.
+  [P6] Term 'collision': leading vehicles from rear collision. Overall, this study
+
+==================== alsiyeu2024enhancing (2024Alsiyeu_AugmentationGTSRB.pdf) ====================
+  NO TERMS FOUND
+
+==================== chen2024msgcyolo (2024Chen_MSGCYOLO.pdf) ====================
+  NO TERMS FOUND
+
+==================== chen2024yolots (2024Chen_YOLOTSRealTime.pdf) ====================
+  [P8] Term '91.8': 91.8
+  [P8] Term '91.8': 91.8
+  [P11] Term '118': 2118.
+  [P11] Term '42': 16 632–16 642, 2022.
+  [P11] Term '42': no. 7, pp. 4230–4242, 2020.
+  [P11] Term '42': IEEE access, vol. 8, pp. 29 742–29 754, 2020.
+  [P11] Term '42': and fast multi-scale fusion,” Remote Sensing, vol. 14, no. 2, p. 420,
+  [P11] Term '42': [42] Y. Wang, S. M. A. Bashir, M. Khan, Q. Ullah, R. Wang, Y. Song,
+  [P11] Term '42': 416–429, 2020.
+
+==================== komisarenko2024improving (2024Komisarenko_FocalLossTemperature.pdf) ====================
+  [P1] Term 'ECE': discriminative power, while the Expected Calibration Error (ECE)
+  [P1] Term 'ECE': with true class probabilities. ECE is essentially the average abso-
+  [P1] Term 'ECE': γ, is a recent alternative to cross-entropy, with enhanced calibration
+  [P1] Term 'ECE': does) and still receive better calibration on the test set.
+  [P2] Term 'ECE': also noted that minimising ECE on the validation set to determine
+  [P2] Term 'ECE': the value that minimizes the ECE score or accuracy [12, 18]. Fur-
+  [P2] Term 'ECE': best on both log-loss and ECE in [18].
+  [P2] Term 'ECE': parameter γ > 0, we could receive any value between 0.8 and 0.5
+  [P5] Term 'ECE': and received a similar linear dependency trend: 1
+  [P6] Term 'ECE': minimize the metric of interest (e.g. ECE). As both transformations
+  [P6] Term 'ECE': other than focal losses and still receive an improved calibration
+  [P6] Term 'ECE': metrics of interest were ECE, NLL and error rate.
+  [P6] Term 'ECE': [5] for comparison with recent studies.
+  [P6] Term 'ECE': 0.01 for temperature parameter T. When presenting results for ECE,
+  [P6] Term 'ECE': set ECE minimization. When considering results for log-loss, the
+  [P6] Term 'ECE': An equal mass ECE measured on 15 bins was used for calibration
+  [P6] Term 'ECE': For each evaluation metric (Accuracy, Log-loss, ECE), we report the
+  [P6] Term 'ECE': improve ECE among all baseline models while keeping the same ac-
+  [P6] Term 'ECE': trained with higher γtr have generally better ECE but worse accu-
+  [P6] Term 'ECE': previously results [12, 5], we could not replicate the similar ECE
+  [P6] Term 'ECE': decay parameter. Still, the ECE scores of these methods could be
+  [P6] Term 'ECE': experiment’s results. When evaluating ECE, we could gain an extra
+  [P6] Term 'ECE': 20% relative improvement in average when optimizing for ECE on
+  [P6] Term 'ECE': mizing ECE on a validation set) and focal calibration γev parameter
+  [P7] Term 'ECE': for log-loss evaluation and ECE for ECE evaluation. The best result for each
+  [P7] Term 'ECE': ECE
+  [P7] Term 'ECE': ECE
+  [P7] Term 'ECE': ECE
+  [P7] Term 'ECE': ibration parameter γev chosen on ECE metric for focal loss trained models
+  [P7] Term 'ECE': and a focal calibration could explain the recent successes of focal
+  [P7] Term 'ECE': entropy, focal loss with different parameters and recent calibration-
+  [P7] Term 'underconfident': slightly underconfident on the training set, which, due to generaliza-
+  [P9] Term 'ECE': (0, 1). Because ˆp(q) is continuous and ˆp(0) = 0, ˆp(1) = 1, we receive that ˆp(q) takes all possible values on [0, 1] 
+  [P10] Term 'ECE': and the simplified expression ˆp(q) to the expression w(p) · p we receive the following:
+  [P10] Term 'ECE': Finally, if we plug in the focal partial losses, we receive after simplifications:
+  [P10] Term 'ECE': Proof. Recalling the expression for ˆp(q) from Proposition 2 and dividing the nominator and denominator by q we receive 
+  [P11] Term 'ECE': 0 < γe−s log(es + 1) ≤γ log(2), we receive an upper bound for the derivative for s ≥0: ∂fγ(s)
+  [P11] Term 'ECE': γes log(e−s + 1) < γ log(2), γ log(2) ≤γe−s log(es + 1) < γ, we receive an upper bound for the derivative for s ≤0: ∂fγ(
+  [P12] Term 'ECE': derivatives of the focal loss (which we derived in Proposition 1), we receive:
+  [P13] Term 'ECE': from the first statement, we receive: qj
+
+==================== liang2024tuning (2024Liang_TuningFeedbackControllerGains.pdf) ====================
+  [P1] Term '73.2': CARLA to increase from 73.21 to 77.38, with the results averaged
+  [P2] Term '73.2': score of 73.21 for TCP increased to 77.38 by simply
+  [P4] Term '73.2': 73.21
+  [P4] Term '73.2': from 73.21 to 77.38. It was noted that that TCP suffered
+  [P6] Term '73.2': was increased from 73.21 to 77.38– demonstrating that tuning
+
+==================== gao2025robust (2025Gao_RobustTSRWeightedVoting.pdf) ====================
+  [P1] Term 'voting': N-version with Weighted Voting
+  [P1] Term 'voting': integrates a safety-aware weighted soft voting mechanism. Our approach uti-
+  [P1] Term 'voting': uate the robustness of three-version NVML systems employing various voting
+  [P1] Term 'FMEA': lizes Failure Mode and Effects Analysis (FMEA) to assess potential safety risks
+  [P2] Term 'voting': and the final result is determined through majority voting [5].
+  [P2] Term 'voting': However, majority voting has inherent limitations. A major drawback is its
+  [P2] Term 'voting': In this work, we explore more refined voting mechanisms for NVML sys-
+  [P2] Term 'voting': in the NVML image classification systems, including majority voting, weighted
+  [P2] Term 'voting': voting, soft voting, and weighted soft voting. In particular, we emphasize the
+  [P2] Term 'voting': weighted soft voting approach, which leverages the confidence levels of model
+  [P2] Term 'FMEA': the Failure Mode and Effects Analysis (FMEA) method to systematically exam-
+  [P3] Term 'voting': We evaluate the effectiveness of various voting mechanisms, including weighted
+  [P3] Term 'voting': soft voting, through experiments on a traffic sign recognition system comprising
+  [P3] Term 'voting': parative analysis of different voting strategies. Our results demonstrate that
+  [P3] Term 'voting': the proposed weighted soft voting method not only enhances accuracy but also
+  [P3] Term 'voting': voting for N-version traffic sign recognition systems; we extend this work by an-
+  [P3] Term 'voting': NVML system with the proposed voting mechanism can improve the reliability
+  [P3] Term 'voting': superior robustness, particularly when employing advanced voting mechanisms
+  [P3] Term 'voting': such as safety-aware weighted soft voting. These findings underscore the criti-
+  [P3] Term 'voting': • We introduce a safety-aware weighted soft voting mechanism for NVML
+  [P3] Term 'voting': voting mechanism through the experiments using a real traffic sign dataset.
+  [P3] Term 'voting': tem, especially when using weighted soft voting, significantly enhances
+  [P3] Term 'FMEA': • We develop a safety metric based on the FMEA method to evaluate and
+  [P4] Term 'voting': FMEA approach. Section 4 describes the proposed voting mechanisms. Section
+  [P4] Term 'voting': Multiple voting strategies have been explored in multi-version ML approaches.
+  [P4] Term 'voting': Singamsetty and Panchumarthy [16] analyzed existing weighted average voting
+  [P4] Term 'voting': voting algorithm featuring a soft dynamic threshold. Karimi et al. [17] intro-
+  [P4] Term 'voting': duced a voting algorithm for real-time fault-tolerant control systems, especially
+  [P4] Term 'voting': voting algorithms, significantly improving system reliability and availability. Wu
+  [P4] Term 'voting': weighted voting scheme based on the steering angle RMSE performance.
+  [P4] Term 'FMEA': FMEA approach. Section 4 describes the proposed voting mechanisms. Section
+  [P5] Term 'voting': [9] introduces the safety-aware weighted voting N-version traffic sign recogni-
+  [P6] Term 'voting': 4. Voting mechanism
+  [P6] Term 'voting': models. A robust voting scheme is essential to fuse these individual predictions
+  [P6] Term 'voting': evaluated various voting strategies. Depending on the type of outputs generated
+  [P6] Term 'voting': by the models, these strategies are classified into hard voting and soft voting.
+  [P6] Term 'FMEA': FMEA offers a structured strategy to identify potential failure points in
+  [P6] Term 'FMEA': We utilize FMEA to rigorously assess the risks associated with misclassifi-
+  [P6] Term 'FMEA': speeding. The FMEA framework allows us to systematically rank these risks
+  [P6] Term 'FMEA': The FMEA procedure in our work involves three primary steps:
+  [P6] Term 'FMEA': 1. FMEA Worksheet Development
+  [P7] Term 'voting': 4.1. Hard voting
+  [P7] Term 'voting': Hard voting relies on the discrete class outputs provided by each model.
+  [P7] Term 'voting': Hard voting can be implemented using either majority voting or weighted
+  [P7] Term 'voting': voting.
+  [P7] Term 'voting': 4.1.1. Majority voting
+  [P7] Term 'voting': In majority voting, the class that garners the highest number of votes is
+  [P7] Term 'voting': Although majority voting is intuitive and simple to execute, it fails to dif-
+  [P7] Term 'voting': 4.1.2. Weighted voting
+  [P7] Term 'voting': Weighted voting assigns a specific importance weight to each model. The
+  [P8] Term 'voting': 4.2. Soft voting
+  [P8] Term 'voting': Soft voting, in contrast, uses the probability outputs from each model. Every
+  [P8] Term 'voting': Soft voting is divided into two approaches: simple soft voting and weighted
+  [P8] Term 'voting': soft voting.
+  [P8] Term 'voting': 4.2.1. Simple soft voting
+  [P8] Term 'voting': Simple soft voting aggregates the probability vectors from all models, and
+  [P8] Term 'voting': 4.2.2. Weighted soft voting
+  [P8] Term 'voting': Weighted soft voting enhances soft voting by incorporating model-specific
+  [P9] Term 'voting': benefits of both weighted and soft voting, the challenge of selecting suitable
+  [P9] Term 'voting': Taking into account the benefits and drawbacks of the various voting meth-
+  [P9] Term 'voting': ods outlined in Table 1, we have chosen weighted soft voting for our study.
+  [P9] Term 'voting': Table 1: Comparison of voting mechanisms
+  [P9] Term 'voting': Voting Mechanism
+  [P9] Term 'voting': Majority Voting
+  [P9] Term 'voting': Weighted Voting
+  [P9] Term 'voting': Simple Soft Voting
+  [P9] Term 'voting': Weighted Soft Voting
+  [P9] Term 'voting': ing and soft voting by using both
+  [P9] Term 'voting': Similar to weighted voting, it faces
+  [P9] Term 'voting': our weighted voting strategies.
+  [P9] Term 'voting': in turn, informs the weight determination for the weighted voting mechanisms.
+  [P9] Term 'FMEA': datasets and employ the FMEA methodology to uncover potential risks within
+  [P10] Term 'FMEA': 5.1.1. FMEA Worksheet
+  [P10] Term 'FMEA': Table 2 presents an FMEA worksheet that enumerates all conceivable failure
+  [P10] Term 'FMEA': Table 2: FMEA Worksheet for Traffic Sign Recognition Systems
+  [P13] Term 'voting': to each model, which is applied in both weighted voting and weighted soft vot-
+  [P13] Term 'voting': ent voting strategies within NVML systems applied to traffic sign recognition.
+  [P13] Term 'voting': of 0.573 in the weighted voting scheme. VGG16, with the next highest safety
+  [P15] Term 'voting': The NVML system was further assessed by incorporating various voting
+  [P15] Term 'voting': outputs were then combined using different voting methods to produce the final
+  [P15] Term 'voting': prediction. In scenarios where majority voting failed to yield an output—such
+  [P15] Term 'voting': the default. Table 7 details the performance metrics for each voting approach.
+  [P15] Term 'voting': Table 7: Performance Metrics for Different Voting Mechanisms
+  [P15] Term 'voting': The data indicate that the weighted soft voting method outperforms the
+  [P15] Term 'voting': Moreover, systems employing soft voting, weighted soft voting, LLM-derived
+  [P15] Term 'voting': weight voting, and our proposed weighted soft voting all yield better accuracy
+  [P15] Term 'voting': While the LLM-based weighted soft voting method improves safety rela-
+  [P15] Term 'voting': tive to majority and simple soft voting, its enhancements are less pronounced
+  [P19] Term 'voting': Voting Mechanism
+  [P20] Term 'voting': Voting Mechanism
+  [P20] Term 'voting': Voting Mechanism
+  [P20] Term 'voting': Voting Mechanism
+  [P20] Term 'voting': Voting Mechanism
+  [P20] Term 'voting': Voting Mechanism
+  [P21] Term 'voting': Voting Mechanism
+  [P21] Term 'voting': Voting Mechanism
+  [P21] Term 'voting': Voting Mechanism
+  [P21] Term 'voting': alone achieves decent performance, the NVML system, through various voting
+  [P21] Term 'voting': baseline. In particular, although all voting strategies experienced some decline
+  [P21] Term 'voting': all metrics. Notably, among the various voting mechanisms evaluated, weighted
+  [P21] Term 'voting': soft voting consistently exhibits the best robustness—preserving the highest
+  [P22] Term 'voting': Voting Mechanism
+  [P22] Term 'voting': indicate that model redundancy and the use of fine-grained voting mechanisms,
+  [P22] Term 'voting': particularly weighted soft voting, significantly enhance the system’s ability to
+  [P22] Term 'voting': ploying advanced voting strategies—especially weighted soft voting—the NVML
+  [P22] Term 'voting': soft voting consistently achieves superior performance, maintaining high accu-
+  [P22] Term 'voting': redundancy and fine-grained voting mechanisms for safety-critical applications
+  [P22] Term 'voting': In this study, we investigated various voting strategies within an NVML
+  [P22] Term 'voting': and assign safety-aware weights for both weighted voting and weighted soft
+  [P22] Term 'voting': voting approaches. Our experimental results clearly indicate that safety-aware
+  [P22] Term 'voting': weighted soft voting not only improves overall accuracy and safety scores but
+  [P22] Term 'voting': with safety-aware weighted soft voting exhibits exceptional robustness under
+  [P22] Term 'voting': improvements over traditional majority and soft voting, its performance gains
+  [P22] Term 'voting': were modest compared to those achieved through weighted soft voting.
+  [P22] Term 'voting': sions and employing safety-aware weighted soft voting significantly enhances
+  [P22] Term 'FMEA': metric grounded in the FMEA method, we were able to assess system safety
+  [P24] Term 'voting': [9] L. Gao, Q. Wen, F. Machida, Safety-aware weighted voting for n-version
+  [P24] Term 'voting': [16] P. Singamsetty, S. Panchumarthy, A novel history based weighted voting
+  [P24] Term 'voting': voting algorithm for x-by-wire fault-tolerant systems, The Scientific World
+  [P25] Term 'FMEA': [21] S. Khaiyum, B. Pal, Y. Kumaraswamy, An approach to utilize fmea for
+
+==================== ibrahim2025enhancing (2025Ibrahim_EnhancedYOLOv8TSR.pdf) ====================
+  [P1] Term 'GTSDB': including GTSRB, TT100K, and GTSDB demonstrate marked improvements in detection
+  [P18] Term 'GTSDB': • GTSDB: Focused on real-world traffic scenarios.
+  [P18] Term 'GTSDB': GTSDB
+
+==================== lee2025adaptive (2025Lee_AdaptivePIDLongitudinalTracking.pdf) ====================
+  [P1] Term 'RLS': Autonomous Mobility Based on RLS
+  [P1] Term 'RLS': Rate Tracking of Autonomous Mobility Based on RLS with
+  [P1] Term 'RLS': constraints, such as value and rate limits, have been incorporated into the RLS algorithm
+  [P3] Term 'RLS': least square (RLS)-based estimator was designed to estimate the tire cornering stiffness
+  [P6] Term 'RLS': 2. Adaptive PID Controller Based on RLS with Multiple Constraints
+  [P6] Term 'RLS': are coefficients estimated online by RLS and control error, respectively.
+  [P7] Term 'RLS': Based on the above Equations (3)–(5), the RLS algorithm has been designed with multi-
+  [P8] Term 'RLS': Because the coefficients a and b are self-tuned by the RLS algorithm, and the control error
+  [P8] Term 'RLS': block diagram consists of two blocks, such as RLS with forgetting and rate limiter blocks
+  [P8] Term 'RLS': for a constrained RLS.
+  [P8] Term 'RLS': estimated coefficients as constraints of the RLS algorithm. In the RLS with a forgetting
+  [P9] Term 'RLS': has applied two external conditions to the RLS algorithm as constraints to prevent the
+  [P9] Term 'RLS': To ensure the stability of the RLS and control algorithms, determining the initial
+  [P9] Term 'RLS': estimate value of the RLS algorithm is important. Therefore, the initial estimate values of
+  [P9] Term 'RLS': RLS algorithm when the algorithm is activated with initial error and its integration.
+  [P9] Term 'RLS': mented to the RLS algorithm for the real-time calculation process.
+  [P9] Term 'RLS': It is worth noting that while projection-based RLS methods [19] directly enforce
+  [P9] Term 'RLS': independently without modifying the core RLS recursion (Equations (6)–(9)), (ii) flexibility—
+  [P10] Term 'RLS': online by RLS with a forgetting factor and rate-limited to avoid abrupt changes (see Figure 2
+  [P10] Term 'RLS': RLS boundedness: P0 ≻0, λ ∈(0, 1], and the regressor ϕ =
+  [P10] Term 'RLS': Lemma 1. (RLS with forgetting—boundedness/convergence). Under RLS boundedness and
+  [P10] Term 'RLS': the rate-limit/constraint implementation, the RLS estimate ˆθ(t) and covariance P(t) remain
+  [P10] Term 'RLS': mains positive definite. (RLS Equations (6)–(9); see also [35].) Here, θ⋆denotes the unknown
+  [P10] Term 'RLS': its RLS estimate and
+  [P15] Term 'RLS': reaches the target faster with fewer overshoots. The RLS estimator updates the PID gain
+  [P16] Term 'RLS': and (24)). Furthermore, the multi-forgetting RLS and rate limiter settings employed in
+  [P20] Term 'RLS': (Figure 4b). The multi-forgetting RLS and rate limit settings (Table 3) suppress abrupt gain
+  [P22] Term 'RLS': mated in real time by RLS with multiple forgetting factors. The Lyapunov direct method
+  [P22] Term 'RLS': was used to derive proportional and integral gains with external conditions for the RLS.
+  [P23] Term 'RLS': RLS
+
+==================== vieira2025comparing (2025Vieira_PreprocessingTSR.pdf) ====================
+  [P1] Term 'CLAHE': Techniques such as CLAHE, HUE, and YUV were evaluated for their impact on classification
+  [P1] Term 'CLAHE': techniques such as CLAHE (Contrast Limited Adaptive Histogram Equalization), HUE, and YUV. By
+  [P4] Term 'CLAHE': SVM classifier for Traffic Sign Recognition (TSR). The primary techniques used include CLAHE, HUE,
+  [P4] Term 'CLAHE': CLAHE (Contrast Limited Adaptive Histogram Equalization) is a technique used to improve the local
+  [P5] Term 'CLAHE': the methods used offer higher advantages. CLAHE is more advanced than basic histogram equalisation, and
+  [P6] Term 'CLAHE': For the CLAHE preprocessing, a dynamic adjustment was applied based on the standard deviation of the
+  [P6] Term 'CLAHE': CLAHE-HOG: Enhances image contrast using a dynamic CLAHE before applying HOG to improve
+  [P6] Term 'CLAHE': CLAHE-YUV-HOG: Sequentially applies CLAHE and YUV transformation before HOG, combining the
+  [P6] Term 'CLAHE': CLAHE-HUE-YUV-HOG: Combines all preprocessing techniques in sequence before applying HOG,
+  [P7] Term 'CLAHE': Various preprocessing techniques (HOG with Gaussian Blur, CLAHE-HOG, YUV-HOG, HUE-HOG,
+  [P7] Term 'CLAHE': CLAHE-YUV-HOG, HUE-YUV-HOG, and CLAHE-HUE-YUV-HOG) were applied to enhance and
+  [P7] Term 'CLAHE': In the context of our TSR using the GTSRB dataset, the chosen techniques (CLAHE, HUE, YUV, and
+  [P7] Term 'CLAHE': Gaussian Blur) are clearly effective. CLAHE enhances local contrast, making traffic signs more
+  [P8] Term 'CLAHE': CLAHE-HOG
+  [P8] Term 'CLAHE': CLAHE-YUV-HOG
+  [P8] Term 'CLAHE': CLAHE-HUE-YUV-HOG
+  [P8] Term 'CLAHE': CLAHE-HOG
+  [P8] Term 'CLAHE': CLAHE-YUV-HOG
+  [P8] Term 'CLAHE': CLAHE-HUE-YUV-HOG
+  [P8] Term 'CLAHE': except for CLAHE, which showed a slight degradation (about 0.5-1% in test metrics). HUE was nonetheless,
+  [P9] Term 'CLAHE': CLAHE and YUV revealed improvements in classification accuracy, YUV increasing the baseline HOG
+
+==================== wang2025yolollts (2025Wang_YOLOLLTSTrafficSign.pdf) ====================
+  [P1] Term 'mAP': best methods by 2.7% mAP50 and 1.6% mAP50:95 on TT100K-
+  [P1] Term 'mAP': night, 1.3% mAP50 and 1.9% mAP50:95 on CNTSSS, 7.5%
+  [P1] Term 'mAP': mAP50 and 9.8% mAP50:95 on GTSDB-night, and superior
+  [P1] Term 'night': Chinese Nighttime Traffic Sign Sample Set (CNTSSS), covering
+  [P1] Term 'night': diverse nighttime scenarios. Experiments show that YOLO-LLTS
+  [P1] Term 'night': night, 1.3% mAP50 and 1.9% mAP50:95 on CNTSSS, 7.5%
+  [P1] Term 'night': mAP50 and 9.8% mAP50:95 on GTSDB-night, and superior
+  [P2] Term 'night': real-time image information through cameras. By detecting nighttime traffic signs using YOLO-LLTS, the system alerts the
+  [P2] Term 'night': to deep night, providing a foundational resource for industry
+  [P3] Term 'mAP': 2) High-Resolution Feature Map for Small Object De-
+  [P3] Term 'mAP': resolution feature maps for detection. This module effec-
+  [P3] Term 'mAP': considering noise, estimating the illumination map by solving
+  [P3] Term 'night': 1) Chinese Nighttime Traffic Sign Sample Set: To address
+  [P3] Term 'night': images captured under various nighttime lighting condi-
+  [P3] Term 'night': tions ranging from dusk to deep night. It covers diverse
+  [P4] Term 'mAP': the receptive fields of multi-receptive field feature maps
+  [P4] Term 'mAP': resolution feature maps rich in context information.
+  [P4] Term 'night': Comprehensive collection of nighttime traffic sign images captured
+  [P4] Term 'night': et al. [44] proposed a Dual-Mode Serial Night Road Object
+  [P4] Term 'night': night by leveraging a lightweight object proposal module and
+  [P4] Term 'night': but also enhances the extraction of nighttime features through
+  [P5] Term 'night': A. Chinese Nighttime Traffic Sign Sample Set
+  [P5] Term 'night': TT100K [45] and GTSRB [46] lack samples from nighttime
+  [P5] Term 'night': under actual nighttime conditions. Although the CCTSDB2021
+  [P5] Term 'night': [47] dataset includes 500 nighttime images for testing, its
+  [P5] Term 'night': limited size lacks a large-scale nighttime dataset for training.
+  [P5] Term 'night': new nighttime traffic sign dataset called Chinese Nighttime
+  [P5] Term 'night': total of 4062 nighttime traffic sign images from various cities
+  [P5] Term 'night': across China, aiming to provide a rich set of nighttime traffic
+  [P5] Term 'night': and are critical for nighttime driving safety. The CNTSSS
+  [P5] Term 'night': night, and includes both clear and rainy nighttime weather.
+  [P6] Term 'night': To quantify the lighting differences in nighttime scenes, we
+  [P6] Term 'night': can be considered indicative of nighttime images. As shown in
+  [P7] Term 'mAP': C. High-Resolution Feature Map for Small Object Detection
+  [P7] Term 'mAP': The high-resolution feature maps of the same scale are fed
+  [P7] Term 'mAP': small objects. By integrating the feature maps F1, F2, F3, F4
+  [P8] Term 'mAP': arise from the initial feature map integration. Additionally,
+  [P8] Term 'mAP': maps through the Spatial Attention Mechanism (SAM). SAM
+  [P8] Term 'mAP': extracts spatial information from the feature maps using av-
+  [P8] Term 'mAP': spatial importance of the feature maps, and the process can be
+  [P9] Term 'mAP': low-light observation. Compared to directly mapping low-light
+  [P9] Term 'mAP': neously supplementing the enhanced feature map. Therefore,
+  [P9] Term 'night': performance at night while preserving its performance during
+  [P10] Term 'mAP': mean Average Precision at 50% IoU (mAP50), mean Average
+  [P10] Term 'mAP': Precision from 50% to 95% IoU (mAP50:95), and speed
+  [P10] Term 'mAP': mAP50 = 1
+  [P10] Term 'mAP': mAP50:95 = 1
+  [P10] Term 'night': Fig. 13. Use CycleGAN to generate a low-light image dataset, TT100K-night,
+  [P10] Term 'night': traffic signs under nighttime conditions, we conduct a com-
+  [P10] Term 'night': 1) TT100K-night: The TT100K dataset, organized and re-
+  [P10] Term 'night': 2) CNTSSS: Converting daytime data to nighttime condi-
+  [P10] Term 'night': the night. Therefore, we have constructed our own dataset
+  [P10] Term 'night': consisting of traffic sign images captured exclusively at night.
+  [P10] Term 'night': approximately 700 are captured at night, while the remaining
+  [P10] Term 'night': not include as much nighttime data as the CNTSSS dataset,
+  [P10] Term 'night': the model’s performance at night, we selected 500 nighttime
+  [P10] Term 'night': 4) GTSDB-night: The GTSDB dataset consists of 900
+  [P10] Term 'night': none at all. Similarly, we use CycleGAN to generate nighttime
+  [P11] Term '68': 68.4
+  [P11] Term '68': 68.7
+  [P11] Term '68': 68.7
+  [P11] Term '68': YOLOv12-L [68]
+  [P11] Term '68': YOLOv12-L [68]
+  [P11] Term '68': YOLOv12 [68]. These comparison models are all advanced
+  [P11] Term 'mAP': mAP50(%)
+  [P11] Term 'mAP': mAP50:95(%)
+  [P11] Term 'mAP': mAP50(%)
+  [P11] Term 'mAP': mAP50:95(%)
+  [P11] Term 'mAP': the mAP50 and mAP50-95 evaluation metrics, which measure
+  [P11] Term 'mAP': L by 1.5. The mAP50 of our model is 81.2%, surpassing
+  [P11] Term 'mAP': GOLD-YOLO-L by 1.3%, and the mAP50-95 is 60.1%, which
+  [P11] Term 'night': PERFORMANCE COMPARISON ON TT100K-NIGHT DATASET; THE FIRST AND SECOND BEST RESULTS ARE INDICATED IN BLUE AND GREEN.
+  [P11] Term 'night': exceptionally high performance on the TT100K-night dataset,
+  [P11] Term 'night': the TT100K-night dataset may be attributed to the fact that
+  [P11] Term 'night': TT100K-night is generated from daytime images, and the
+  [P12] Term '68': 68.0
+  [P12] Term '68': YOLOv12-L [68]
+  [P12] Term '68': YOLOv12-L [68]
+  [P12] Term 'mAP': mAP50(%)
+  [P12] Term 'mAP': mAP50:95(%)
+  [P12] Term 'mAP': mAP50(%)
+  [P12] Term 'mAP': mAP50:95(%)
+  [P12] Term 'mAP': sion and recall. Our method also excels in the mAP50 and
+  [P12] Term 'mAP': mAP50-95 metrics, which evaluate the model’s performance
+  [P12] Term 'mAP': metrics (Precision, Recall, F1, mAP50, mAP50:95) are within
+  [P12] Term 'mAP': also excels in the mAP50 and mAP50-95 metrics, achieving
+  [P12] Term 'night': PERFORMANCE COMPARISON ON GTSDB-NIGHT DATASET; THE FIRST AND SECOND BEST RESULTS ARE INDICATED IN BLUE AND GREEN
+  [P12] Term 'night': Despite the fact that the nighttime data used for training
+  [P12] Term 'night': traffic sign detection models on the GTSDB-night dataset.
+  [P12] Term 'night': performance on the GTSDB-night dataset demonstrates the
+  [P13] Term 'mAP': mAP50
+  [P13] Term 'mAP': mAP50:95
+  [P13] Term 'mAP': conditions, we perform comparisons using the mAP50 and
+  [P13] Term 'mAP': mAP50:95 metrics on the CNTSSS dataset.
+  [P13] Term 'mAP': improves the mAP50 from 75.1% to 77.6%, an increase of
+  [P13] Term 'mAP': 2.5%, and the mAP50:95 from 53.3% to 55.5%, an increase
+  [P13] Term 'mAP': shown in Tab. V, the PGFE module improves the mAP50 from
+  [P13] Term 'mAP': 75.1% to 78.3%, an increase of 3.2%, and the mAP50:95
+  [P14] Term 'mAP': PERFORMANCE OF MAP50 ON THE CNTSSS DATASET FOR
+  [P14] Term 'mAP': PERFORMANCE OF MAP50:95 ON THE CNTSSS DATASET FOR
+  [P14] Term 'mAP': and HRFM-SOD are combined, the mAP50 increases by
+  [P14] Term 'mAP': 4.4%, and the mAP50:95 increases by 5.8%. The experiments
+  [P14] Term 'mAP': map. As shown in Fig. 15, the feature map with PGFE clearly
+  [P14] Term 'mAP': the second to last row of Tab. V, the mAP50 and mAP50:95
+  [P14] Term 'mAP': tion, mAP50 and mAP50:95 increased by 2.0% and 2.9%,
+  [P14] Term 'mAP': mAP50, and mAP50-95, with respect to the number of training
+  [P14] Term 'night': PGFE achieves significant nighttime detection gains at an
+  [P15] Term 'mAP': in mAP50 and 4.7 in mAP50:95. On edge devices, the peak
+  [P15] Term 'mAP': conditions. We introduce the High-Resolution Feature Map for
+  [P15] Term 'night': Fig. 16. An analysis of several critical performance metrics of our model during the training phase, evaluated on the TT
+  [P15] Term 'night': provided by Jetpack 5.1. We selected 500 nighttime images
+  [P15] Term 'night': vironments. To address the lack of nighttime-specific traffic
+  [P15] Term 'night': Nighttime Traffic Sign Sample Set (CNTSSS). This dataset
+  [P15] Term 'night': from dusk to midnight, covering diverse scenarios such as ur-
+  [P16] Term '68': YOLOv12-L [68]
+  [P16] Term '68': YOLOv12-L [68]
+  [P16] Term 'mAP': mAP50(%)
+  [P16] Term 'mAP': mAP50:95(%)
+  [P16] Term 'mAP': mAP50(%)
+  [P16] Term 'mAP': mAP50:95(%)
+  [P16] Term 'night': TT100K-night, CNTSSS, CCTSDB2021, and GTSDB-night
+  [P17] Term '68': 668–678, 2024.
+  [P18] Term '68': Recognit. (CVPR), Jun. 2018, pp. 8759–8768.
+  [P18] Term '68': 2020, pp. 8684–8694.
+  [P18] Term '68': [68] Y. Tian, Q. Ye, and D. Doermann, “Yolov12: Attention-centric real-time
+  [P18] Term 'night': [44] Q. Yang, Y. Ma, L. Li, and Z. Zhao, “Dual-mode serial night road
+

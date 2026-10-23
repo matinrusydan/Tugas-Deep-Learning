@@ -1,0 +1,62 @@
+warning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+=== Checking Sielemann 2025 ===
+P.1 [GTSRB]: e of realism of Synset Signset Germany on the real-world German Traffic Sign Recognition Benchmark (GTSRB) and in comparison to CATERED, a state-of-the-art synthetic traffic sign recognition dataset. I. IN
+P.2 [GTSRB]: 1 013 1 473 51 28.9 real Croatia STS (set 1&2) [6] 2011 det & rec 3 777 6 652 19 350.1 real Sweden GTSRB [7] 2011 rec 51 882 51 882 43 1 206.6 real Germany LISA [8] 2012 det & rec 6 610 7 855 49 160.3 rea
+P.2 [GTSRB]: s (MCDNN) achieving half the error rate of humans on the German Traffic Sign Recognition Benchmark (GTSRB) dataset [25]. At the same time, with new traffic signs constantly being released and coverage of e
+P.2 [GTSRB]: of the datasets are only valid for certain countries. The best known among the listed datasets are GTSRB [7], Tsinghua-Tencent 100K (TT100K) [10], the ⌐ 2024 IEEE. Personal use of this material is permitt
+P.3 [GTSRB]: ional Conference on Intelligent Transportation Systems (ITSC 2024), Edmonton, Canada, 2024. (a) [7] GTSRB (b) [26] Augmentation (c) [16] CATERED (d) [11] CURE-TSR (e) Ours Synset Signset (f) [27] Augmentat
+P.3 [GTSRB]: 7] GAN (h) [28] DCGAN (i) [28] LSGAN (j) [28] WGAN Fig. 3: Comparison of real images represented by GTSRB (left) and state-of-the-art image synthetization methods for traffic sign recognition. For achievin
+P.5 [GTSRB]: determine the degree of realism in the synthetic data, we evaluate our dataset in comparison to the GTSRB dataset [7] based on the subset of the first 43 classes in Synset Signset that overlaps with GTSRB.
+P.5 [GTSRB]: GTSRB dataset [7] based on the subset of the first 43 classes in Synset Signset that overlaps with GTSRB. Additionally, we utilize the CATERED [16], [38] dataset for training and evaluation as a synthetic
+P.6 [accuracy]: n the Wikipedia overview of German traffic signs from 2017 onwards (cf. footnote 3). TABLE II Top-1 accuracy of each combination of training and testing on the consid- ered datasets. The results indicate the
+P.6 [accuracy]: ing the official trainûvalidation splits for the other datasets. The results as measured with top-1 accuracy are shown in Tab. II. They show an accuracy above 80 % for the evaluation on all three datasets whe
+
+=== Checking Marcomini 2025 ===
+P.1 [camera]: ng data or models [11]. Data acquisition involves collecting raw data from various sources, such as cameras, sensors, or existing databases. Data labeling involves annotating the collected data with relevan
+P.4 [view]: ing and problem-solving. Data collection can be done through various methods, such as surveys, interviews, observations, and experiments, and it can be quantitative or qualitative. In transport engineerin
+P.4 [camera]: e it [33, 34]. One way to collect data in transport engineering is by using remote sensors, such as cameras. Images can be used to analyze and detect cracks in the pavement [35], to monitor urban traffic us
+P.4 [camera]: pensive, and dangerous [39]. In transport engineering, collecting vehicle images generally involves cameras mounted on the side of high-speed highways, exposed to vehicle fumes, and on different weather and
+P.5 [view]: ly being used as a source of data to train neural networks applied to transport engineering and are viewed as simulators. In [51], the authors use a city builder game to visualize urban modeling technique
+P.7 [view]: ite for the game [54]. The images were extracted and selected to contain at least one axle in plain view so the neural network could extract the necessary information. Images are usually artistic since pe
+P.7 [camera]: were recorded on separate days, including a variation of weather and lighting conditions, with the camera positioned on the side of the road, on the right-side lateral clearance, as seen in Figure 7. Figur
+P.11 [99\.1]: ent performance. They achieved high mAP values (99.06% and 98.30%, respectively) and recall values (99.16% and 98.32%, respectively). These models also had high precision and F1-scores. Like the models tr
+P.12 [99\.1]: spp 98.32 98.32 98.32 98.26 YOLOv8n 73.95 90.72 81.48 78.32 YOLOv8l 94.12 94.92 94.51 92.06 YOLOv8x 99.16 98.33 98.74 97.60 YOLOv11n 76.47 95.79 85.05 89.98 YOLOv11l 93.28 99.11 96.10 97.67 YOLOv11x 99.16
+P.12 [99\.1]: 2 94.92 94.51 92.06 YOLOv8x 99.16 98.33 98.74 97.60 YOLOv11n 76.47 95.79 85.05 89.98 YOLOv11l 93.28 99.11 96.10 97.67 YOLOv11x 99.16 99.16 99.16 98.88 Synthetic Trucks YOLOv3-tiny 5.04 14.29 7.45 1.78 YOL
+
+=== Checking Lazar 2026 ===
+P.1 [0\.49]: 500+ hours of driving data, shows that the proposed pipeline achieves an Object Miss Ratio (OMR) of 0.49% across 221,068 evaluation sequences, demonstrating globally generalizable traffic sign perception
+P.1 [OMR]: s and 2,500+ hours of driving data, shows that the proposed pipeline achieves an Object Miss Ratio (OMR) of 0.49% across 221,068 evaluation sequences, demonstrating globally generalizable traffic sign pe
+P.1 [dual motion]: ion on geo- metric invariants rather than region-specific visual appearance. We further introduce a dual motion-model tracker that explicitly accounts for non-linear perspective transformations during vehi- cle
+P.1 [non-linear]: igns occupy as little as 10 ╫ 10 pixels at 200 m), and fragile temporal tracking under the strongly non-linear perspective distortion that occurs as a vehicle approaches a sign. In this paper, we address the pr
+P.1 [non-linear]: ic visual appearance. We further introduce a dual motion-model tracker that explicitly accounts for non-linear perspective transformations during vehi- cle approach, substantially improving temporal consistency
+P.1 [perspective]: as little as 10 ╫ 10 pixels at 200 m), and fragile temporal tracking under the strongly non-linear perspective distortion that occurs as a vehicle approaches a sign. In this paper, we address the problem of rob
+P.1 [perspective]: ppearance. We further introduce a dual motion-model tracker that explicitly accounts for non-linear perspective transformations during vehi- cle approach, substantially improving temporal consistency over linear
+P.2 [0\.49]: t manual ground- truth annotations across diverse global regions, achieving an Object Miss Ratio of 0.49% across 2,500+ hours of driving data. The remainder of this paper is organized as follows. Section
+P.2 [dual motion]: stortions and rapid scale changes that occur as a vehicle approaches a sign. We address this with a dual motion model that explicitly handles both linear and non-linear regimes, improving temporal stability and
+P.2 [dual motion]: tency to achieve region-invariant performance and extends the effective detection range to 200 m. ò Dual Motion Model for Consistent Tracking: We propose a tracking algorithm that explicitly models non- linear p
+
+=== Checking Urbina-Dominguez 2026 ===
+P.1 [73]: lidation across five urban circuits spanning 14.11 km demonstrated a detection rate of 94.7% with a 73% reduction in redundant alerts. Keywords: advanced driver assistance system; Andean historic center
+P.1 [94\.7]: plemented. Validation across five urban circuits spanning 14.11 km demonstrated a detection rate of 94.7% with a 73% reduction in redundant alerts. Keywords: advanced driver assistance system; Andean hist
+P.1 [temporal]: across all 14 classes (Gini < 0.002). A voice alert system with five priority levels and rule-based temporal filtering for detection stabilization was implemented. Validation across five urban circuits spanni
+P.1 [voice]: ution (CC BY) license. Article ADAS-TSR: A Deep Learning-Based Traffic Sign Recognition System with Voice Alerts for Andean Historic City Centers Eduardo J. Urbina-Dominguez 1, Hemerson Lizarbe-Alarcon 1 ,
+P.1 [voice]: R, a deep learning-based advanced driver assistance system for vertical traffic sign detection with voice alerts, specifically designed for the Historic Center of Ayacucho, Peru, which is located at 2761 m
+P.1 [voice]: (0.82), and fairness analysis confirmed equitable detection across all 14 classes (Gini < 0.002). A voice alert system with five priority levels and rule-based temporal filtering for detection stabilizatio
+P.1 [voice]: -model benchmark; real-time detection; road safety; RT-DETR; traffic sign recognition; transformer; voice alert; YOLO 1. Introduction Road safety constitutes one of the primary public health challenges wor
+P.1 [alert]: (CC BY) license. Article ADAS-TSR: A Deep Learning-Based Traffic Sign Recognition System with Voice Alerts for Andean Historic City Centers Eduardo J. Urbina-Dominguez 1, Hemerson Lizarbe-Alarcon 1 , Yuri
+P.1 [alert]: eep learning-based advanced driver assistance system for vertical traffic sign detection with voice alerts, specifically designed for the Historic Center of Ayacucho, Peru, which is located at 2761 m a.s.l
+P.1 [alert]: , and fairness analysis confirmed equitable detection across all 14 classes (Gini < 0.002). A voice alert system with five priority levels and rule-based temporal filtering for detection stabilization was
+
+=== Checking Weng 2026 ===
+P.1 [latency]: Multi-Resolution End-to-End Deep Neural Network for Optimizing Latency-Accuracy Tradeoff in Autonomous Driving Qitao Weng and Heechul Yun University of Kansas Lawrence, K
+P.1 [latency]: o Weng and Heechul Yun University of Kansas Lawrence, KS, USA {wengqt, heechul.yun}@ku.edu AbstractùLatencyûaccuracy tradeoffs are fundamental in real- time applications of deep neural networks (DNNs) for cy
+P.1 [latency]: oth prediction quality and the end-to-end delay from sensing to actuation. We observe that (1) when latency is accounted for, the latency-optimal network configuration varies with scene context and compute a
+P.1 [latency]: end-to-end delay from sensing to actuation. We observe that (1) when latency is accounted for, the latency-optimal network configuration varies with scene context and compute availability; and (2) a single
+P.1 [latency]: ugh per- resolution batch normalization, enabling runtime selection of an ideal input scale under a latency budget, as well as resolution retargeting, which allows multi-resolution training without access to
+P.1 [latency]: ning dataset. We implement and evaluate our multi-resolution end-to-end CNN in CARLA to explore the latencyûsafety frontier. Results show consistent improvements in per-route safety metricsùlane invasions, r
+P.1 [latency]: cal vehicle via actuators. Safety in this loop depends jointly on prediction quality and end-to-end latency: any delay between sensing and actuation causes commands to operate on stale information. In urban
+P.1 [latency]: and cross traffic. Because convo- lutional inference cost grows with input resolution, accuracy and latency are inherently coupled, motivating approaches that explicitly reason about both. DNN-based E2E poli
+P.1 [latency]: 4], [1] typically fix input reso- lution and compute, optimizing accuracy while leaving loop- level latency implicit. Some recent studies investigate the latency and accuracy tradeoffs in E2E systems [5], [6
+P.1 [latency]: optimizing accuracy while leaving loop- level latency implicit. Some recent studies investigate the latency and accuracy tradeoffs in E2E systems [5], [6]. Other work characterizes these tradeoffs within per
+
+=== Checking Chen 2022 ===

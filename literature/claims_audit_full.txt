@@ -1,0 +1,321 @@
+
+==================================================
+ID: kuppers2021bayesian | PDF: 2021Kuppers_BayesianConfidenceCalibration.pdf
+Claim: ECE reduction, BCC
+  [Regex: ECE] Found 23 occurrences:
+    P.1: "e scores do not reﬂect the observed accuracy or precision. Recent work has introduced methods for post-hoc conﬁdence calibr"
+    P.1: "ration either for classiﬁcation [3], [5], [1], [4] or more recently for object detection [6], [4]. Those calibration method"
+    P.1: "eﬂect the observed frequency or to even reject a sample if necessary. Our concept as well as a qualitative example are show"
+  [Regex: BCC] NOT FOUND
+  [Regex: Bayesian] Found 26 occurrences:
+    P.1: "e of any copyrighted component of this work in other works. Bayesian Conﬁdence Calibration for Epistemic Uncertainty Modelling F"
+    P.1: "n, e.g., due to an insufﬁcient knowledge base? We introduce Bayesian conﬁdence calibration - a framework to obtain calibrated co"
+    P.1: "on with an uncertainty of the calibration method. Commonly, Bayesian neural networks (BNN) are used to indicate a network’s unce"
+
+==================================================
+ID: chen2022openpilot | PDF: 2022Chen_DevilsOfOpenpilotL2.pdf
+Claim: Driving Score 82.4, latency 50 ms
+  [Regex: 82\.4] NOT FOUND
+  [Regex: 50\s*ms] NOT FOUND
+  [Regex: 20\s*FPS] NOT FOUND
+  [Regex: 30\s*FPS] Found 2 occurrences:
+    P.11: "his is understandable, for the framerate in nuScenes is not 30 FPS. We further ﬁnetune the Supercombo model using our pipeline"
+    P.14: "t are so far away? Considering that Openpilot inferences at 30 FPS, then theoretically only the trajectory points within 0.033"
+  [Regex: displacement] NOT FOUND
+
+==================================================
+ID: kuros2022deep | PDF: 2022Kuros_DeepQuantumNN.pdf
+Claim: Accuracy 95-97% or 96.80%
+  [Regex: 96\.8] NOT FOUND
+  [Regex: 95] Found 10 occurrences:
+    P.8: "ion Recall F-beta size CNN QNN CNN QNN CNN QNN CNN QNN 4 0.9957 0.9254 0.9914 0.9211 0.9918 0.9310 0.9912 0.9216 8 0.9914"
+    P.8: "9986 0.9369 0.9947 0.9947 0.9369 0.9943 0.9476 0.9403 64 0.9957 0.9383 0.9959 0.9983 0.9957 0.9423 0.9954 0.9378 128 0.998"
+    P.8: "9947 0.9947 0.9369 0.9943 0.9476 0.9403 64 0.9957 0.9383 0.9959 0.9983 0.9957 0.9423 0.9954 0.9378 128 0.9986 0.9440 0.997"
+  [Regex: 97] Found 6 occurrences:
+    P.8: "9914 0.9426 0.9949 0.9426 0.9943 0.9456 0.9944 0.9216 16 0.9971 0.9426 1.0000 0.9426 1.0000 0.9453 1.0000 0.9419 32 0.9986"
+    P.8: "959 0.9983 0.9957 0.9423 0.9954 0.9378 128 0.9986 0.9440 0.9973 0.9440 0.9986 0.9494 0.9979 0.9446 256 0.9943 0.9369 0.997"
+    P.8: "954 0.9378 128 0.9986 0.9440 0.9973 0.9440 0.9986 0.9494 0.9979 0.9446 256 0.9943 0.9369 0.9973 0.9369 0.9971 0.9428 0.997"
+  [Regex: accuracy] Found 14 occurrences:
+    P.1: "(Deep Convolutuional Neural Networks), yet still provide an accuracy of over 90% and are a deﬁnitely promising solution for adva"
+    P.6: "yjak 3 Previous work Due to their fast convergence and high accuracy, quantum neural networks can ﬁnd applications in many areas"
+    P.7: "escent (PGD) attack. The implementations used achieved high accuracy (more than 90%). 4 QNN for traﬃc sign recognition The GTSRB"
+
+==================================================
+ID: lee2022faust | PDF: 2022Lee_SFUDAUncertaintyTSR.pdf
+Claim: Accuracy 95.80% on GTSRB
+  [Regex: 95\.8] Found 2 occurrences:
+    P.6: "98.50.1 96.70.4 98.60.5 STAR [24] 98.80.1 - 97.80.1 97.70.1 95.80.2 RWOT [26] 98.80.1 - 98.50.1 97.50.2 - TSA [27] 98.70.2 -"
+    P.8: "ly 70.0 47.8 77.4 84.9 77.1 57.9 56.6 Only Le 99.1 8.7 97.7 95.8 98.7 66.7 78.9 Only Lu 99.4 42.9 98.2 99.0 5.1 64.1 74.0 Li"
+  [Regex: GTSRB] Found 3 occurrences:
+    P.5: "NSIG) [49] and the German Traﬃc Sign Recognition Benchmark (GTSRB) [50], sharing 43 classes. SYNSIG con- tains 100K synthetic"
+    P.5: "ses. SYNSIG con- tains 100K synthetic traﬃc sign images and GTSRB has more than 50K actual traﬃc sign images. We evaluate the"
+    P.5: "ctual traﬃc sign images. We evaluate the UDA task of SYNSIG→GTSRB (SG). Oﬃce-Home. Oﬃce-Home [51] contains 15,500 larger ima"
+  [Regex: SYNSIG] Found 3 occurrences:
+    P.5: "lso experiment on two traﬃc sign datasets: Synthetic Signs (SYNSIG) [49] and the German Traﬃc Sign Recognition Benchmark (GTSR"
+    P.5: "ign Recognition Benchmark (GTSRB) [50], sharing 43 classes. SYNSIG con- tains 100K synthetic traﬃc sign images and GTSRB has m"
+    P.5: "n 50K actual traﬃc sign images. We evaluate the UDA task of SYNSIG→GTSRB (SG). Oﬃce-Home. Oﬃce-Home [51] contains 15,500 larg"
+
+==================================================
+ID: cao2023ocsort | PDF: 2023Cao_OCSORTObservationCentricTracking.pdf
+Claim: HOTA 63.2, MOTA 77.5, >700 FPS
+  [Regex: 63\.2] Found 2 occurrences:
+    P.7: "[70] 63.1 80.3 77.3 2.55 8.37 2,196 2,277 62.0 68.2 OC-SORT 63.2 78.0 77.5 1.51 10.8 1,950 2,040 63.2 67.5 Table 2. Results"
+    P.7: ",277 62.0 68.2 OC-SORT 63.2 78.0 77.5 1.51 10.8 1,950 2,040 63.2 67.5 Table 2. Results on MOT20-test with private detections"
+  [Regex: 77\.5] Found 2 occurrences:
+    P.7: "80.3 77.3 2.55 8.37 2,196 2,277 62.0 68.2 OC-SORT 63.2 78.0 77.5 1.51 10.8 1,950 2,040 63.2 67.5 Table 2. Results on MOT20-t"
+    P.7: "7.1 67.5 3.19 13.5 3,131 9,875 52.7 58.5 TransMOT [12] 61.9 77.5 75.2 3.42 8.08 1,615 2,421 60.1 66.3 MeMOT [5] 54.1 63.7 66"
+  [Regex: 700] Found 1 occurrences:
+    P.1: "n. Given off-the-shelf detections as input, OC-SORT runs at 700+ FPS on a single CPU. It achieves state-of-the-art on multi"
+  [Regex: HOTA] Found 23 occurrences:
+    P.6: "IoU threshold during association is 0.3. Metrics. We adopt HOTA [37] as the main metric as it maintains a better balance be"
+    P.6: "r severe pedestrian oc- clusion, setting a state-of-the-art HOTA of 62.1. As our method is designed to be simple for better"
+    P.7: "detections. ByteTrack and OC-SORT share detections. Tracker HOTA↑ MOTA↑ IDF1↑ FP(104)↓ FN(104)↓ IDs↓ Frag↓ AssA↑ AssR↑ FairM"
+  [Regex: MOTA] Found 15 occurrences:
+    P.6: "performance evaluation. Other metrics we re- port, such as MOTA, are highly related to detection perfor- mance. It is fair"
+    P.6: "ck uses more detections of low-confidence to achieve higher MOTA scores but we keep the detection con- fidence threshold the"
+    P.7: "ions. ByteTrack and OC-SORT share detections. Tracker HOTA↑ MOTA↑ IDF1↑ FP(104)↓ FN(104)↓ IDs↓ Frag↓ AssA↑ AssR↑ FairMOT [71"
+
+==================================================
+ID: devos2023effectiveness | PDF: 2023DeVos_ISATruckDriversSimulator.pdf
+Claim: 40-60% speeding reduction
+  [Regex: 40] Found 9 occurrences:
+    P.1: "rix 2 , Kris Brijs 2 and Tom Brijs 2 1 DriveSimSolutions, 2440 Geel, Belgium 2 Transportation Research Institute (IMOB), S"
+    P.3: "e frame rate was inconsistent and varied between 25 fps and 40 fps. The built-in speaker of the center monitor provided au"
+    P.4: "MI and features a color display with a resolution of 320 × 240 pixels [23]. Auditory interventions were provided in high-r"
+  [Regex: 60] Found 35 occurrences:
+    P.1: "riving on a rural 1 × 1 road with a speed limit of 70 km/h (60 km/h for trucks). Further research is needed to validate th"
+    P.3: "inch monitors for a 135◦ﬁeld of view with a resolution of 5760 × 1080 pixels. The simulation software did run at a target"
+    P.4: "1). For instance, on the road section with a speed limit of 60 km/h for trucks, the speed limit for cars was 70 km/h, and"
+  [Regex: speeding] Found 54 occurrences:
+    P.1: "ss of an Intelligent Speed Assistance System with Real-Time Speeding Interventions for Truck Drivers: A Belgian Simulator Study."
+    P.1: "ss of an Intelligent Speed Assistance System with Real-Time Speeding Interventions for Truck Drivers: A Belgian Simulator Study"
+    P.1: "Belgium * Correspondence: bart.devos@uhasselt.be Abstract: Speeding is one of the leading risk factors in road safety. Not only"
+  [Regex: distance] Found 22 occurrences:
+    P.1: "rage speed, minimum speed, maximum speed, and percentage of distance above the speed limit) when drivers received information an"
+    P.1: "e to focus on. In general, trucks annually travel a greater distance than any other type of road vehicle. This assumption is bac"
+    P.1: "from 2015 show that trucks were responsible for 8.3% of the distance traveled by vehicles registered in Belgium, while only 2% o"
+
+==================================================
+ID: farzipour2023local | PDF: 2023Farzipour_LocalVisionTransformer.pdf
+Claim: Accuracy 99.12% on GTSRB
+  [Regex: 99\.12] NOT FOUND
+  [Regex: accuracy] Found 12 occurrences:
+    P.1: "based models and some of the best convolutional networks in accuracy. Specifically, our proposed final model reached 99.66% accu"
+    P.1: "racy. Specifically, our proposed final model reached 99.66% accuracy in the German traffic sign recognition benchmark and 99.8%"
+    P.2: "mentation to add more robustness to the model, which raised accuracy. This paper has been arranged in the following order: Secti"
+
+==================================================
+ID: hu2023survey | PDF: 2023Hu_SurveySim2RealAutonomousDriving.pdf
+Claim: ETS2 mention, reality gap
+  [Regex: Euro Truck] NOT FOUND
+  [Regex: ETS2] Found 1 occurrences:
+    P.12: "stem for more challenging tests 2019 Chen et al. [115] GTA5/ETS2 parallel planning End-to-end parallel planning for emergenc"
+  [Regex: reality gap] Found 9 occurrences:
+    P.1: "al and real worlds. This gap is commonly referred to as the reality gap (RG). In recent years, researchers have explored various ap"
+    P.1: "researchers have explored various approaches to address the reality gap issue, which can be broadly classified into three categorie"
+    P.1: "us driving, sim2real, digital twins, parallel intelligence, reality gap. I. INTRODUCTION A UTONOMOUS driving, as an important part"
+
+==================================================
+ID: alhindawi2024evaluation | PDF: 2024AlHindawi_ACCInCARLASimulator.pdf
+Claim: PID ACC in CARLA rain/dry
+  [Regex: PID] Found 15 occurrences:
+    P.1: "tion results show that a Proportional– Integral–Derivative (PID) control of autonomous vehicles using  a depth camera and r"
+    P.1: "vehicles in rainy  conditions than in dry conditions. Also, PID control prevents  the leading vehicle from rear collisions."
+    P.1: "is utilized in this research to study the efficiency  of a PID for an autonomous vehicle that consists of a vision- based"
+  [Regex: rain] Found 81 occurrences:
+    P.1: "e speed of the  leading vehicle and the ego vehicle when it rains. In addition,  longer travel time was observed for both ve"
+    P.1: "tion,  longer travel time was observed for both vehicles in rainy  conditions than in dry conditions. Also, PID control prev"
+    P.1: "s CARLA) and  real-world environments continues to narrow, trained models  can be deployed on road infrastructure, providing"
+  [Regex: dry] Found 3 occurrences:
+    P.1: "the CARLA  Simulator: A Study on Performance under Wet and  Dry Weather Conditions  Roza Al-Hindawi  Civil Engineering Depa"
+    P.1: "was observed for both vehicles in rainy  conditions than in dry conditions. Also, PID control prevents  the leading vehicle"
+    P.1: "ghlighted the  ACC’s performance characteristics in wet and dry conditions  at noon on the unsignalized intersection at Tow"
+  [Regex: weather] Found 26 occurrences:
+    P.1: "CARLA  Simulator: A Study on Performance under Wet and  Dry Weather Conditions  Roza Al-Hindawi  Civil Engineering Department"
+    P.1: "onomous Vehicles (AVs) to respond in real-time by  changing weather conditions using the Car Learning to Act  (CARLA) simulatio"
+    P.1: "hicle to  recognize its surroundings in real-time regarding weather  conditions. However, the vehicle must also be capable of"
+
+==================================================
+ID: alsiyeu2024enhancing | PDF: 2024Alsiyeu_AugmentationGTSRB.pdf
+Claim: Accuracy 98.70%, Macro F1 14.2% jump
+  [Regex: 98\.7] NOT FOUND
+  [Regex: 14\.2] NOT FOUND
+  [Regex: macro] NOT FOUND
+  [Regex: F1] NOT FOUND
+
+==================================================
+ID: chen2024yolots | PDF: 2024Chen_YOLOTSRealTime.pdf
+Claim: mAP@0.5 91.80%, 118 FPS, 8.4 ms
+  [Regex: 91\.8] Found 2 occurrences:
+    P.8: "94.9 91.7 4 11.1 99.1 92.0↑ 5 11.2 103.3 91.9 6 12.5 111.8 91.8 C. Ablation Study This section presents ablation experiment"
+    P.8: "%) F1 mAP50(%) d=1 89.4 84.9 0.871 91.6 d=2 88.5 85.9 0.872 91.8 d=3 89.1 86.1 0.876 92.0↑ d=4 88.7 85.5 0.871 91.7 d=5 87.0"
+  [Regex: 118] Found 1 occurrences:
+    P.11: "n computer vision and pattern recognition, 2016, pp. 2110– 2118. [22] J. Zhang, X. Zou, L.-D. Kuang, J. Wang, R. S. Sherrat"
+  [Regex: 8\.4] NOT FOUND
+  [Regex: mAP] Found 76 occurrences:
+    P.1: "e by optimizing the receptive fields of multi-scale feature maps to align more closely with the size distribution of traffi"
+    P.1: "multi- scale object detection on a high-resolution feature map abundant in contextual information, achieving remarkable en"
+    P.1: "ny studies have focused on creating high-resolution feature maps [14]–[16]. This approach aims to provide richer feature re"
+
+==================================================
+ID: chen2024msgcyolo | PDF: 2024Chen_MSGCYOLO.pdf
+Claim: mAP@0.5 88.60% / 12.4% jump, 3.4M param, 94.3 FPS
+  [Regex: 88\.6] NOT FOUND
+  [Regex: 12\.4] NOT FOUND
+  [Regex: 3\.4] Found 4 occurrences:
+    P.7: "y and range of smaller traffic signs and increase accuracy. 3.4. EfficientSlide Loss The original Yolov8n network model use"
+    P.11: ".s−1) ✘ ✘ ✘ ✘ 63.8 48.0 3.15 172.3 ✔ ✘ ✘ ✘ 64.5 48.5 2.86 173.4 ✘ ✔ ✘ ✘ 68.3 51.9 3.35 151.9 ✘ ✘ ✔ ✘ 65.0 48.9 3.15 172.3 ✘"
+    P.11: "9 3.35 151.9 ✘ ✘ ✔ ✘ 65.0 48.9 3.15 172.3 ✘ ✘ ✘ ✔ 67.9 51.3 3.42 160.3 ✔ ✔ ✘ ✘ 68.7 52.4 3.06 152.3 ✔ ✘ ✔ ✘ 65.3 49.8 2.86"
+  [Regex: 94\.3] NOT FOUND
+  [Regex: 10\.6] NOT FOUND
+
+==================================================
+ID: komisarenko2024improving | PDF: 2024Komisarenko_FocalLossTemperature.pdf
+Claim: ECE reduction >90%
+  [Regex: 90] Found 2 occurrences:
+    P.6: "CIFAR-10 and CIFAR-100 datasets. For TinyImageNet, we used 90000 / 10000 image split for train and validation sets and th"
+    P.8: ". Sparse Sequence-to-Sequence Models. arXiv preprint arXiv:1905.05702, 2019. [15] M. D. Reid and R. C. Williamson. Composi"
+  [Regex: ECE] Found 40 occurrences:
+    P.1: "discriminative power, while the Expected Calibration Error (ECE) evaluates calibration, measuring how well model confidence"
+    P.1: "iacheslav.komisarenko@ut.ee. with true class probabilities. ECE is essentially the average abso- lute difference between pr"
+    P.1: "training set. Focal loss, parametrized by positive γ, is a recent alternative to cross-entropy, with enhanced calibration o"
+  [Regex: temperature] Found 101 occurrences:
+    P.1: "Improving Calibration by Relating Focal Loss, Temperature Scaling, and Properness Viacheslav Komisarenkoa,* and Meeli"
+    P.1: "t on the test data, mandating calibration meth- ods such as temperature scaling. The focal loss is not proper, but training with it"
+    P.1: "zation gap. Secondly, we reveal a strong connection between temperature scaling and focal loss through its confidence-raising trans"
+
+==================================================
+ID: liang2024tuning | PDF: 2024Liang_TuningFeedbackControllerGains.pdf
+Claim: Driving Score 73.2 to 77.8 and 48.6 to 58.1
+  [Regex: 73\.2] Found 5 occurrences:
+    P.1: "ed. This causes the driving score in CARLA to increase from 73.21 to 77.38, with the results averaged over 16 driving scenar"
+    P.2: "e results are evaluated in CARLA, with the driving score of 73.21 for TCP increased to 77.38 by simply tuning the gains of i"
+    P.4: "work. Driving score Route completion Infraction penalty TCP 73.21 85.63 0.855 TCP-tuned 77.38 89.36 0.866 analysis of 4 diff"
+  [Regex: 77\.] Found 5 occurrences:
+    P.1: "causes the driving score in CARLA to increase from 73.21 to 77.38, with the results averaged over 16 driving scenarios. Mor"
+    P.2: "CARLA, with the driving score of 73.21 for TCP increased to 77.38 by simply tuning the gains of its longitudinal PID contro"
+    P.4: "mpletion Infraction penalty TCP 73.21 85.63 0.855 TCP-tuned 77.38 89.36 0.866 analysis of 4 different routes, 2 from Town02"
+  [Regex: 48\.6] NOT FOUND
+  [Regex: 58\.1] NOT FOUND
+
+==================================================
+ID: gao2025robust | PDF: 2025Gao_RobustTSRWeightedVoting.pdf
+Claim: 68% reduction in critical errors
+  [Regex: 68] Found 5 occurrences:
+    P.17: "13 (+41) EfficientNetB0 96.77 (-1.39) 95.21 (-1.94) 25 (+9) 68 (+43) Table 12: Adversarial GTSRB set results - model (with"
+    P.20: "89.82 (-3.06) 52 (+19) 196 (+42) Majority 97.66 (-0.23) 96.68 (+0.05) 15 (-1) 67 (+7) Weighted 97.82 (-0.35) 96.24 (-0.91"
+    P.20: "(-46.98) 539 (+506) 2053 (+1899) Majority 61.74 (-36.15) 55.68 (-40.95) 338 (+322) 1646 (+1586) Weighted 60.74 (-37.42) 76"
+  [Regex: critical] Found 24 occurrences:
+    P.1: "rn- ing, yet ensuring the safety of these systems remains a critical challenge. Traffic sign recognition, an essential component"
+    P.2: "arning (ML) has become a fundamental tech- nology in safety-critical domains, including autonomous driving. In particu- lar, com"
+    P.2: "more refined voting mechanisms for NVML sys- tems in safety-critical applications. We investigate multiple decision strategies i"
+  [Regex: voting] Found 114 occurrences:
+    P.1: "Safe Traffic Sign Recognition using N-version with Weighted Voting Linyun Gaoa, Qiang Wena,∗, Fumio Machidaa aDepartment of Co"
+    P.1: "VML) framework that integrates a safety-aware weighted soft voting mechanism. Our approach uti- lizes Failure Mode and Effects"
+    P.1: "robustness of three-version NVML systems employing various voting mechanisms against adversarial samples generated using the"
+
+==================================================
+ID: ibrahim2025enhancing | PDF: 2025Ibrahim_EnhancedYOLOv8TSR.pdf
+Claim: mAP@0.5 98.40% GTSDB, 89.6% TT100K, 14.2 ms
+  [Regex: 98\.4] NOT FOUND
+  [Regex: 89\.6] NOT FOUND
+  [Regex: 14\.2] NOT FOUND
+
+==================================================
+ID: lee2025adaptive | PDF: 2025Lee_AdaptivePIDLongitudinalTracking.pdf
+Claim: RMSE 0.31 km/h, 35% settling time reduction
+  [Regex: 0\.31] NOT FOUND
+  [Regex: 35] Found 5 occurrences:
+    P.7: "re the equations for gain, covariance, and estimate update [35]. y = ϕTθ, (6) Lk = Pk−1ϕk  λ + ϕT k Pk−1ϕk −1 , (7) θk ="
+    P.10: "mains positive definite. (RLS Equations (6)–(9); see also [35].) Here, θ⋆denotes the unknown ground-truth parameter vecto"
+    P.11: "dt  e +  −ˆb −αw 2 −e Z t 0 edt + ˆb Z t 0 edt + we  , (35) . J = s  −α 2 e −αw 2 Z t 0 edt  , (36) The above Equati"
+  [Regex: settling] NOT FOUND
+  [Regex: RMSE] Found 4 occurrences:
+    P.20: "re 17 presents the tracking error’s root mean square error (RMSE) for each evaluation iteration. Figure 17. Result: RMSE for"
+    P.20: "or (RMSE) for each evaluation iteration. Figure 17. Result: RMSE for each evaluation (left—yaw rate error, right—longitudina"
+    P.20: "ations (21) and (22). In terms of quantitative metrics, the RMSE (Figure 17) confirms that the proposed self-tuning PID syst"
+
+==================================================
+ID: marcomini2025using | PDF: 2025Marcomini_ETS2VideoGameDetection.pdf
+Claim: mAP 99.1% (99.16%) roadside view
+  [Regex: 99\.16] Found 12 occurrences:
+    P.11: "values (99.06% and 98.30%, respectively) and recall values (99.16% and 98.32%, respectively). These models also had high prec"
+    P.12: "5 90.72 81.48 78.32 YOLOv8l 94.12 94.92 94.51 92.06 YOLOv8x 99.16 98.33 98.74 97.60 YOLOv11n 76.47 95.79 85.05 89.98 YOLOv11l"
+    P.12: "95.79 85.05 89.98 YOLOv11l 93.28 99.11 96.10 97.67 YOLOv11x 99.16 99.16 99.16 98.88 Synthetic Trucks YOLOv3-tiny 5.04 14.29 7"
+  [Regex: roadside] Found 1 occurrences:
+    P.15: ", financial, and human resources, with no need to go to the roadside to record trucks. By opting for synthetic images, the risks"
+
+==================================================
+ID: sielemann2025synset | PDF: 2025Sielemann_SynsetSignsetGermany.pdf
+Claim: 18.4% drop vs Table II
+  [Regex: 18\.4] NOT FOUND
+  [Regex: 87\.4] Found 1 occurrences:
+    P.6: ".4% Cycles Signset 99.6% 99.6% 98.2% 84.6% OGRE GTSRB 89.4% 87.4% 99.9% 77.1% CATERED 50.0% 48.6% 76.4% 86.1% with the best"
+  [Regex: 89\.4] Found 1 occurrences:
+    P.6: ".3% 84.4% Cycles Signset 99.6% 99.6% 98.2% 84.6% OGRE GTSRB 89.4% 87.4% 99.9% 77.1% CATERED 50.0% 48.6% 76.4% 86.1% with the"
+  [Regex: 77\.1] Found 1 occurrences:
+    P.6: "ignset 99.6% 99.6% 98.2% 84.6% OGRE GTSRB 89.4% 87.4% 99.9% 77.1% CATERED 50.0% 48.6% 76.4% 86.1% with the best in-domain re"
+  [Regex: 99\.9] Found 1 occurrences:
+    P.6: "cles Signset 99.6% 99.6% 98.2% 84.6% OGRE GTSRB 89.4% 87.4% 99.9% 77.1% CATERED 50.0% 48.6% 76.4% 86.1% with the best in-dom"
+
+==================================================
+ID: vieira2025comparing | PDF: 2025Vieira_PreprocessingTSR.pdf
+Claim: 4.3% accuracy increase, <1.5 ms
+  [Regex: 4\.3] NOT FOUND
+  [Regex: 1\.5] NOT FOUND
+  [Regex: CLAHE] Found 24 occurrences:
+    P.1: "Recognition Benchmark (GTSRB) dataset.  Techniques such as CLAHE, HUE, and YUV were evaluated for their impact on classifica"
+    P.1: "HOG-SVM by comparing the performance of  techniques such as CLAHE (Contrast Limited Adaptive Histogram Equalization), HUE, an"
+    P.4: "Sign Recognition (TSR). The primary techniques used include CLAHE, HUE,  and YUV. Additionally, the discussion will contrast"
+
+==================================================
+ID: wang2025yolollts | PDF: 2025Wang_YOLOLLTSTrafficSign.pdf
+Claim: 15.6% mAP increase, 68 FPS, 14.7 ms
+  [Regex: 15\.6] NOT FOUND
+  [Regex: 68] Found 15 occurrences:
+    P.11: "45.5 50.7 80.6 RTX 4090 YOLOv10-L [66] NeurIPS2024 640×640 68.4 57.4 62.4 61.4 43.8 25.7 72.5 RTX 4090 Zhang et al. [21]"
+    P.11: "25.3 73.0 RTX 4090 YOLO-TS [15] arXiv2024 640×640 75.2 63.2 68.7 68.7 48.4 11.1 109.9 RTX 4090 YOLOv12-L [68] arXiv2025 64"
+    P.11: "73.0 RTX 4090 YOLO-TS [15] arXiv2024 640×640 75.2 63.2 68.7 68.7 48.4 11.1 109.9 RTX 4090 YOLOv12-L [68] arXiv2025 640×640"
+  [Regex: 14\.7] NOT FOUND
+
+==================================================
+ID: lazar2026multimodal | PDF: 2026Lazar_MultiModalTSRDualMotion.pdf
+Claim: OMR 0.49%, 200m, 25m
+  [Regex: 0\.49] Found 6 occurrences:
+    P.1: "he proposed pipeline achieves an Object Miss Ratio (OMR) of 0.49% across 221,068 evaluation sequences, demonstrating globall"
+    P.2: "s diverse global regions, achieving an Object Miss Ratio of 0.49% across 2,500+ hours of driving data. The remainder of this"
+    P.12: "-DINOv2 [48] Frozen 0.47 0.71 0.38 0.45 0.39 0.31 0.35 0.13 0.49 0.52 ViT-DINOv2 [48] LoRA [47] 0.72 0.74 0.61 0.63 0.52 0.5"
+  [Regex: 200\s*m] Found 14 occurrences:
+    P.1: "ranges (traffic signs occupy as little as 10 × 10 pixels at 200 m), and fragile temporal tracking under the strongly non-line"
+    P.2: "atures leads to failures at extreme ranges: at distances of 200 m, visual features are often lost due to neural network downs"
+    P.2: "nt performance and extends the effective detection range to 200 m. • Dual Motion Model for Consistent Tracking: We propose a"
+  [Regex: 25\s*m] NOT FOUND
+
+==================================================
+ID: urbinadominguez2026adastsr | PDF: 2026UrbinaDominguez_ADASTSRVoiceAlerts.pdf
+Claim: 94.7% detection, 73% reduction in redundant alerts
+  [Regex: 94\.7] Found 4 occurrences:
+    P.1: "circuits spanning 14.11 km demonstrated a detection rate of 94.7% with a 73% reduction in redundant alerts. Keywords: advanc"
+    P.17: "ral zones 4.02 km 42 38 35 90.5% Total 14.11 km 187 177 166 94.7% 3.8. ADAS-TSR System Interface Figure 11 presents represen"
+    P.21: "than real-time in-vehicle testing with actual drivers. The 94.7% detection rate was measured under controlled replay condit"
+  [Regex: 73] Found 3 occurrences:
+    P.1: "ning 14.11 km demonstrated a detection rate of 94.7% with a 73% reduction in redundant alerts. Keywords: advanced driver a"
+    P.22: "temporal filtering system reduced redundant voice alerts by 73% while maintaining a detection coverage of 94.7% across 14."
+    P.25: "l for Image Annotation. Int. J. Comput. Vis. 2008, 77, 157–173. [CrossRef] 45. CVAT.ai Contributors. Computer Vision Annot"
+  [Regex: redundant] Found 3 occurrences:
+    P.1: "onstrated a detection rate of 94.7% with a 73% reduction in redundant alerts. Keywords: advanced driver assistance system; Andean"
+    P.11: "veloped to stabilize frame-by-frame detections and suppress redundant voice alerts. It is important to note that this system does"
+    P.22: "adequacy. The rule-based temporal filtering system reduced redundant voice alerts by 73% while maintaining a detection coverage"
+
+==================================================
+ID: weng2026multiresolution | PDF: 2026Weng_MultiResolutionLatencyAccuracy.pdf
+Claim: Driving Score 84.1, 100 ms, 50 ms
+  [Regex: 84\.1] NOT FOUND
+  [Regex: 100] Found 30 occurrences:
+    P.3: "ay (D=50 ms); and (c) latency-matched runs where we set D ∈{100, 150, 200} ms and choose the controller period Tc=D. Inject"
+    P.4: "rig. NRA 0.75× NRA 1.0× RA 0.75× RA 1.0× Success (%) Town01 100 100 100 100 100 Town02 100 100 100 100 100 Collision incide"
+    P.4: "NRA 0.75× NRA 1.0× RA 0.75× RA 1.0× Success (%) Town01 100 100 100 100 100 Town02 100 100 100 100 100 Collision incidence"
+  [Regex: 50\s*ms] Found 15 occurrences:
+    P.3: "nd camera sensors at 20 Hz. We evaluate three settings: (a) 50 ms period, no injected delay (D=0); (b) 50 ms period with inje"
+    P.3: "ee settings: (a) 50 ms period, no injected delay (D=0); (b) 50 ms period with injected delay (D=50 ms); and (c) latency-match"
+    P.3: "jected delay (D=0); (b) 50 ms period with injected delay (D=50 ms); and (c) latency-matched runs where we set D ∈{100, 150, 2"

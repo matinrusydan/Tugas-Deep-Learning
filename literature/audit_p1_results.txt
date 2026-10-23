@@ -1,0 +1,340 @@
+Total rows in metadata.csv: 25
+Total files in literature/pdf: 24
+
+==================================================
+ID: kuppers2021bayesian | PDF: 2021Kuppers_BayesianConfidenceCalibration.pdf
+Metadata Title: Bayesian Confidence Calibration for Epistemic Uncertainty Modelling
+Metadata Author: Fabian Kuppers, Jan Schneider, Jonas Haselhoff
+Metadata Year: 2021 | Venue: IEEE Intelligent Vehicles Symposium (IV)
+Metadata DOI: 10.1109/IV48863.2021.9575855 | URL: https://arxiv.org/abs/2109.10092
+--- First 800 chars of Page 1 ---
+Paper has been accepted to Intelligent Vehicles Symposium (IV) 2021.
+©2021 IEEE. Personal use of this material is permitted. Permission from IEEE must be obtained for all other uses, in any current or future media, including reprinting/republishing
+this material for advertising or promotional purposes, creating new collective works, for resale or redistribution to servers or lists, or reuse of any copyrighted component of this
+work in other works.
+Bayesian Conﬁdence Calibration for Epistemic Uncertainty Modelling
+Fabian K¨uppers1, Jan Kronenberger1, Jonas Schneider2 and Anselm Haselhoff1
+Abstract— Modern neural networks have found to be miscal-
+ibrated in terms of conﬁdence calibration, i.e., their predicted
+conﬁdence scores do not reﬂect the observed accuracy or
+precision. Recent work has
+
+==================================================
+ID: chen2022openpilot | STATUS: TIDAK ADA PDF
+Metadata Title: Level 2 Autonomous Driving on a Single Device: Diving into the Devils of Openpilot
+Metadata Author: Li Chen, Tutian Tang, Zhitian Cai, Yang Li, Penghao Wu, Hongyang Li, Jianping Shi, Junchi Yan, Yu Qiao
+Metadata Year: 2022 | Venue: arXiv preprint
+Metadata DOI: 10.48550/arXiv.2206.08176 | URL: https://arxiv.org/abs/2206.08176
+
+==================================================
+ID: kuros2022deep | STATUS: TIDAK ADA PDF
+Metadata Title: Traffic Sign Classification Using Deep and Quantum Neural Networks
+Metadata Author: Szymon Kuros, Tomasz Kryjak
+Metadata Year: 2022 | Venue: arXiv preprint
+Metadata DOI: 10.48550/arXiv.2209.15251 | URL: https://arxiv.org/abs/2209.15251
+
+==================================================
+ID: lee2022faust | STATUS: TIDAK ADA PDF
+Metadata Title: Feature Alignment by Uncertainty and Self-Training for Source-Free Unsupervised Domain Adaptation
+Metadata Author: JoonHo Lee, Gyemin Lee
+Metadata Year: 2022 | Venue: arXiv preprint
+Metadata DOI: 10.48550/arXiv.2208.14888 | URL: https://arxiv.org/abs/2208.14888
+
+==================================================
+ID: cao2023ocsort | STATUS: TIDAK ADA PDF
+Metadata Title: Observation-Centric SORT: Rethinking SORT for Robust Multi-Object Tracking
+Metadata Author: Jiarui Cao, Jiangmiao Pang, Xinshuo Weng, Rawal Khirodkar, Kris Kitani
+Metadata Year: 2023 | Venue: IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)
+Metadata DOI: 10.1109/CVPR52729.2023.00931 | URL: https://arxiv.org/abs/2203.14360
+
+==================================================
+ID: farzipour2023local | PDF: 2023Farzipour_LocalVisionTransformer.pdf
+Metadata Title: Traffic Sign Recognition Using Local Vision Transformer
+Metadata Author: Ali Farzipour, Omid Nejati Manzari, Shahriar B. Shokouhi
+Metadata Year: 2023 | Venue: arXiv preprint
+Metadata DOI: 10.48550/arXiv.2311.06651 | URL: https://arxiv.org/abs/2311.06651
+--- First 800 chars of Page 1 ---
+13th International Conference on Computer and Knowledge Engineering (ICCKE 2023), November 1-2, 2023,
+Ferdowsi University of Mashhad
+Traffic Sign Recognition Using Local Vision
+Transformer
+Ali Farzipour, Omid Nejati Manzari, Shahriar B. Shokouhi
+School of Electrical Engineering, Iran University of Science and Technology, Tehran, Iran
+Abstract—Recognition of traffic signs is a crucial aspect of self-
+driving cars and driver assistance systems, and machine vision
+tasks such as traffic sign recognition have gained significant
+attention. CNNs have been frequently used in machine vision,
+but introducing vision transformers has provided an alternative
+approach to global feature learning. This paper proposes a new
+novel model that blends the advantages of both convolutional
+and transformer-based
+
+==================================================
+ID: hu2023survey | STATUS: TIDAK ADA PDF
+Metadata Title: How Simulation Helps Autonomous Driving: A Survey of Sim2real, Digital Twins, and Parallel Intelligence
+Metadata Author: Xuemin Hu, Shen Li, Tingyu Huang, Bo Tang, Rouxing Huai, Long Chen
+Metadata Year: 2023 | Venue: IEEE Transactions on Intelligent Vehicles
+Metadata DOI: 10.1109/TIV.2023.3283287 | URL: https://arxiv.org/abs/2305.01263
+
+==================================================
+ID: devos2023effectiveness | STATUS: TIDAK ADA PDF
+Metadata Title: The Effectiveness of an Intelligent Speed Assistance System with Real-Time Speeding Interventions for Truck Drivers: A Belgian Simulator Study
+Metadata Author: Bart De Vos, Ariane Cuenen, Veerle Ross, Helene Dirix, Kris Brijs, Tom Brijs
+Metadata Year: 2023 | Venue: Sustainability
+Metadata DOI: 10.3390/su15065226 | URL: https://doi.org/10.3390/su15065226
+
+==================================================
+ID: alhindawi2024evaluation | PDF: 2024AlHindawi_ACCInCARLASimulator.pdf
+Metadata Title: Evaluation and Optimization of Adaptive Cruise Control in Autonomous Vehicles using the CARLA Simulator: A Study on Performance under Wet and Dry Weather Conditions
+Metadata Author: Roza Al-Hindawi, Taqwa I. Alhadidi, Mohammad Adas
+Metadata Year: 2024 | Venue: arXiv preprint
+Metadata DOI: 10.48550/arXiv.2405.01504 | URL: https://arxiv.org/abs/2405.01504
+--- First 800 chars of Page 1 ---
+Evaluation and Optimization of Adaptive Cruise 
+Control in Autonomous Vehicles using the CARLA 
+Simulator: A Study on Performance under Wet and 
+Dry Weather Conditions 
+Roza Al-Hindawi 
+Civil Engineering Department  
+Al-Ahliyya Amman University  
+Amman, Jordan  
+ORCID: 0009-0002-3399-0410 
+202117249@ammanu.edu.jo 
+Taqwa I.Alhadidi  
+Civil Engineering Department  
+Al-Ahliyya Amman University  
+Amman, Jordan 
+ORCID: 0000-0001-6388-0904 
+T.alhadidi@ammanu.edu.jo  
+Mohammad Adas 
+Civil engineering Department  
+University of Jordan 
+Amman, Jordan 
+0000-0001-6777-3858 
+mhm8221368@ju.edu.jo  
+Abstract— Adaptive Cruise Control (ACC) can change the 
+speed of the ego vehicle to maintain a safe distance from the 
+following vehicle automatically. The primary purpose of this 
+research is to use cutti
+
+==================================================
+ID: alsiyeu2024enhancing | PDF: 2024Alsiyeu_AugmentationGTSRB.pdf
+Metadata Title: Enhancing Traffic Sign Recognition with Tailored Data Augmentation
+Metadata Author: U. Alsiyeu, Z. Duisebekov
+Metadata Year: 2024 | Venue: arXiv preprint
+Metadata DOI: 10.48550/arXiv.2406.03576 | URL: https://arxiv.org/abs/2406.03576
+--- First 800 chars of Page 1 ---
+Ulan Alsiyeu1, Zhasdauren Duisebekov2
+1,2SDU University, Kaskelen, Kazakhstan
+ENHANCING TRAFFIC SIGN RECOGNITION WITH TAILORED DATA
+AUGMENTATION: ADDRESSING CLASS IMBALANCE AND INSTANCE SCARCITY
+Abstract. This paper tackles critical challenges in traffic sign recognition (TSR), which
+is essential for road safety—specifically, class imbalance and instance scarcity in datasets. We
+introduce tailored data augmentation techniques, including synthetic image generation,
+geometric transformations, and a novel obstacle-based augmentation method to enhance dataset
+quality for improved model robustness and accuracy. Our methodology incorporates diverse
+augmentation processes to accurately simulate real-world conditions, thereby expanding the
+training data's variety and representativeness. Our findin
+
+==================================================
+ID: chen2024yolots | STATUS: TIDAK ADA PDF
+Metadata Title: YOLO-TS: Real-Time Traffic Sign Detection with Enhanced Accuracy Using Optimized Receptive Fields and Anchor-Free Fusion
+Metadata Author: Junzhou Chen, Heqiang Huang, Ronghui Zhang, Nengchao Lyu, Yanyong Guo, Hong-Ning Dai, Hong Yan
+Metadata Year: 2024 | Venue: arXiv preprint
+Metadata DOI: 10.48550/arXiv.2410.17144 | URL: https://arxiv.org/abs/2410.17144
+
+==================================================
+ID: chen2024msgcyolo | STATUS: TIDAK ADA PDF
+Metadata Title: MSGC-YOLO: An Improved Lightweight Traffic Sign Detection Model under Snow Conditions
+Metadata Author: Baoxiang Chen, Xinwei Fan
+Metadata Year: 2024 | Venue: Mathematics
+Metadata DOI: 10.3390/math12101539 | URL: https://doi.org/10.3390/math12101539
+
+==================================================
+ID: komisarenko2024improving | PDF: 2024Komisarenko_FocalLossTemperature.pdf
+Metadata Title: Improving Calibration by Relating Focal Loss, Temperature Scaling
+Metadata Author: Vladyslav Komisarenko, Meelis Kull
+Metadata Year: 2024 | Venue: arXiv preprint
+Metadata DOI: 10.48550/arXiv.2408.11598 | URL: https://arxiv.org/abs/2408.11598
+--- First 800 chars of Page 1 ---
+Improving Calibration by Relating Focal Loss,
+Temperature Scaling, and Properness
+Viacheslav Komisarenkoa,* and Meelis Kulla
+aInstitute of Computer Science, University of Tartu, Estonia
+Abstract.
+Proper losses such as cross-entropy incentivize classi-
+fiers to produce class probabilities that are well-calibrated on the
+training data. Due to the generalization gap, these classifiers tend to
+become overconfident on the test data, mandating calibration meth-
+ods such as temperature scaling. The focal loss is not proper, but
+training with it has been shown to often result in classifiers that are
+better calibrated on test data. Our first contribution is a simple ex-
+planation about why focal loss training often leads to better calibra-
+tion than cross-entropy training. For this, we prove that f
+
+==================================================
+ID: liang2024tuning | STATUS: TIDAK ADA PDF
+Metadata Title: Tuning the feedback controller gains is a simple way to improve autonomous driving performance
+Metadata Author: Wenyu Liang, Pablo R. Baldivieso, Ross Drummond, Donghwan Shin
+Metadata Year: 2024 | Venue: arXiv preprint
+Metadata DOI: 10.48550/arXiv.2402.05064 | URL: https://arxiv.org/abs/2402.05064
+
+==================================================
+ID: chaman2025deep | STATUS: TIDAK ADA PDF
+Metadata Title: Deep Learning-Based Speed Limit Sign Detection Using YOLOv11 Applied to Speed Regulation in Electric Vehicles for ADAS
+Metadata Author: Mohammed Chaman, et al.
+Metadata Year: 2025 | Venue: Engineering, Technology & Applied Science Research
+Metadata DOI: 10.48084/etasr.10741 | URL: https://doi.org/10.48084/etasr.10741
+
+==================================================
+ID: gao2025robust | STATUS: TIDAK ADA PDF
+Metadata Title: Robust and Safe Traffic Sign Recognition using N-version with Weighted Voting
+Metadata Author: Linyun Gao, Qiang Wen, Fumio Machida
+Metadata Year: 2025 | Venue: arXiv preprint
+Metadata DOI: 10.48550/arXiv.2507.06907 | URL: https://arxiv.org/abs/2507.06907
+
+==================================================
+ID: ibrahim2025enhancing | PDF: 2025Ibrahim_EnhancedYOLOv8TSR.pdf
+Metadata Title: Enhancing Traffic Sign Recognition On The Performance Based On Yolov8
+Metadata Author: Baba Ibrahim, Zhou Kui
+Metadata Year: 2025 | Venue: arXiv preprint
+Metadata DOI: 10.48550/arXiv.2504.02884 | URL: https://arxiv.org/abs/2504.02884
+--- First 800 chars of Page 1 ---
+Enhancing Traffic Sign Recognition On The Performance Based On Yolov8 
+Baba Ibrahim, Zhou Kui 
+ 
+Intelligent Vehicle 
+Institute Of Automotive Engineers, Hubei University of Automotive Technology 
+ 
+Abstract：This paper Traffic sign recognition plays a crucial role in the development of 
+autonomous vehicles and advanced driver-assistance systems (ADAS). Despite significant 
+advances in deep learning and object detection, accurately detecting and classifying traffic 
+signs remains challenging due to their small sizes, variable environmental conditions, 
+occlusion, and class imbalance. This thesis presents an enhanced YOLOv8-based detection 
+system that integrates advanced data augmentation techniques, novel architectural 
+enhancements including Coordinate Attention (CA), Bidirectional Featu
+
+==================================================
+ID: lee2025adaptive | STATUS: TIDAK ADA PDF
+Metadata Title: An Adaptive PID Controller for Longitudinal Velocity and Yaw Rate Tracking of Autonomous Mobility Based on RLS with Multiple Constraints
+Metadata Author: Jeongwoo Lee, Kwangseok Oh
+Metadata Year: 2025 | Venue: Electronics
+Metadata DOI: 10.3390/electronics14204111 | URL: https://doi.org/10.3390/electronics14204111
+
+==================================================
+ID: marcomini2025using | PDF: 2025Marcomini_ETS2VideoGameDetection.pdf
+Metadata Title: Using Images from a Video Game to Improve the Detection of Truck Axles
+Metadata Author: Leandro A. Marcomini, Andre L. Cunha
+Metadata Year: 2025 | Venue: arXiv preprint
+Metadata DOI: 10.48550/arXiv.2509.25644 | URL: https://arxiv.org/abs/2509.25644
+--- First 800 chars of Page 1 ---
+Using Images from a Video Game to Improve the Detection of
+Truck Axles
+Leandro Arab Marcomini, Andre Luiz Cunha
+October 1, 2025
+Abstract
+Convolutional Neural Networks (CNNs) traditionally require large amounts of data to train
+models with good performance. However, data collection is an expensive process, both in time
+and resources. Generated synthetic images are a good alternative, with video games producing
+realistic 3D models. This paper aims to determine whether images extracted from a video game
+can be effectively used to train a CNN to detect real-life truck axles. Three different databases
+were created, with real-life and synthetic trucks, to provide training and testing examples for
+three different You Only Look Once (YOLO) architectures. Results were evaluated based on four
+metric
+
+==================================================
+ID: sielemann2025synset | PDF: 2025Sielemann_SynsetSignsetGermany.pdf
+Metadata Title: Synset Signset Germany: a Synthetic Dataset for German Traffic Sign Recognition
+Metadata Author: Alexander Sielemann, et al.
+Metadata Year: 2025 | Venue: arXiv preprint
+Metadata DOI: 10.48550/arXiv.2512.05936 | URL: https://arxiv.org/abs/2512.05936
+--- First 800 chars of Page 1 ---
+kamo.one
+A. Sielemann et al., “Synset Signset Germany: A Synthetic Dataset for German Traffic Sign Recognition,” 2024 IEEE 27th
+International Conference on Intelligent Transportation Systems (ITSC 2024), Edmonton, Canada, 2024.
+Synset Signset Germany:
+A Synthetic Dataset for German Traffic Sign Recognition*
+Anne Sielemann1, Lena Loercher2, Max-Lion Schumacher2, Stefan Wolf3,1,
+Masoud Roschani1, Jens Ziehn1 and Juergen Beyerer1,3
+Abstract— In this paper, we present a synthesis pipeline and
+dataset for training / testing data in the task of traffic sign
+recognition that combines the advantages of data-driven and
+analytical modeling: GAN-based texture generation enables
+data-driven dirt and wear artifacts, rendering unique and
+realistic traffic sign surfaces, while the analytical scene modu-
+
+==================================================
+ID: vieira2025comparing | PDF: 2025Vieira_PreprocessingTSR.pdf
+Metadata Title: Comparing Performance of Preprocessing Techniques for TSR
+Metadata Author: L. Vieira
+Metadata Year: 2025 | Venue: arXiv preprint
+Metadata DOI: 10.48550/arXiv.2504.09424 | URL: https://arxiv.org/abs/2504.09424
+--- First 800 chars of Page 1 ---
+Comparing Performance of Preprocessing Techniques for 
+Traffic Sign Recognition Using a HOG-SVM 
+LUIS VIEIRA 
+School of Mathematical and Computational Sciences 
+Massey University – Albany Campus, 
+Auckland, New Zealand 
+23012096@massey.ac.nz 
+ 
+June, 2024 
+Abstract. This study compares the performance of various preprocessing techniques for Traffic 
+Sign Recognition (TSR) using Histogram of Oriented Gradients (HOG) and Support Vector 
+Machine (SVM) on the German Traffic Sign Recognition Benchmark (GTSRB) dataset. 
+Techniques such as CLAHE, HUE, and YUV were evaluated for their impact on classification 
+accuracy. Results indicate that YUV in particular significantly enhance the performance of the 
+HOG-SVM classifier (improving accuracy from 89.65% to 91.25%), providing insights into 
+im
+
+==================================================
+ID: wang2025yolollts | STATUS: TIDAK ADA PDF
+Metadata Title: YOLO-LLTS: Low-Light Traffic Sign Detection via Multi-Branch Feature Interaction and Prior-Guided Enhancement
+Metadata Author: Shuo Wang, et al.
+Metadata Year: 2025 | Venue: arXiv preprint
+Metadata DOI: 10.48550/arXiv.2503.13883 | URL: https://arxiv.org/abs/2503.13883
+
+==================================================
+ID: lazar2026multimodal | STATUS: TIDAK ADA PDF
+Metadata Title: Multi-Modal Traffic Sign Detection with Semantic Attributes for Autonomous Driving
+Metadata Author: Meda Lazar, Sourab Sridhar, Shashwata Gupta, Alexandra Tripcea, Varun Ravi, Senthil Yogamani
+Metadata Year: 2026 | Venue: arXiv preprint
+Metadata DOI: 10.48550/arXiv.2608.20874 | URL: https://arxiv.org/abs/2608.20874
+
+==================================================
+ID: urbinadominguez2026adastsr | PDF: 2026UrbinaDominguez_ADASTSRVoiceAlerts.pdf
+Metadata Title: ADAS-TSR: A Deep Learning-Based Traffic Sign Recognition System with Voice Alerts for Andean Historic City Centers
+Metadata Author: Eduardo J. Urbina-Dominguez, Hemerson Lizarbe-Alarcon, Yuri Galvez-Gastelu, Efrain E. Porras-Flores, Wilmer E. Moncada-Sosa, Jose E. Estrada-Cardenas, Tenorio Omar
+Metadata Year: 2026 | Venue: Applied Sciences
+Metadata DOI: 10.3390/app16062664 | URL: https://doi.org/10.3390/app16062664
+--- First 800 chars of Page 1 ---
+Academic Editor: Douglas
+O’Shaughnessy
+Received: 22 January 2026
+Revised: 4 February 2026
+Accepted: 6 February 2026
+Published: 11 March 2026
+Copyright: © 2026 by the authors.
+Licensee MDPI, Basel, Switzerland.
+This article is an open access article
+distributed under the terms and
+conditions of the Creative Commons
+Attribution (CC BY) license.
+Article
+ADAS-TSR: A Deep Learning-Based Traffic Sign Recognition
+System with Voice Alerts for Andean Historic City Centers
+Eduardo J. Urbina-Dominguez 1, Hemerson Lizarbe-Alarcon 1
+, Yuri Galvez-Gastelu 1, Efrain E. Porras-Flores 1
+,
+Wilmer E. Moncada-Sosa 1,2
+, Jose E. Estrada-Cardenas 1, Edward Leon-Palacios 1
+and Diego O. Tenorio-Huarancca 1,*
+1
+Faculty of Mining, Geological and Civil Engineering, Universidad Nacional de San Cristóbal de Huamanga,
+
+==================================================
+ID: weng2026multiresolution | STATUS: TIDAK ADA PDF
+Metadata Title: Multi-Resolution End-to-End Deep Neural Network for Optimizing Latency-Accuracy Tradeoff in Autonomous Driving
+Metadata Author: Qitao Weng, Heechul Yun
+Metadata Year: 2026 | Venue: ACM/IEEE International Conference on Cyber-Physical Systems (ICCPS)
+Metadata DOI: 10.48550/arXiv.2605.29138 | URL: https://arxiv.org/abs/2605.29138

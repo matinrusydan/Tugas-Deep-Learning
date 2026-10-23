@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/UvPnPiY2xe+UjWMnfP+dz0J+p4c</id>
+  <title>arXiv Query: search_query=&amp;id_list=2507.06907&amp;start=0&amp;max_results=10</title>
+  <updated>2026-10-23T06:07:57Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=&amp;start=0&amp;max_results=10&amp;id_list=2507.06907" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>10</opensearch:itemsPerPage>
+  <opensearch:totalResults>1</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2507.06907v1</id>
+    <title>Robust and Safe Traffic Sign Recognition using N-version with Weighted Voting</title>
+    <updated>2025-07-09T14:46:31Z</updated>
+    <link href="https://arxiv.org/abs/2507.06907v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2507.06907v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Autonomous driving is rapidly advancing as a key application of machine learning, yet ensuring the safety of these systems remains a critical challenge. Traffic sign recognition, an essential component of autonomous vehicles, is particularly vulnerable to adversarial attacks that can compromise driving safety. In this paper, we propose an N-version machine learning (NVML) framework that integrates a safety-aware weighted soft voting mechanism. Our approach utilizes Failure Mode and Effects Analysis (FMEA) to assess potential safety risks and assign dynamic, safety-aware weights to the ensemble outputs. We evaluate the robustness of three-version NVML systems employing various voting mechanisms against adversarial samples generated using the Fast Gradient Sign Method (FGSM) and Projected Gradient Descent (PGD) attacks. Experimental results demonstrate that our NVML approach significantly enhances the robustness and safety of traffic sign recognition systems under adversarial conditions.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.SE" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-07-09T14:46:31Z</published>
+    <arxiv:comment>27 pages including appendix, 1 figure</arxiv:comment>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Linyun Gao</name>
+    </author>
+    <author>
+      <name>Qiang Wen</name>
+    </author>
+    <author>
+      <name>Fumio Machida</name>
+    </author>
+  </entry>
+</feed>

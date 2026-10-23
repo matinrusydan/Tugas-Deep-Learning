@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/zZdqrsG5aKEb8D+VfZrFYUR6yOo</id>
+  <title>arXiv Query: search_query=&amp;id_list=2405.01504&amp;start=0&amp;max_results=10</title>
+  <updated>2026-10-23T06:05:01Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=&amp;start=0&amp;max_results=10&amp;id_list=2405.01504" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>10</opensearch:itemsPerPage>
+  <opensearch:totalResults>1</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2405.01504v1</id>
+    <title>Evaluation and Optimization of Adaptive Cruise Control in Autonomous Vehicles using the CARLA Simulator: A Study on Performance under Wet and Dry Weather Conditions</title>
+    <updated>2024-05-02T17:34:23Z</updated>
+    <link href="https://arxiv.org/abs/2405.01504v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2405.01504v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Adaptive Cruise Control ACC can change the speed of the ego vehicle to maintain a safe distance from the following vehicle automatically. The primary purpose of this research is to use cutting-edge computing approaches to locate and track vehicles in real time under various conditions to achieve a safe ACC. The paper examines the extension of ACC employing depth cameras and radar sensors within Autonomous Vehicles AVs to respond in real time by changing weather conditions using the Car Learning to Act CARLA simulation platform at noon. The ego vehicle controller's decision to accelerate or decelerate depends on the speed of the leading ahead vehicle and the safe distance from that vehicle. Simulation results show that a Proportional Integral Derivative PID control of autonomous vehicles using a depth camera and radar sensors reduces the speed of the leading vehicle and the ego vehicle when it rains. In addition, longer travel time was observed for both vehicles in rainy conditions than in dry conditions. Also, PID control prevents the leading vehicle from rear collisions</summary>
+    <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="eess.SY" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-05-02T17:34:23Z</published>
+    <arxiv:primary_category term="cs.RO"/>
+    <author>
+      <name>Roza Al-Hindaw</name>
+    </author>
+    <author>
+      <name>Taqwa I. Alhadidi</name>
+    </author>
+    <author>
+      <name>Mohammad Adas</name>
+    </author>
+  </entry>
+</feed>

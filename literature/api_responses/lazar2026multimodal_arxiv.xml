@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/k8+TxqPTixueBEmIOiQ/EJ20WM4</id>
+  <title>arXiv Query: search_query=&amp;id_list=2608.20874&amp;start=0&amp;max_results=10</title>
+  <updated>2026-10-23T06:05:30Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=&amp;start=0&amp;max_results=10&amp;id_list=2608.20874" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>10</opensearch:itemsPerPage>
+  <opensearch:totalResults>1</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2608.20874v1</id>
+    <title>Multi-Modal Traffic Sign Detection with Semantic Attributes for Autonomous Driving</title>
+    <updated>2026-08-21T08:51:39Z</updated>
+    <link href="https://arxiv.org/abs/2608.20874v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2608.20874v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Reliable traffic sign detection is a prerequisite for the global deployment of autonomous driving systems, where regulatory compliance and road safety depend on perceiving signs correctly across regions, ranges, and weather conditions. Despite recent progress, vision-based methods continue to face three fundamental limitations: poor cross-regional generalization due to high diversity across countries, degraded performance on small-object detection at long ranges (traffic signs occupy as little as $10{\times}10$ pixels at 200m), and fragile temporal tracking under the strongly non-linear perspective distortion that occurs as a vehicle approaches a sign. In this paper, we address the problem of robust, long-range, region-agnostic traffic sign perception by combining camera and Light Detection and Ranging (LiDAR) sensing. We present a multi-modal detection framework whose Intensity-Aware Deformable Fusion module aligns retro-reflective LiDAR cues with camera features, anchoring detection on geometric invariants rather than region-specific visual appearance. We further introduce a dual motion-model tracker that explicitly accounts for non-linear perspective transformations during vehicle approach, substantially improving temporal consistency over linear motion assumptions. Additionally, we develop a semantic attribute classification pipeline that estimates occlusion level, readability, sign embeddedness, and road relevance, providing actionable context to downstream planning. Extensive evaluation on our dataset, spanning 60+ countries and 2,500+ hours of driving data, shows that the proposed pipeline achieves an Object Miss Ratio (OMR) of 0.49% across 221,068 evaluation sequences, demonstrating globally generalizable traffic sign perception in commercial-grade autonomous driving systems.</summary>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-08-21T08:51:39Z</published>
+    <arxiv:primary_category term="cs.CV"/>
+    <author>
+      <name>Meda Lazar</name>
+    </author>
+    <author>
+      <name>Sourab Sridhar</name>
+    </author>
+    <author>
+      <name>Shashwata Gupta</name>
+    </author>
+    <author>
+      <name>Alexandra Tripcea</name>
+    </author>
+    <author>
+      <name>Varun Ravi</name>
+    </author>
+    <author>
+      <name>Senthil Yogamani</name>
+    </author>
+  </entry>
+</feed>

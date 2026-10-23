@@ -1,0 +1,167 @@
+% ============================================================================
+%  JAWABAN UTS DEEP LEARNING - SOAL 2, 3 (dan 1 diisi terpisah)
+%  Matin Rusydan | 237006030 | Informatika
+%  ---------------------------------------------------------------------------
+%  Kompilasi: pdflatex jawaban_uts_soal1-3.tex   (dua kali)
+% ============================================================================
+\documentclass[11pt,a4paper]{article}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[indonesian]{babel}
+\usepackage[a4paper,margin=2.5cm]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage{graphicx}
+\usepackage{parskip}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+
+\newcommand{\soal}[1]{\vspace{1em}\noindent\textbf{\large #1}\par\vspace{0.3em}}
+\newcommand{\sub}[1]{\vspace{0.5em}\noindent\textbf{#1}\par}
+
+\begin{document}
+
+\begin{center}
+  {\Large\bfseries JAWABAN UJIAN TENGAH SEMESTER}\\[0.2em]
+  {\large Deep Learning}\\[0.6em]
+  \begin{tabular}{@{}ll@{}}
+    Nama  & : Matin Rusydan \\
+    NPM   & : 237006030 \\
+    Prodi & : Informatika \\
+  \end{tabular}
+\end{center}
+\hrule
+
+% ============================================================================
+\soal{SOAL 2 -- Konsep Backpropagation dan Penerapannya (Bobot 15\%)}
+
+\sub{1. Konsep Backpropagation}
+\textbf{Backpropagation} (propagasi mundur) adalah algoritma inti untuk melatih
+jaringan saraf tiruan dengan cara menghitung gradien \emph{error} terhadap
+setiap bobot menggunakan \textbf{aturan rantai (chain rule)} kalkulus, lalu
+memperbarui bobot dengan \emph{gradient descent}.
+
+\medskip
+Alur backpropagation terdiri dari \textbf{dua fase}:
+\begin{enumerate}[leftmargin=1.4em]
+  \item \textbf{Forward pass} --- input mengalir maju melalui lapisan-lapisan
+        ($z = W a + b$; $a = \sigma(z)$) hingga menghasilkan prediksi $\hat{y}$
+        dan nilai \emph{loss} $L(\hat{y}, y)$.
+  \item \textbf{Backward pass} --- gradien loss terhadap output dihitung, lalu
+        \emph{dipropagasikan mundur} ke tiap lapisan untuk memperoleh gradien
+        terhadap bobot/bias. Bobot kemudian diperbarui:
+        \[
+          w \leftarrow w - \eta \frac{\partial L}{\partial w},
+          \qquad b \leftarrow b - \eta \frac{\partial L}{\partial b}
+        \]
+        dengan $\eta$ = \emph{learning rate}.
+\end{enumerate}
+
+\sub{2. Aturan Rantai (Inti Matematis)}
+Untuk lapisan $l$, error pada lapisan $\delta^{(l)}$ dinyatakan:
+\[
+  \delta^{(L)} = \nabla_{\hat{y}} L \odot \sigma'(z^{(L)}),
+  \qquad
+  \delta^{(l)} = \left( W^{(l+1)\top} \delta^{(l+1)} \right) \odot \sigma'(z^{(l)})
+\]
+Gradien terhadap bobot dan bias:
+\[
+  \frac{\partial L}{\partial W^{(l)}} = \delta^{(l)} a^{(l-1)\top},
+  \qquad
+  \frac{\partial L}{\partial b^{(l)}} = \delta^{(l)}
+\]
+
+\sub{3. Penerapan pada Kasus: Klasifikasi Rambu Lalu Lintas (GTSRB)}
+Pada notebook \texttt{gtsrb\_classification.ipynb}, model CNN dilatih untuk
+mengenali \textbf{43 kelas rambu lalu lintas} dari dataset GTSRB
+(39.209 citra latih, 12.630 uji). Backpropagation bekerja sebagai berikut:
+\begin{itemize}[leftmargin=1.4em]
+  \item \textbf{Forward pass}: citra $32{\times}32$ masuk ke lapisan konvolusi
+        dan \emph{fully-connected}, menghasilkan skor logit untuk 43 kelas.
+  \item \textbf{Loss}: dihitung \emph{Cross-Entropy Loss} antara logit
+        (setelah softmax) dan label sebenarnya.
+  \item \textbf{Backward pass}: gradien loss dihitung mundur melalui seluruh
+        lapisan (konvolusi, BatchNorm, linear), menghasilkan
+        $\partial L/\partial W$ tiap filter.
+  \item \textbf{Update}: optimizer Adam/AdamW memperbarui bobot. Terbukti pada
+        eksperimen: baseline CNN mencapai akurasi validasi \textbf{98.11\%} dan
+        ResNet18 mencapai \textbf{99.67\%}.
+\end{itemize}
+
+Backpropagation juga memungkinkan \emph{transfer learning} pada notebook:
+bobot ResNet18 yang sudah terlatih (ImageNet) disetel ulang (\emph{fine-tune})
+melalui backpropagation untuk domain rambu lalu lintas.
+
+% ============================================================================
+\clearpage
+\soal{SOAL 3 -- Konsep CNN pada Suatu Kasus (Bobot 10\%)}
+
+\sub{1. Konsep Dasar CNN}
+\textbf{Convolutional Neural Network (CNN)} adalah arsitektur deep learning
+yang dirancang khusus untuk data berbentuk grid, terutama \textbf{citra}.
+CNN menggantikan layer \emph{fully-connected} pada bagian awal dengan operasi
+\emph{konvolusi}, sehingga jauh lebih efisien dan mampu menangkap pola spasial.
+
+\medskip
+Komponen utama CNN:
+\begin{enumerate}[leftmargin=1.4em]
+  \item \textbf{Lapisan Konvolusi} --- menerapkan \emph{filter/kernel}
+        ($3{\times}3$ atau $5{\times}5$) yang digeser (\emph{sliding}) di
+        seluruh citra untuk menghasilkan \emph{feature map}. Filter belajar
+        mendeteksi tepi, sudut, dan bentuk:
+        \[
+          (f * I)(i,j) = \sum_m \sum_n f(m,n)\cdot I(i+m,\,j+n)
+        \]
+  \item \textbf{Aktivasi (ReLU)} --- menambahkan non-linearitas:
+        $\text{ReLU}(z)=\max(0,z)$.
+  \item \textbf{Pooling} (mis. Max-Pooling $2{\times}2$) --- mengecilkan
+        dimensi spasial, mengurangi komputasi, dan memberi invariansi
+        translasi.
+  \item \textbf{Flatten + Fully-Connected} --- feature map diratakan lalu
+        diproses oleh layer linear untuk klasifikasi.
+  \item \textbf{Softmax} --- mengubah logit menjadi probabilitas antar kelas.
+\end{enumerate}
+
+\sub{2. Kasus: Klasifikasi Rambu Lalu Lintas (GTSRB)}
+Pada notebook \texttt{gtsrb\_classification.ipynb}, CNN diterapkan untuk
+\textbf{mengenali jenis rambu lalu lintas} dari foto (kasus nyata pada
+kendaraan otonom / \emph{ADAS}). 43 kelas rambu harus dibedakan, dengan
+tantangan: variasi pencahayaan, sudut, blur, dan \emph{class imbalance}
+(rasio 10.71:1).
+
+\medskip
+\textbf{Arsitektur yang dipakai notebook:}
+\begin{itemize}[leftmargin=1.4em]
+  \item \textbf{Baseline CNN from-scratch}: blok konvolusi $+$ pooling berulang,
+        lalu fully-connected. Hasil: \textbf{val acc 98.11\%}.
+  \item \textbf{Transfer Learning ResNet18}: backbone pretrained ImageNet +
+        \emph{fine-tuning} penuh. Hasil: \textbf{val acc 99.67\%},
+        \textbf{F1-macro 0.9724}.
+\end{itemize}
+
+\textbf{Kenapa CNN cocok:} konvolusi memanfaatkan \emph{lokalitas} citra
+(piksel bertetangga penting), \emph{weight sharing} (satu filter dipakai di
+seluruh citra $\Rightarrow$ parameter jauh lebih sedikit daripada
+fully-connected), dan \emph{invariansi translasi} (pooling) sehingga model
+tahan terhadap pergeseran posisi rambu.
+
+\sub{3. Penanganan Tantangan (fitur lanjutan notebook)}
+\begin{itemize}[leftmargin=1.4em]
+  \item \textbf{Imbalance}: eksperimen \emph{class-weighted loss}, \emph{weighted
+        sampler}, dan \emph{Focal Loss} untuk kelas minoritas.
+  \item \textbf{Overfitting}: analisis gap train--val; pada ResNet18 gap sangat
+        kecil (maks 0.0036) $\Rightarrow$ generalisasi baik.
+  \item \textbf{Kalibrasi keyakinan}: \emph{Temperature Scaling} menurunkan
+        ECE dari \textbf{0.0954} menjadi \textbf{0.0047} (perbaikan 95.1\%),
+        sehingga model tidak \emph{overconfident}.
+\end{itemize}
+
+\sub{4. Kesimpulan}
+CNN efektif untuk klasifikasi rambu lalu lintas: mencapai akurasi
+$>$99\% pada GTSRB. Kunci keberhasilannya adalah operasi konvolusi untuk
+ekstraksi fitur spasial, transfer learning untuk efisiensi, serta penanganan
+imbalance dan kalibrasi untuk kualitas prediksi yang andal.
+
+\end{document}

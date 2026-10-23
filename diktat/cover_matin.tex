@@ -1,0 +1,69 @@
+% =============================================================================
+%  Halaman Identitas (Cover) - Pengumpulan Tugas
+%  Nama : Matin Rusydan
+%  NPM  : 237006030
+% =============================================================================
+\documentclass[12pt,a4paper]{article}
+
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[indonesian]{babel}
+\usepackage{lmodern}
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage{xcolor}
+\usepackage{array}
+\usepackage{tikz}
+\usepackage{setspace}
+
+\definecolor{navy}{HTML}{0B2447}
+\definecolor{accent}{HTML}{1D4E89}
+
+\pagestyle{empty}
+
+\begin{document}
+
+\begin{center}
+
+\vspace*{1.2cm}
+
+% --- Logo / ornamen garis ---
+{\color{navy}\rule{3cm}{1.6pt}}\\[4pt]
+{\color{accent}\Large\bfseries TUGAS MATA KULIAH}\\[4pt]
+{\color{navy}\rule{3cm}{1.6pt}}
+
+\vspace{1.2cm}
+
+{\color{navy}\Huge\bfseries DEEP LEARNING}\\[10pt]
+{\color{accent}\Large\bfseries Modul 7}\\[4pt]
+{\large Recurrent Neural Network (RNN), LSTM, dan GRU}\\[6pt]
+{\normalsize\itshape Latihan Soal 6--10 (NPM Genap)}
+
+\vspace{1.6cm}
+
+% --- Kotak Identitas ---
+\begin{tikzpicture}
+\node[draw=navy, line width=1pt, rounded corners=6pt,
+      inner sep=14pt, fill=navy!4]{
+\begin{minipage}{11.2cm}
+\renewcommand{\arraystretch}{1.6}
+\begin{tabular}{@{}l@{\hspace{4mm}}l@{}}
+\textbf{\color{navy}Nama}          & : \textbf{Matin Rusydan} \\[2pt]
+\textbf{\color{navy}NPM}           & : \textbf{237006030} \\[2pt]
+\textbf{\color{navy}Mata Kuliah}   & : Deep Learning \\[2pt]
+\textbf{\color{navy}Modul}         & : Modul 7 --- RNN, LSTM, dan GRU \\[2pt]
+\textbf{\color{navy}Tugas}         & : Latihan Soal 6--10 (NPM Genap) \\[2pt]
+\textbf{\color{navy}Tanggal}       & : Kamis, 15 Oktober 2026 \\
+\end{tabular}
+\end{minipage}};
+\end{tikzpicture}
+
+\vfill
+
+{\color{navy}\rule{\textwidth}{0.6pt}}\\[6pt]
+{\footnotesize Jawaban dikerjakan secara mandiri dan ditulis tangan.}\\[2pt]
+{\footnotesize Dikumpulkan paling lambat Kamis, 15 Oktober 2026.}
+
+\end{center}
+
+\end{document}

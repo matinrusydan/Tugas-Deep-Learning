@@ -1,0 +1,15 @@
+﻿warning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+
+==================== Alsiyeu 2024 (2024Alsiyeu_AugmentationGTSRB.pdf) ====================
+Sample metric lines:
+  quality for improved model robustness and accuracy. Our methodology incorporates diverse
+  recognition systems. This research not only addresses dataset limitations in TSR but also
+  forward in the field of computer vision and traffic sign recognition systems.
+  The advent of advanced driver-assistance systems (ADAS) has underscored the
+  importance of Traffic Sign Recognition (TSR) technologies. These systems rely on the accurate
+  However, the performance of TSR systems is highly dependent on the quality and
+  This study aims to develop and evaluate data augmentation techniques specifically
+  systems. By improving the robustness and reliability of TSR datasets, the study contributes to the
+  development of traffic sign systems and advanced driver-assistance systems that can operate
+  performs well on frequently occurring classes but poorly on rare ones. Instance scarcity, on the
+  

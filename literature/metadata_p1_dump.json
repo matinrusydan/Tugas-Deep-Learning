@@ -1,0 +1,248 @@
+[
+  {
+    "id": "kuppers2021bayesian",
+    "pdf_file": "2021Kuppers_BayesianConfidenceCalibration.pdf",
+    "meta_title": "Bayesian Confidence Calibration for Epistemic Uncertainty Modelling",
+    "meta_penulis": "Fabian Kuppers, Jan Schneider, Jonas Haselhoff",
+    "meta_tahun": "2021",
+    "meta_venue": "IEEE Intelligent Vehicles Symposium (IV)",
+    "p1_sample": "Paper has been accepted to Intelligent Vehicles Symposium (IV) 2021. | ©2021 IEEE. Personal use of this material is permitted. Permission from IEEE must be obtained for all other uses, in any current or future media, including reprinting/republishing | this material for advertising or promotional purposes, creating new collective works, for resale or redistribution to servers or lists, or reuse of any copyrighted component of this | work in other works. | Bayesian Conﬁdence Calibration for Epistemic Uncertainty Modelling | Fabian K¨uppers1, Jan Kronenberger1, Jonas Schneider2 and Anselm Haselhoff1",
+    "pages": 7
+  },
+  {
+    "id": "chen2022openpilot",
+    "pdf_file": "2022Chen_DevilsOfOpenpilotL2.pdf",
+    "meta_title": "Level 2 Autonomous Driving on a Single Device: Diving into the Devils of Openpilot",
+    "meta_penulis": "Li Chen, Tutian Tang, Zhitian Cai, Yang Li, Penghao Wu, Hongyang Li, Jianping Shi, Junchi Yan, Yu Qiao",
+    "meta_tahun": "2022",
+    "meta_venue": "arXiv preprint",
+    "p1_sample": "Level 2 Autonomous Driving on a Single Device: | Diving into the Devils of Openpilot | Li Chen1,∗,†, Tutian Tang2,∗, Zhitian Cai1,∗, Yang Li1,∗, | Penghao Wu3, Hongyang Li1,2,†, Jianping Shi4, Junchi Yan1,2, Yu Qiao1 | ∗equal contribution | †project lead",
+    "pages": 20
+  },
+  {
+    "id": "kuros2022deep",
+    "pdf_file": "2022Kuros_DeepQuantumNN.pdf",
+    "meta_title": "Traffic Sign Classification Using Deep and Quantum Neural Networks",
+    "meta_penulis": "Szymon Kuros, Tomasz Kryjak",
+    "meta_tahun": "2022",
+    "meta_venue": "arXiv preprint",
+    "p1_sample": "Traﬃc Sign Classiﬁcation Using Deep and | Quantum Neural Networks | Sylwia Kuros and Tomasz Kryjak | Embedded Vision Systems Group, Computer Vision Laboratory, | Department of Automatic Control and Robotics, | AGH University of Science and Technology, Krak´ow, Poland",
+    "pages": 13
+  },
+  {
+    "id": "lee2022faust",
+    "pdf_file": "2022Lee_SFUDAUncertaintyTSR.pdf",
+    "meta_title": "Feature Alignment by Uncertainty and Self-Training for Source-Free Unsupervised Domain Adaptation",
+    "meta_penulis": "JoonHo Lee, Gyemin Lee",
+    "meta_tahun": "2022",
+    "meta_venue": "arXiv preprint",
+    "p1_sample": "Feature Alignment by Uncertainty and Self-Training | for Source-Free Unsupervised Domain Adaptation | JoonHo Leea,b, Gyemin Leeb | aMachine Learning Research Center, Samsung SDS Technology Research, Republic of Korea | bDepartment of Electronic and IT Media Engineering, Seoul National University of Science and Technology, Republic of Korea | Abstract",
+    "pages": 11
+  },
+  {
+    "id": "cao2023ocsort",
+    "pdf_file": "2023Cao_OCSORTObservationCentricTracking.pdf",
+    "meta_title": "Observation-Centric SORT: Rethinking SORT for Robust Multi-Object Tracking",
+    "meta_penulis": "Jiarui Cao, Jiangmiao Pang, Xinshuo Weng, Rawal Khirodkar, Kris Kitani",
+    "meta_tahun": "2023",
+    "meta_venue": "IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)",
+    "p1_sample": "Observation-Centric SORT: | Rethinking SORT for Robust Multi-Object Tracking | Jinkun Cao1 | Jiangmiao Pang2 | Xinshuo Weng3 | Rawal Khirodkar1",
+    "pages": 21
+  },
+  {
+    "id": "farzipour2023local",
+    "pdf_file": "2023Farzipour_LocalVisionTransformer.pdf",
+    "meta_title": "Traffic Sign Recognition Using Local Vision Transformer",
+    "meta_penulis": "Ali Farzipour, Omid Nejati Manzari, Shahriar B. Shokouhi",
+    "meta_tahun": "2023",
+    "meta_venue": "arXiv preprint",
+    "p1_sample": "13th International Conference on Computer and Knowledge Engineering (ICCKE 2023), November 1-2, 2023, | Ferdowsi University of Mashhad | Traffic Sign Recognition Using Local Vision | Transformer | Ali Farzipour, Omid Nejati Manzari, Shahriar B. Shokouhi | School of Electrical Engineering, Iran University of Science and Technology, Tehran, Iran",
+    "pages": 6
+  },
+  {
+    "id": "hu2023survey",
+    "pdf_file": "2023Hu_SurveySim2RealAutonomousDriving.pdf",
+    "meta_title": "How Simulation Helps Autonomous Driving: A Survey of Sim2real, Digital Twins, and Parallel Intelligence",
+    "meta_penulis": "Xuemin Hu, Shen Li, Tingyu Huang, Bo Tang, Rouxing Huai, Long Chen",
+    "meta_tahun": "2023",
+    "meta_venue": "IEEE Transactions on Intelligent Vehicles",
+    "p1_sample": "JOURNAL OF LATEX CLASS FILES, VOL. XX, NO. XX, XXX XXX | 1 | How Simulation Helps Autonomous Driving: | A Survey of Sim2real, Digital Twins, | and Parallel Intelligence | Xuemin Hu, Shen Li, Tingyu Huang, Bo Tang, Senior Member, IEEE, Rouxing Huai,",
+    "pages": 18
+  },
+  {
+    "id": "devos2023effectiveness",
+    "pdf_file": "2023DeVos_ISATruckDriversSimulator.pdf",
+    "meta_title": "The Effectiveness of an Intelligent Speed Assistance System with Real-Time Speeding Interventions for Truck Drivers: A Belgian Simulator Study",
+    "meta_penulis": "Bart De Vos, Ariane Cuenen, Veerle Ross, Helene Dirix, Kris Brijs, Tom Brijs",
+    "meta_tahun": "2023",
+    "meta_venue": "Sustainability",
+    "p1_sample": "Citation: De Vos, B.; Cuenen, A.; | Ross, V.; Dirix, H.; Brijs, K.; Brijs, T. | The Effectiveness of an Intelligent | Speed Assistance System with | Real-Time Speeding Interventions for | Truck Drivers: A Belgian Simulator",
+    "pages": 15
+  },
+  {
+    "id": "alhindawi2024evaluation",
+    "pdf_file": "2024AlHindawi_ACCInCARLASimulator.pdf",
+    "meta_title": "Evaluation and Optimization of Adaptive Cruise Control in Autonomous Vehicles using the CARLA Simulator: A Study on Performance under Wet and Dry Weather Conditions",
+    "meta_penulis": "Roza Al-Hindawi, Taqwa I. Alhadidi, Mohammad Adas",
+    "meta_tahun": "2024",
+    "meta_venue": "arXiv preprint",
+    "p1_sample": "Evaluation and Optimization of Adaptive Cruise | Control in Autonomous Vehicles using the CARLA | Simulator: A Study on Performance under Wet and | Dry Weather Conditions | Roza Al-Hindawi | Civil Engineering Department",
+    "pages": 6
+  },
+  {
+    "id": "alsiyeu2024enhancing",
+    "pdf_file": "2024Alsiyeu_AugmentationGTSRB.pdf",
+    "meta_title": "Enhancing Traffic Sign Recognition with Tailored Data Augmentation",
+    "meta_penulis": "U. Alsiyeu, Z. Duisebekov",
+    "meta_tahun": "2024",
+    "meta_venue": "arXiv preprint",
+    "p1_sample": "Ulan Alsiyeu1, Zhasdauren Duisebekov2 | 1,2SDU University, Kaskelen, Kazakhstan | ENHANCING TRAFFIC SIGN RECOGNITION WITH TAILORED DATA | AUGMENTATION: ADDRESSING CLASS IMBALANCE AND INSTANCE SCARCITY | Abstract. This paper tackles critical challenges in traffic sign recognition (TSR), which | is essential for road safety—specifically, class imbalance and instance scarcity in datasets. We",
+    "pages": 10
+  },
+  {
+    "id": "chen2024yolots",
+    "pdf_file": "2024Chen_YOLOTSRealTime.pdf",
+    "meta_title": "YOLO-TS: Real-Time Traffic Sign Detection with Enhanced Accuracy Using Optimized Receptive Fields and Anchor-Free Fusion",
+    "meta_penulis": "Junzhou Chen, Heqiang Huang, Ronghui Zhang, Nengchao Lyu, Yanyong Guo, Hong-Ning Dai, Hong Yan",
+    "meta_tahun": "2024",
+    "meta_venue": "arXiv preprint",
+    "p1_sample": "IEEE TRANSACTIONS ON INTELLIGENT TRANSPORTATION SYSTEMS, VOL. XX, NO. XX, XXXX | 1 | YOLO-TS: Real-Time Traffic Sign Detection with | Enhanced Accuracy Using Optimized Receptive | Fields and Anchor-Free Fusion | Junzhou Chen, Heqiang Huang, Ronghui Zhang, Nengchao Lyu, Yanyong Guo, Hong-Ning Dai, Hong Yan,",
+    "pages": 13
+  },
+  {
+    "id": "chen2024msgcyolo",
+    "pdf_file": "2024Chen_MSGCYOLO.pdf",
+    "meta_title": "MSGC-YOLO: An Improved Lightweight Traffic Sign Detection Model under Snow Conditions",
+    "meta_penulis": "Baoxiang Chen, Xinwei Fan",
+    "meta_tahun": "2024",
+    "meta_venue": "Mathematics",
+    "p1_sample": "Citation: Chen, B.; Fan, X. | MSGC-YOLO: An Improved | Lightweight Traffic Sign Detection | Model under Snow Conditions. | Mathematics 2024, 12, 1539. https:// | doi.org/10.3390/math12101539",
+    "pages": 18
+  },
+  {
+    "id": "komisarenko2024improving",
+    "pdf_file": "2024Komisarenko_FocalLossTemperature.pdf",
+    "meta_title": "Improving Calibration by Relating Focal Loss, Temperature Scaling",
+    "meta_penulis": "Vladyslav Komisarenko, Meelis Kull",
+    "meta_tahun": "2024",
+    "meta_venue": "arXiv preprint",
+    "p1_sample": "Improving Calibration by Relating Focal Loss, | Temperature Scaling, and Properness | Viacheslav Komisarenkoa,* and Meelis Kulla | aInstitute of Computer Science, University of Tartu, Estonia | Abstract. | Proper losses such as cross-entropy incentivize classi-",
+    "pages": 13
+  },
+  {
+    "id": "liang2024tuning",
+    "pdf_file": "2024Liang_TuningFeedbackControllerGains.pdf",
+    "meta_title": "Tuning the feedback controller gains is a simple way to improve autonomous driving performance",
+    "meta_penulis": "Wenyu Liang, Pablo R. Baldivieso, Ross Drummond, Donghwan Shin",
+    "meta_tahun": "2024",
+    "meta_venue": "arXiv preprint",
+    "p1_sample": "Tuning the feedback controller gains is a simple | way to improve autonomous driving performance | Wenyu Liang, Pablo R. Baldivieso and Ross Drummond | Dept. of Automatic Control and Systems Engineering | University of Sheffield | Sheffield, UK",
+    "pages": 6
+  },
+  {
+    "id": "chaman2025deep",
+    "status": "TIDAK ADA PDF",
+    "details": "File tidak ada di disk (DOI 404 / paywalled / unverified)",
+    "match": false
+  },
+  {
+    "id": "gao2025robust",
+    "pdf_file": "2025Gao_RobustTSRWeightedVoting.pdf",
+    "meta_title": "Robust and Safe Traffic Sign Recognition using N-version with Weighted Voting",
+    "meta_penulis": "Linyun Gao, Qiang Wen, Fumio Machida",
+    "meta_tahun": "2025",
+    "meta_venue": "arXiv preprint",
+    "p1_sample": "Robust and Safe Traffic Sign Recognition using | N-version with Weighted Voting | Linyun Gaoa, Qiang Wena,∗, Fumio Machidaa | aDepartment of Computer Science, University of Tsukuba, 1-1-1 | Tennodai, Tsukuba, 305-8573, Ibaraki, Japan | Abstract",
+    "pages": 27
+  },
+  {
+    "id": "ibrahim2025enhancing",
+    "pdf_file": "2025Ibrahim_EnhancedYOLOv8TSR.pdf",
+    "meta_title": "Enhancing Traffic Sign Recognition On The Performance Based On Yolov8",
+    "meta_penulis": "Baba Ibrahim, Zhou Kui",
+    "meta_tahun": "2025",
+    "meta_venue": "arXiv preprint",
+    "p1_sample": "Enhancing Traffic Sign Recognition On The Performance Based On Yolov8 | Baba Ibrahim, Zhou Kui | Intelligent Vehicle | Institute Of Automotive Engineers, Hubei University of Automotive Technology | Abstract：This paper Traffic sign recognition plays a crucial role in the development of | autonomous vehicles and advanced driver-assistance systems (ADAS). Despite significant",
+    "pages": 27
+  },
+  {
+    "id": "lee2025adaptive",
+    "pdf_file": "2025Lee_AdaptivePIDLongitudinalTracking.pdf",
+    "meta_title": "An Adaptive PID Controller for Longitudinal Velocity and Yaw Rate Tracking of Autonomous Mobility Based on RLS with Multiple Constraints",
+    "meta_penulis": "Jeongwoo Lee, Kwangseok Oh",
+    "meta_tahun": "2025",
+    "meta_venue": "Electronics",
+    "p1_sample": "Academic Editors: George Yannis and | Eva Michelaraki | Received: 14 September 2025 | Revised: 17 October 2025 | Accepted: 17 October 2025 | Published: 20 October 2025",
+    "pages": 24
+  },
+  {
+    "id": "marcomini2025using",
+    "pdf_file": "2025Marcomini_ETS2VideoGameDetection.pdf",
+    "meta_title": "Using Images from a Video Game to Improve the Detection of Truck Axles",
+    "meta_penulis": "Leandro A. Marcomini, Andre L. Cunha",
+    "meta_tahun": "2025",
+    "meta_venue": "arXiv preprint",
+    "p1_sample": "Using Images from a Video Game to Improve the Detection of | Truck Axles | Leandro Arab Marcomini, Andre Luiz Cunha | October 1, 2025 | Abstract | Convolutional Neural Networks (CNNs) traditionally require large amounts of data to train",
+    "pages": 20
+  },
+  {
+    "id": "sielemann2025synset",
+    "pdf_file": "2025Sielemann_SynsetSignsetGermany.pdf",
+    "meta_title": "Synset Signset Germany: a Synthetic Dataset for German Traffic Sign Recognition",
+    "meta_penulis": "Alexander Sielemann, et al.",
+    "meta_tahun": "2025",
+    "meta_venue": "arXiv preprint",
+    "p1_sample": "kamo.one | A. Sielemann et al., “Synset Signset Germany: A Synthetic Dataset for German Traffic Sign Recognition,” 2024 IEEE 27th | International Conference on Intelligent Transportation Systems (ITSC 2024), Edmonton, Canada, 2024. | Synset Signset Germany: | A Synthetic Dataset for German Traffic Sign Recognition* | Anne Sielemann1, Lena Loercher2, Max-Lion Schumacher2, Stefan Wolf3,1,",
+    "pages": 8
+  },
+  {
+    "id": "vieira2025comparing",
+    "pdf_file": "2025Vieira_PreprocessingTSR.pdf",
+    "meta_title": "Comparing Performance of Preprocessing Techniques for TSR",
+    "meta_penulis": "L. Vieira",
+    "meta_tahun": "2025",
+    "meta_venue": "arXiv preprint",
+    "p1_sample": "Comparing Performance of Preprocessing Techniques for | Traffic Sign Recognition Using a HOG-SVM | LUIS VIEIRA | School of Mathematical and Computational Sciences | Massey University – Albany Campus, | Auckland, New Zealand",
+    "pages": 11
+  },
+  {
+    "id": "wang2025yolollts",
+    "pdf_file": "2025Wang_YOLOLLTSTrafficSign.pdf",
+    "meta_title": "YOLO-LLTS: Low-Light Traffic Sign Detection via Multi-Branch Feature Interaction and Prior-Guided Enhancement",
+    "meta_penulis": "Shuo Wang, et al.",
+    "meta_tahun": "2025",
+    "meta_venue": "arXiv preprint",
+    "p1_sample": "1 | YOLO-LLTS: Real-Time Low-Light Traffic Sign | Detection via Prior-Guided Enhancement and | Multibranch Feature Interaction | Ziyu Lin, Yunfan Wu, Yuhang Ma, Junzhou Chen, Ronghui Zhang, Jiaming Wu, Guodong Yin, | and Liang Lin, Fellow, IEEE",
+    "pages": 19
+  },
+  {
+    "id": "lazar2026multimodal",
+    "pdf_file": "2026Lazar_MultiModalTSRDualMotion.pdf",
+    "meta_title": "Multi-Modal Traffic Sign Detection with Semantic Attributes for Autonomous Driving",
+    "meta_penulis": "Meda Lazar, Sourab Sridhar, Shashwata Gupta, Alexandra Tripcea, Varun Ravi, Senthil Yogamani",
+    "meta_tahun": "2026",
+    "meta_venue": "arXiv preprint",
+    "p1_sample": "Multi-Modal Traffic Sign Detection with Semantic Attributes | for Autonomous Driving | Meda Lazar∗1, Sourab Sridhar∗2, Shashwata Gupta3, Alexandra Tripcea1, Varun Ravi4, Senthil Yogamani4 | Abstract—Reliable traffic sign detection is a prerequisite for | the global deployment of autonomous driving systems, where | regulatory compliance and road safety depend on perceiving",
+    "pages": 18
+  },
+  {
+    "id": "urbinadominguez2026adastsr",
+    "pdf_file": "2026UrbinaDominguez_ADASTSRVoiceAlerts.pdf",
+    "meta_title": "ADAS-TSR: A Deep Learning-Based Traffic Sign Recognition System with Voice Alerts for Andean Historic City Centers",
+    "meta_penulis": "Eduardo J. Urbina-Dominguez, Hemerson Lizarbe-Alarcon, Yuri Galvez-Gastelu, Efrain E. Porras-Flores, Wilmer E. Moncada-Sosa, Jose E. Estrada-Cardenas, Tenorio Omar",
+    "meta_tahun": "2026",
+    "meta_venue": "Applied Sciences",
+    "p1_sample": "Academic Editor: Douglas | O’Shaughnessy | Received: 22 January 2026 | Revised: 4 February 2026 | Accepted: 6 February 2026 | Published: 11 March 2026",
+    "pages": 25
+  },
+  {
+    "id": "weng2026multiresolution",
+    "pdf_file": "2026Weng_MultiResolutionLatencyAccuracy.pdf",
+    "meta_title": "Multi-Resolution End-to-End Deep Neural Network for Optimizing Latency-Accuracy Tradeoff in Autonomous Driving",
+    "meta_penulis": "Qitao Weng, Heechul Yun",
+    "meta_tahun": "2026",
+    "meta_venue": "ACM/IEEE International Conference on Cyber-Physical Systems (ICCPS)",
+    "p1_sample": "Multi-Resolution End-to-End Deep Neural Network | for Optimizing Latency-Accuracy Tradeoff in | Autonomous Driving | Qitao Weng and Heechul Yun | University of Kansas | Lawrence, KS, USA",
+    "pages": 7
+  }
+]

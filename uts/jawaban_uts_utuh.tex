@@ -1,0 +1,291 @@
+﻿% ============================================================================
+%  JAWABAN UTS DEEP LEARNING (UTUH: SOAL 1, 2, 3)
+%  Matin Rusydan | 237006030 | Informatika
+%  ---------------------------------------------------------------------------
+%  Font paragraf: Times New Roman (newtxtext)
+%  Font matematika: Times math (newtxmath) -> serasi
+%  Margin konsisten: a4paper, margin 2.5cm semua sisi
+%
+%  Kompilasi:
+%     pdflatex jawaban_uts_utuh.tex
+%     pdflatex jawaban_uts_utuh.tex   (dua kali; longtable & referensi)
+% ============================================================================
+\documentclass[11pt,a4paper]{article}
+
+% --- Encoding & bahasa ---
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[indonesian]{babel}
+
+% --- FONT: Times New Roman untuk teks + matematika Times (mathptmx) ---
+% mathptmx = Times untuk teks & math. Untuk menghindari konflik \Bbbk dengan
+% amssymb, kita netralkan \Bbbk sebelum memuat paket font math Times.
+\let\Bbbk\relax
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{mathptmx}   % teks + matematika Times New Roman
+
+% --- Margin KONSISTEN (semua bagian sama) ---
+\usepackage[a4paper,margin=2.6cm,includefoot]{geometry}
+\usepackage{microtype}   % hindari overflow halus (overfull hbox)
+\sloppy                  % izinkan spasi sedikit longgar agar tidak melebihi margin
+
+% --- Paragraf ---
+\usepackage{parskip}
+\setlength{\parindent}{0pt}
+
+% --- Matematika & tabel ---
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{longtable}
+\usepackage{enumitem}
+\usepackage{graphicx}
+\usepackage[hidelinks]{hyperref}
+
+% --- Judul soal ---
+\newcommand{\soal}[1]{\vspace{0.8em}\noindent\textbf{\large #1}\par\vspace{0.3em}}
+\newcommand{\sub}[1]{\vspace{0.5em}\noindent\textbf{#1}\par\vspace{0.2em}}
+
+\begin{document}
+
+% ===================== KEPALA =====================
+\begin{center}
+  {\Large\bfseries JAWABAN UJIAN TENGAH SEMESTER}\\[0.2em]
+  {\large Deep Learning}\\[0.8em]
+  \begin{tabular}{@{}ll@{}}
+    Mata Kuliah & : Deep Learning \\
+    Kelompok    & : \\
+                & \quad 1. Matin Rusydan (237006030) \\
+                & \quad 2. Daffa Bariq Suwandi (237006021) \\
+  \end{tabular}
+\end{center}
+\vspace{0.4em}\hrule\vspace{0.6em}
+
+% ============================================================================
+%  SOAL 1
+% ============================================================================
+\soal{SOAL 1 --- Penerapan Deep Learning}
+
+\sub{1.a Masalah yang Diselesaikan}
+Jika dituntut menggunakan deep learning untuk memecahkan masalah nyata, saya memilih
+klasifikasi rambu lalu lintas (\emph{traffic sign recognition}) pada sistem
+kendaraan otonom / ADAS (\emph{Advanced Driver Assistance System}).
+
+Latar masalah. Kendaraan otonom harus mengenali jenis rambu (larangan,
+peringatan, perintah, petunjuk) dari citra kamera secara \emph{real-time} dan akurat,
+karena kesalahan mengenali rambu dapat berakibat fatal. Tantangannya: variasi
+pencahayaan, sudut pandang, blur gerak, okulisi, cuaca, serta \emph{class imbalance}.
+Deep learning (CNN) unggul karena mampu mengekstraksi fitur visual secara otomatis
+tanpa rekayasa fitur manual.
+
+Dataset acuan: GTSRB (\emph{German Traffic Sign Recognition Benchmark}):
+43 kelas rambu, 39.209 citra latih, 12.630 citra uji.
+
+\sub{1.b Referensi / Artikel Ilmiah (16 paper, 2021--2026)}
+\begin{enumerate}[leftmargin=1.6em,itemsep=1pt]
+  \item \textbf{Zhou et al. (2021)} --- \emph{Learning Region-Based Attention Network for Traffic Sign Recognition}. Sensors. DOI: 10.3390/s21030686
+  \item \textbf{Min et al. (2022)} --- \emph{Traffic Sign Recognition Based on Semantic Scene Understanding}. IEEE T-ITS. DOI: 10.1109/TITS.2022.3145467
+  \item \textbf{Khan et al. (2022)} --- \emph{A Hybrid Defense Method against Adversarial Attacks on Traffic Sign Classifiers}. arXiv:2205.01225
+  \item \textbf{Qiao (2023)} --- \emph{Research on Traffic Sign Recognition based on CNN Deep Learning Network}. Procedia CS. DOI: 10.1016/j.procs.2023.11.102
+  \item \textbf{Dey et al. (2023)} --- \emph{Traffic Sign Recognition System using Ensemble based Deep Learning Models}. IEEE ISACC.
+  \item \textbf{Postovan \& Era\c{s}cu (2023)} --- \emph{Architecturing Binarized Neural Networks for Traffic Sign Recognition}. arXiv:2303.15005
+  \item \textbf{Zhang \& Zhang (2023)} --- \emph{Research on a Traffic Sign Recognition Method under Small Sample Conditions}. Sensors. DOI: 10.3390/s23115091
+  \item \textbf{Ferencz \& Z\"oldy (2024)} --- \emph{Neural Network-based Multi-Class Traffic-Sign Classification with GTSRB}. Acta Polytechnica Hungarica.
+  \item \textbf{Alawaji et al. (2024)} --- \emph{Traffic Sign Recognition Using Multi-Task Deep Learning}. Sensors. DOI: 10.3390/s24113282
+  \item \textbf{Alamri \& Kanwal (2024)} --- \emph{Optimizing Deep Learning Architectures for Arabic Traffic Sign Recognition}. IJDWM.
+  \item \textbf{Mingwin et al. (2024)} --- \emph{Revolutionizing Traffic Sign Recognition: Unveiling the Potential of Vision Transformers}. arXiv:2404.19066
+  \item \textbf{Rahman et al. (2024)} --- \emph{Optimized Detection and Classification on GTSRB}. arXiv:2403.08283
+  \item \textbf{Gimaletdinova et al. (2025)} --- \emph{Partially Occluded Road Sign Identification}. arXiv:2503.18177
+  \item \textbf{Ibrahim \& Kui (2025)} --- \emph{Enhancing Traffic Sign Recognition Based On YOLOv8}. arXiv:2504.02884
+  \item \textbf{Xiao et al. (2025)} --- \emph{A Low-cost and Ultra-lightweight Binary Neural Network for Traffic Signal Recognition}. arXiv:2501.07808
+  \item \textbf{Gan et al. (2024/25)} --- \emph{Cross-domain Multi-step Thinking: Zero-shot Fine-grained Traffic Sign Recognition}. arXiv:2409.01534
+\end{enumerate}
+
+\clearpage
+\sub{1.c Matriks Penelitian}
+
+{\footnotesize
+\setlength{\tabcolsep}{2pt}
+% >{\raggedright\arraybackslash} agar teks tidak overflow
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{1.85cm} >{\raggedright\arraybackslash}p{3.05cm} >{\raggedright\arraybackslash}p{2.45cm} >{\raggedright\arraybackslash}p{1.65cm} >{\raggedright\arraybackslash}p{2.0cm} >{\raggedright\arraybackslash}p{3.0cm}@{}}
+\toprule
+\textbf{Peneliti (Tahun)} & \textbf{Judul} & \textbf{Metode} & \textbf{Dataset} & \textbf{Hasil} & \textbf{Kelemahan/Celah} \\
+\midrule
+\endfirsthead
+\toprule
+\textbf{Peneliti (Tahun)} & \textbf{Judul} & \textbf{Metode} & \textbf{Dataset} & \textbf{Hasil} & \textbf{Kelemahan/Celah} \\
+\midrule
+\endhead
+Zhou et al. (2021) & Region-Based Attention Network for TSR & PFANet (attention CNN) & ITSRB/\-ITSDB, GTSRB & 93.57\% & Domain sempit; GTSRB hanya pelengkap \\
+\addlinespace
+Min et al. (2022) & TSR based on Semantic Scene Understanding & Light-RefineNet + MDCOD & TT100K, GTSDB & 99.90\% GTSDB & Berat komputasi; deteksi bukan klasifikasi \\
+\addlinespace
+Khan et al. (2022) & Hybrid Defense against Adversarial Attacks & Inception-V3 + ResNet-152 + defense & GTSRB & 99\%; 88\% (serangan) & Akurasi jatuh saat serangan \\
+\addlinespace
+Qiao (2023) & TSR based on CNN Deep Learning & Custom deep CNN & GTSRB & SOTA-level & Minim inovasi; F1 tak dilaporkan \\
+\addlinespace
+Dey et al. (2023) & TSR using Ensemble Deep Learning & Ensemble (CNN+Res\-Net50+Goog\-LeNet) & GTSRB & $>$ model tunggal & Inference mahal; long-tail tak dibahas \\
+\addlinespace
+Postovan \& Era\c{s}cu (2023) & Binarized Neural Networks for TSR & Binarized NN (BNN) & GTSRB, Bel\-gian, Chinese & 96.45\% GTSRB & $<$ full-precision; degradasi lintas domain \\
+\addlinespace
+Zhang \& Zhang (2023) & TSR under Small Sample Conditions & FSOD + RPN attention + FPN & Small-sample, VOC & +4.27\% few-shot & Bukan GTSRB penuh \\
+\addlinespace
+Ferencz \& Z\"oldy (2024) & Multi-Class Traffic-Sign Classification & Deep ConvNet (DCNN) & GTSRB & human-level & Tanpa inovasi; tanpa robustness \\
+\addlinespace
+Alawaji et al. (2024) & TSR Multi-Task DL for Self-Driving & Multi-task (Inception\-ResNetV2, Dense\-Net201) & Riyadh signs & 99.07\% & Domain lokal; lintas negara belum \\
+\addlinespace
+Alamri \& Kanwal (2024) & Optimizing DL for Arabic TSR & 7 arsitektur transfer learning & Arabic (ArTS) & efektif teroptimasi & Bukan GTSRB \\
+\addlinespace
+Mingwin et al. (2024) & Vision Transformers for TSR & ViT (PVT/TNT/LNL) + EATFormer & GTSRB, Bel\-giumTS & akurasi \& speed naik & Komputasi besar; adversarial absen \\
+\addlinespace
+Rahman et al. (2024) & Optimized Detection \& Classification on GTSRB & CNN + optimasi & GTSRB & tinggi & Belum uji robustness/oklusi \\
+\addlinespace
+Gimaletdinova et al. (2025) & Partially Occluded Road Sign ID & VGG16 (full unfreeze) + CNN & oklusi 5.746 img & 99\% (VGG16) & Dataset kecil; gagal pada okulasi \\
+\addlinespace
+Ibrahim \& Kui (2025) & TSR Performance Based on YOLOv8 & YOLOv8 + CA/\-BiFPN/\-ODConv/\-LSKA & GTSRB, TT100K, GTSDB & mAP naik, edge & Deteksi bukan klasifikasi \\
+\addlinespace
+Xiao et al. (2025) & Ultra-lightweight BNN for TSR & Ultra-lightweight BNN & GTSRB, CTS, BTS & 97.64\%; param $\sim$10\% & $<$ full-precision \\
+\addlinespace
+Gan et al. (2024/25) & Zero-shot Fine-grained TSR & CdMT (LMM, training-free) & GTSRB, BTSD, TT100K & 0.93 GTSRB & LMM mahal; bukan edge-friendly \\
+\bottomrule
+\end{longtable}
+}
+
+\clearpage
+\sub{1.d Kontribusi \& Research Gap}
+Penelitian sebelumnya berkontribusi pada: CNN dasar \& transfer learning, mekanisme
+attention, ensemble, model ringan (BNN), multi-task, Vision Transformer, dan
+robustness adversarial. Namun masih terdapat celah:
+\begin{enumerate}[leftmargin=1.6em]
+  \item \textbf{Trade-off akurasi vs efisiensi belum tuntas.} Model akurasi tertinggi
+        (VGG16 $\sim$99\%, InceptionResNetV2 99.07\%) besar \& lambat; model ringan
+        (MobileNet 87.77\%, BNN 96.45\%) mengorbankan akurasi.
+  \item \textbf{Robustness okulasi \& kondisi sulit minim.}
+  \item \textbf{Kerentanan adversarial} (99\% $\to$ 88\% saat serangan).
+  \item \textbf{Generalisasi lintas domain/negara lemah.}
+  \item \textbf{Kelas minoritas (long-tail) jarang ditangani.}
+  \item \textbf{Protokol evaluasi tidak konsisten} (banyak hanya melaporkan akurasi).
+\end{enumerate}
+
+Kontribusi yang direkomendasikan: arsitektur klasifikasi \emph{ringan}
+(hybrid lightweight-CNN/attention atau transfer learning terkuantisasi) yang akurat
+($\ge$99\% pada GTSRB), latency rendah untuk \emph{edge}, robust terhadap okulasi,
+dengan evaluasi metrik lengkap \& validasi lintas dataset.
+
+% ============================================================================
+\clearpage
+%  SOAL 2
+% ============================================================================
+\soal{SOAL 2 --- Konsep Backpropagation dan Penerapannya}
+
+\sub{1. Konsep Backpropagation}
+Backpropagation (propagasi mundur) adalah algoritma inti untuk melatih
+jaringan saraf tiruan dengan menghitung gradien \emph{error} terhadap setiap bobot
+menggunakan aturan rantai (\emph{chain rule}), lalu memperbarui bobot dengan
+\emph{gradient descent}.
+
+Alur terdiri dari dua fase:
+\begin{enumerate}[leftmargin=1.4em]
+  \item \emph{Forward pass}: input mengalir maju melalui lapisan
+        ($z = W a + b$; $a = \sigma(z)$) menghasilkan prediksi $\hat{y}$ dan
+        \emph{loss} $L(\hat{y}, y)$.
+  \item \emph{Backward pass}: gradien loss dihitung dan dipropagasikan mundur
+        ke tiap lapisan. Bobot diperbarui:
+        \[
+          w \leftarrow w - \eta \frac{\partial L}{\partial w},
+          \qquad b \leftarrow b - \eta \frac{\partial L}{\partial b}
+        \]
+\end{enumerate}
+
+\sub{2. Aturan Rantai (Inti Matematis)}
+Untuk lapisan $l$, error $\delta^{(l)}$ dinyatakan:
+\[
+  \delta^{(L)} = \nabla_{\hat{y}} L \odot \sigma'(z^{(L)}), \qquad
+  \delta^{(l)} = \left( {W^{(l+1)}}^{\mathsf{T}} \delta^{(l+1)} \right) \odot \sigma'(z^{(l)})
+\]
+dengan $\mathsf{T}$ menyatakan transpose matriks dan $\odot$ menyatakan
+perkalian \emph{element-wise} (Hadamard). Gradien terhadap bobot \& bias:
+\[
+  \frac{\partial L}{\partial W^{(l)}} = \delta^{(l)} {a^{(l-1)}}^{\mathsf{T}}, \qquad
+  \frac{\partial L}{\partial b^{(l)}} = \delta^{(l)}
+\]
+
+\sub{3. Penerapan pada Kasus: Klasifikasi Rambu Lalu Lintas (GTSRB)}
+Sebagai contoh penerapan, sebuah CNN dilatih untuk mengenali 43 kelas
+rambu lalu lintas pada dataset GTSRB (39.209 citra latih, 12.630 citra uji).
+Backpropagation bekerja sebagai berikut:
+\begin{itemize}[leftmargin=1.4em]
+  \item \emph{Forward pass}: citra masuk ke lapisan konvolusi \& fully-connected,
+        menghasilkan logit 43 kelas.
+  \item \emph{Loss}: \emph{Cross-Entropy} antara softmax(logit) dan label.
+  \item \emph{Backward pass}: gradien dihitung mundur melewati konvolusi,
+        BatchNorm, dan linear.
+  \item \emph{Update}: optimizer Adam/AdamW memperbarui bobot. Hasil: CNN dasar
+        mencapai akurasi validasi sekitar 98\%, ResNet18 sekitar 99.7\%.
+\end{itemize}
+
+% ============================================================================
+\clearpage
+%  SOAL 3
+% ============================================================================
+\soal{SOAL 3 --- Konsep CNN pada Suatu Kasus}
+
+\sub{1. Konsep Dasar CNN}
+Convolutional Neural Network (CNN) adalah arsitektur deep learning untuk
+data berbentuk grid, terutama citra. CNN menggantikan layer fully-connected
+di bagian awal dengan operasi \emph{konvolusi}, sehingga efisien \& mampu menangkap
+pola spasial. Komponen utama:
+\begin{enumerate}[leftmargin=1.4em]
+  \item Lapisan konvolusi: filter/kernel ($3{\times}3$ atau $5{\times}5$)
+        yang digeser di seluruh citra menghasilkan \emph{feature map}:
+        \[
+          (f * I)(i,j) = \sum_m \sum_n f(m,n)\cdot I(i+m,\,j+n)
+        \]
+  \item Aktivasi ReLU: $\text{ReLU}(z)=\max(0,z)$ (non-linearitas).
+  \item Pooling (mis. max-pooling $2{\times}2$): mengecilkan dimensi
+        spasial \& memberi invariansi translasi.
+  \item Flatten dan fully-connected: untuk klasifikasi.
+  \item Softmax: mengubah logit menjadi probabilitas antar kelas.
+\end{enumerate}
+
+\sub{2. Penerapan CNN pada Kasus: Klasifikasi Rambu Lalu Lintas (GTSRB)}
+Sebagai studi kasus, CNN diterapkan untuk mengenali jenis rambu lalu
+lintas pada dataset GTSRB (43 kelas). Tantangan utamanya meliputi variasi
+pencahayaan, sudut pandang, blur, serta ketidakseimbangan jumlah kelas
+(\emph{class imbalance}). Dua pendekatan umum digunakan:
+\begin{itemize}[leftmargin=1.4em]
+  \item CNN \emph{from-scratch}: membangun blok konvolusi--pooling dari nol,
+        mencapai akurasi validasi sekitar 98\%.
+  \item Transfer learning (ResNet18): memanfaatkan bobot pretrained
+        ImageNet lalu \emph{fine-tuning}, mencapai akurasi sekitar 99.7\%
+        dengan F1-macro sekitar 0.97.
+\end{itemize}
+
+Kenapa CNN cocok: konvolusi memanfaatkan \emph{lokalitas} citra
+(piksel bertetangga penting), \emph{weight sharing} (satu filter dipakai di
+seluruh citra sehingga parameter jauh lebih sedikit), dan \emph{invariansi
+translasi} (melalui pooling) sehingga model tahan terhadap pergeseran posisi.
+
+\sub{3. Penanganan Tantangan pada Kasus Ini}
+\begin{itemize}[leftmargin=1.4em]
+  \item Imbalance: diterapkan \emph{class-weighted loss},
+        \emph{weighted sampler}, dan \emph{Focal Loss} untuk kelas minoritas.
+  \item Overfitting: dijaga melalui augmentasi, regularisasi, dan
+        pemantauan selisih akurasi \emph{train}--\emph{val}.
+  \item Kalibrasi keyakinan: \emph{temperature scaling} menekan
+        \emph{Expected Calibration Error} (ECE) sehingga model tidak
+        \emph{overconfident} dalam memprediksi.
+\end{itemize}
+
+\sub{4. Kesimpulan}
+CNN efektif untuk klasifikasi rambu lalu lintas (akurasi $>$99\% pada GTSRB). Kunci:
+operasi konvolusi untuk ekstraksi fitur spasial, transfer learning untuk efisiensi,
+serta penanganan imbalance \& kalibrasi untuk prediksi yang andal.
+
+\vspace{0.6em}
+\begin{center}\rule{0.5\linewidth}{0.4pt}\\[0.3em]
+{\small\textit{Catatan: Jawaban Soal 4 ditulis tangan pada lembar HVS dan digabung terpisah.}}
+\end{center}
+
+\end{document}

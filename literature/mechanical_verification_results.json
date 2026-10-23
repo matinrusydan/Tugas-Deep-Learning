@@ -1,0 +1,177 @@
+[
+  {
+    "id": "kuppers2021bayesian",
+    "judul_metadata": "Bayesian Confidence Calibration for Epistemic Uncertainty Modelling",
+    "judul_API": "Bayesian Confidence Calibration for Epistemic Uncertainty Modelling",
+    "source": "Crossref:10.1109/iv48863.2021.9575841",
+    "cocok": "COCOK (MATCH)"
+  },
+  {
+    "id": "chen2022openpilot",
+    "judul_metadata": "Level 2 Autonomous Driving on a Single Device: Diving into the Devils of Openpilot",
+    "judul_API": "Level 2 Autonomous Driving on a Single Device: Diving into the Devils of Openpilot",
+    "source": "arXiv:2206.08176",
+    "cocok": "COCOK (MATCH)"
+  },
+  {
+    "id": "kuros2022deep",
+    "judul_metadata": "Traffic Sign Classification Using Deep and Quantum Neural Networks",
+    "judul_API": "Traffic Sign Classification Using Deep and Quantum Neural Networks",
+    "source": "Crossref:10.1007/978-3-031-22025-8_4",
+    "cocok": "COCOK (MATCH)"
+  },
+  {
+    "id": "lee2022faust",
+    "judul_metadata": "Feature Alignment by Uncertainty and Self-Training for Source-Free Unsupervised Domain Adaptation",
+    "judul_API": "Feature Alignment by Uncertainty and Self-Training for Source-Free Unsupervised Domain Adaptation",
+    "source": "Crossref:10.1016/j.neunet.2023.02.009",
+    "cocok": "COCOK (MATCH)"
+  },
+  {
+    "id": "cao2023ocsort",
+    "judul_metadata": "Observation-Centric SORT: Rethinking SORT for Robust Multi-Object Tracking",
+    "judul_API": "Observation-Centric SORT: Rethinking SORT for Robust Multi-Object Tracking",
+    "source": "Crossref:10.1109/CVPR52729.2023.00934",
+    "cocok": "COCOK (MATCH)"
+  },
+  {
+    "id": "farzipour2023local",
+    "judul_metadata": "Traffic Sign Recognition Using Local Vision Transformer",
+    "judul_API": "Traffic Sign Recognition Using Local Vision Transformer",
+    "source": "Crossref:10.1109/ICCKE60553.2023.10326288",
+    "cocok": "COCOK (MATCH)"
+  },
+  {
+    "id": "hu2023survey",
+    "judul_metadata": "How Simulation Helps Autonomous Driving: A Survey of Sim2real, Digital Twins, and Parallel Intelligence",
+    "judul_API": "How Simulation Helps Autonomous Driving: A Survey of Sim2real, Digital Twins, and Parallel Intelligence",
+    "source": "Crossref:10.1109/TIV.2023.3312777",
+    "cocok": "COCOK (MATCH)"
+  },
+  {
+    "id": "devos2023effectiveness",
+    "judul_metadata": "The Effectiveness of an Intelligent Speed Assistance System with Real-Time Speeding Interventions for Truck Drivers: A Belgian Simulator Study",
+    "judul_API": "The Effectiveness of an Intelligent Speed Assistance System with Real-Time Speeding Interventions for Truck Drivers: A Belgian Simulator Study",
+    "source": "Crossref:10.3390/su15065226",
+    "cocok": "COCOK (MATCH)"
+  },
+  {
+    "id": "alhindawi2024evaluation",
+    "judul_metadata": "Evaluation and Optimization of Adaptive Cruise Control in Autonomous Vehicles Using CARLA Simulator",
+    "judul_API": "Evaluation and Optimization of Adaptive Cruise Control in Autonomous Vehicles using the CARLA Simulator: A Study on Performance under Wet and Dry Weather Conditions",
+    "source": "arXiv:2405.01504",
+    "cocok": "COCOK (MATCH)"
+  },
+  {
+    "id": "alsiyeu2024enhancing",
+    "judul_metadata": "Enhancing Traffic Sign Recognition with Tailored Data Augmentation: A Comparative Study of Imbalanced GTSRB Dataset",
+    "judul_API": "Enhancing Traffic Sign Recognition with Tailored Data Augmentation: Addressing Class Imbalance and Instance Scarcity",
+    "source": "arXiv:2406.03576",
+    "cocok": "COCOK (MATCH)"
+  },
+  {
+    "id": "chen2024yolots",
+    "judul_metadata": "YOLO-TS: Real-Time Traffic Sign Detection With Enhanced Accuracy Using Optimized Receptive Fields and Anchor-Free Fusion",
+    "judul_API": "YOLO-TS: Real-Time Traffic Sign Detection With Enhanced Accuracy Using Optimized Receptive Fields and Anchor-Free Fusion",
+    "source": "Crossref:10.1109/TITS.2025.3597710",
+    "cocok": "COCOK (MATCH)"
+  },
+  {
+    "id": "chen2024msgcyolo",
+    "judul_metadata": "MSGC-YOLO: An Improved Lightweight Traffic Sign Detection Model under Snow Conditions",
+    "judul_API": "MSGC-YOLO: An Improved Lightweight Traffic Sign Detection Model under Snow Conditions",
+    "source": "Crossref:10.3390/math12101539",
+    "cocok": "COCOK (MATCH)"
+  },
+  {
+    "id": "komisarenko2024improving",
+    "judul_metadata": "Improving Calibration by Relating Focal Loss, Temperature Scaling, and Properness",
+    "judul_API": "Improving Calibration by Relating Focal Loss, Temperature Scaling, and Properness",
+    "source": "Crossref:10.3233/FAIA240658",
+    "cocok": "COCOK (MATCH)"
+  },
+  {
+    "id": "liang2024tuning",
+    "judul_metadata": "Tuning the Feedback Controller Gains is a Simple Way to Improve Autonomous Driving Performance",
+    "judul_API": "Tuning the Feedback Controller Gains is a Simple Way to Improve Autonomous Driving Performance",
+    "source": "Crossref:10.1109/CONTROL60310.2024.10531819",
+    "cocok": "COCOK (MATCH)"
+  },
+  {
+    "id": "chaman2025deep",
+    "judul_metadata": "Deep Learning-Based Speed Limit Sign Detection Integrated with PMSM FOC Drive for EV ADAS",
+    "judul_API": "HTTP Error 404: Not Found",
+    "source": "Crossref:10.48084/etasr.10741",
+    "cocok": "UNVERIFIED (HTTP 404)"
+  },
+  {
+    "id": "gao2025robust",
+    "judul_metadata": "Robust and Safe Traffic Sign Recognition using N-version with Weighted Voting",
+    "judul_API": "Robust and Safe Traffic Sign Recognition using N-version with Weighted Voting",
+    "source": "arXiv:2507.06907",
+    "cocok": "COCOK (MATCH)"
+  },
+  {
+    "id": "ibrahim2025enhancing",
+    "judul_metadata": "Enhancing Traffic Sign Recognition On The Performance Based On Yolov8",
+    "judul_API": "Tidak ada DOI / Arsip Institusi",
+    "source": "None",
+    "cocok": "NON-DOI (Tesis/Laporan)"
+  },
+  {
+    "id": "lee2025adaptive",
+    "judul_metadata": "An Adaptive PID Controller for Longitudinal Velocity and Yaw Rate Tracking of Autonomous Mobility Based on RLS with Multiple Constraints",
+    "judul_API": "An Adaptive PID Controller for Longitudinal Velocity and Yaw Rate Tracking of Autonomous Mobility Based on RLS with Multiple Constraints",
+    "source": "Crossref:10.3390/electronics14204111",
+    "cocok": "COCOK (MATCH)"
+  },
+  {
+    "id": "marcomini2025using",
+    "judul_metadata": "Using Images from a Video Game to Improve the Detection of Truck Axles",
+    "judul_API": "Using Images from a Video Game to Improve the Detection of Truck Axles",
+    "source": "arXiv:2509.25644",
+    "cocok": "COCOK (MATCH)"
+  },
+  {
+    "id": "sielemann2025synset",
+    "judul_metadata": "Synset Signset Germany: a Synthetic Dataset for German Traffic Sign Recognition",
+    "judul_API": "Synset Signset Germany: a Synthetic Dataset for German Traffic Sign Recognition",
+    "source": "Crossref:10.1109/ITSC58415.2024.10920175",
+    "cocok": "COCOK (MATCH)"
+  },
+  {
+    "id": "vieira2025comparing",
+    "judul_metadata": "Comparing Performance of Preprocessing Techniques for Traffic Sign Recognition Using a HOG-SVM",
+    "judul_API": "Tidak ada DOI / Arsip Institusi",
+    "source": "None",
+    "cocok": "NON-DOI (Tesis/Laporan)"
+  },
+  {
+    "id": "wang2025yolollts",
+    "judul_metadata": "YOLO-LLTS: Real-Time Low-Light Traffic Sign Detection via Prior-Guided Enhancement and Multibranch Feature Interaction",
+    "judul_API": "YOLO-LLTS: Real-Time Low-Light Traffic Sign Detection via Prior-Guided Enhancement and Multibranch Feature Interaction",
+    "source": "Crossref:10.1109/TIM.2025.3604925",
+    "cocok": "COCOK (MATCH)"
+  },
+  {
+    "id": "lazar2026multimodal",
+    "judul_metadata": "Multi-Modal Traffic Sign Detection with Semantic Attributes for Autonomous Driving",
+    "judul_API": "Multi-Modal Traffic Sign Detection with Semantic Attributes for Autonomous Driving",
+    "source": "arXiv:2608.20874",
+    "cocok": "COCOK (MATCH)"
+  },
+  {
+    "id": "urbinadominguez2026adastsr",
+    "judul_metadata": "ADAS-TSR: A Deep Learning-Based Traffic Sign Recognition System with Voice Alerts for Andean Historic City Centers",
+    "judul_API": "ADAS-TSR: A Deep Learning-Based Traffic Sign Recognition System with Voice Alerts for Andean Historic City Centers",
+    "source": "Crossref:10.3390/app16062664",
+    "cocok": "COCOK (MATCH)"
+  },
+  {
+    "id": "weng2026multiresolution",
+    "judul_metadata": "Multi-Resolution End-to-End Deep Neural Network for Optimizing Latency-Accuracy Tradeoff in Autonomous Driving",
+    "judul_API": "Multi-Resolution End-to-End Deep Neural Network for Optimizing Latency-Accuracy Tradeoff in Autonomous Driving",
+    "source": "arXiv:2605.29138",
+    "cocok": "COCOK (MATCH)"
+  }
+]

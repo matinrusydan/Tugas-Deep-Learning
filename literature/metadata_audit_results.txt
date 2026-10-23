@@ -1,0 +1,125 @@
+ID: kuppers2021bayesian
+PDF: -
+Verdict: TIDAK ADA PDF
+Notes: Status in metadata: DOWNLOADED
+--------------------------------------------------
+ID: chen2022openpilot
+PDF: -
+Verdict: TIDAK ADA PDF
+Notes: Status in metadata: DOWNLOADED
+--------------------------------------------------
+ID: kuros2022deep
+PDF: -
+Verdict: TIDAK ADA PDF
+Notes: Status in metadata: DOWNLOADED
+--------------------------------------------------
+ID: lee2022faust
+PDF: -
+Verdict: TIDAK ADA PDF
+Notes: Status in metadata: DOWNLOADED
+--------------------------------------------------
+ID: cao2023ocsort
+PDF: -
+Verdict: TIDAK ADA PDF
+Notes: Status in metadata: DOWNLOADED
+--------------------------------------------------
+ID: farzipour2023local
+PDF: -
+Verdict: TIDAK ADA PDF
+Notes: Status in metadata: DOWNLOADED
+--------------------------------------------------
+ID: hu2023survey
+PDF: -
+Verdict: TIDAK ADA PDF
+Notes: Status in metadata: DOWNLOADED
+--------------------------------------------------
+ID: devos2023effectiveness
+PDF: -
+Verdict: TIDAK ADA PDF
+Notes: Status in metadata: DOWNLOADED
+--------------------------------------------------
+ID: alhindawi2024evaluation
+PDF: -
+Verdict: TIDAK ADA PDF
+Notes: Status in metadata: DOWNLOADED
+--------------------------------------------------
+ID: alsiyeu2024enhancing
+PDF: -
+Verdict: TIDAK ADA PDF
+Notes: Status in metadata: DOWNLOADED
+--------------------------------------------------
+ID: chen2024yolots
+PDF: -
+Verdict: TIDAK ADA PDF
+Notes: Status in metadata: DOWNLOADED
+--------------------------------------------------
+ID: chen2024msgcyolo
+PDF: -
+Verdict: TIDAK ADA PDF
+Notes: Status in metadata: DOWNLOADED
+--------------------------------------------------
+ID: komisarenko2024improving
+PDF: -
+Verdict: TIDAK ADA PDF
+Notes: Status in metadata: DOWNLOADED
+--------------------------------------------------
+ID: liang2024tuning
+PDF: -
+Verdict: TIDAK ADA PDF
+Notes: Status in metadata: DOWNLOADED
+--------------------------------------------------
+ID: chaman2025deep
+PDF: -
+Verdict: TIDAK ADA PDF
+Notes: Status in metadata: PAYWALLED
+--------------------------------------------------
+ID: gao2025robust
+PDF: -
+Verdict: TIDAK ADA PDF
+Notes: Status in metadata: DOWNLOADED
+--------------------------------------------------
+ID: ibrahim2025enhancing
+PDF: -
+Verdict: TIDAK ADA PDF
+Notes: Status in metadata: DOWNLOADED
+--------------------------------------------------
+ID: lee2025adaptive
+PDF: -
+Verdict: TIDAK ADA PDF
+Notes: Status in metadata: DOWNLOADED
+--------------------------------------------------
+ID: marcomini2025using
+PDF: -
+Verdict: TIDAK ADA PDF
+Notes: Status in metadata: DOWNLOADED
+--------------------------------------------------
+ID: sielemann2025synset
+PDF: -
+Verdict: TIDAK ADA PDF
+Notes: Status in metadata: DOWNLOADED
+--------------------------------------------------
+ID: vieira2025comparing
+PDF: -
+Verdict: TIDAK ADA PDF
+Notes: Status in metadata: DOWNLOADED
+--------------------------------------------------
+ID: wang2025yolollts
+PDF: -
+Verdict: TIDAK ADA PDF
+Notes: Status in metadata: DOWNLOADED
+--------------------------------------------------
+ID: lazar2026multimodal
+PDF: -
+Verdict: TIDAK ADA PDF
+Notes: Status in metadata: DOWNLOADED
+--------------------------------------------------
+ID: urbinadominguez2026adastsr
+PDF: -
+Verdict: TIDAK ADA PDF
+Notes: Status in metadata: DOWNLOADED
+--------------------------------------------------
+ID: weng2026multiresolution
+PDF: -
+Verdict: TIDAK ADA PDF
+Notes: Status in metadata: DOWNLOADED
+--------------------------------------------------

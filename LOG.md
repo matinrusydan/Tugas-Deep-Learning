@@ -524,3 +524,64 @@ Spesifikasi saluran disalin langsung dari header resmi `scssdk_telemetry_truck_c
 ### 8. Checkpoint Milestone M1
 * Berhenti di Milestone M1 sesuai arahan.
 * Status: Seluruh artefak kode, unit test, dan dokumentasi M1 selesai dan terverifikasi. Belum melangkah ke M2. Menunggu pengujian berkendara manual di game oleh pengguna.
+
+---
+
+## [2026-10-24] Milestone M1 Tambahan - Watchdog, In-Game Test Harness, Audit Registrasi Plugin & Git Safety
+
+### 1. Peningkatan Logger Telemetri dengan Hotkey Marker F9 (`scripts/log_telemetry_10hz.py`)
+* Menambahkan deteksi hotkey F9 (`VK_F9` = 0x78) via Win32 `GetAsyncKeyState` dengan deteksi *rising edge*.
+* Saat F9 ditekan, logger menulis baris bertipe `MARK` ke CSV dengan timestamp wall-clock milidetik (`timestamp_wallclock_ms`), label sesi (`session_label`), dan catatan `marker_note`.
+* Menambahkan opsi CLI `--label`, `--duration`, `--output`, dan `--freq` (mendukung anotasi ground truth rambu untuk M5).
+
+### 2. Implementasi Cyber-Physical Watchdog (`TelemetryWatchdog` di `src/actuator.py`)
+* Membangun kelas pengawas keselamatan `TelemetryWatchdog`:
+  * Jika `OFFSET_TIME` tidak bertambah $> 200\text{ ms}` (simulator freeze/drop frame), kontrol disengage dan input dinetralkan.
+  * Jika `sdkActive == False` (sesi keluar ke menu), kontrol disengage dan input dinetralkan.
+  * Jika `paused == True` (game di-pause), kontrol disengage dan input dinetralkan.
+* Menambahkan unit test lengkap di `tests/test_watchdog.py` (4/4 test lolos).
+
+### 3. Bukti Forensik Pemetaan Channel SDK pada Kode Sumber Plugin V.1.12.1
+* Memeriksa langsung repositori asli `RenCloud/scs-sdk-plugin` tag rilis `V.1.12.1` pada berkas `scs-telemetry/src/scs_telemetry.cpp`:
+  * **Baris 40–43:** Definisi makro `REGISTER_CHANNEL`:
+    ```cpp
+    #define REGISTER_CHANNEL(name, type, to) \
+      version_params->register_for_channel( \
+          SCS_TELEMETRY_##name, SCS_U32_NIL, SCS_VALUE_TYPE_##type, \
+          SCS_TELEMETRY_CHANNEL_FLAG_no_value, telemetry_store_##type, &(to))
+    ```
+  * **Baris 1017–1018:** Pendaftaran channel navigation speed limit:
+    ```cpp
+    REGISTER_CHANNEL(TRUCK_CHANNEL_navigation_speed_limit, float,
+                     telem_ptr->truck_f.speedLimit);
+    ```
+  * Ekspansi makro: `SCS_TELEMETRY_TRUCK_CHANNEL_navigation_speed_limit`, yang terdefinisi pada header SDK resmi sebagai string `"truck.navigation.speed.limit"`.
+  * Field tujuan pada struct shared memory: `telem_ptr->truck_f.speedLimit`.
+  * **Bukti Offset 1068:**
+    * Base offset `truck_f` dalam `scsTelemetryMap_s` = 948 byte.
+    * Offset `speedLimit` dalam `truck_f` (setelah 30 field float × 4 byte) = 120 byte.
+    * Total byte offset = $948 + 120 = 1068$ byte. (Terverifikasi secara matematis dan via C-ABI unit test).
+
+### 4. Eksternalisasi Konfigurasi Tombol & Polling XInput (`config/controls.json`)
+* Membuat konfigurasi tombol override di `config/controls.json`:
+  * Default: `override_keys: ["S", "DOWN", "SPACE"]`, `killswitch_key: "F10"`.
+  * Opsi `enable_xinput_polling: false` (default false agar tidak tertukar dengan vgamepad virtual).
+* Mendokumentasikan secara tegas bahwa deteksi override bawaan **hanya memantau keyboard fisik**, serta menyediakan polling XInput bagi pemain yang menggunakan steering wheel / gamepad fisik terpisah.
+
+### 5. Skrip Uji In-Game (`scripts/test_actuation_in_game.py`)
+* Mengimplementasikan pengujian in-game otomatis dengan proteksi watchdog:
+  * **Uji (a):** Ramp gas $0\% \to 20\%$ selama 3 detik lalu netral, mencatat telemetri pada 20 Hz.
+  * **Uji (b):** Pengereman ADAS 30% selama 2 detik untuk mengamati apakah nilai telemetri `truck_f.userBrake` ikut naik.
+
+### 6. Dokumentasi Lingkungan Proyek & Panduan Instalasi `vgamepad`
+* Memastikan `.venv` lokal proyek (`c:\laragon\www\TUGAS Deep Learning\.venv`) dibuat dan paket `vgamepad` terpasang di dalamnya.
+* Memperbarui `README.md` dan `requirements.txt` dengan panduan instalasi kernel driver ViGEmBus dan verifikasi `vgamepad`.
+
+### 7. Koreksi Sumber Berkas Header SDK (`telemetry/README.md`)
+* Memperbaiki klaim sumber berkas `scssdk_telemetry_truck_common_channels.h`: secara jujur dicatat berasal dari **salinan repositori pihak ketiga** (`dmariaa/ets2-data-capture`), bukan mirror resmi SCS Software.
+
+### 8. Audit Integritas Git Push
+* Menjalankan audit status komit lokal `origin/main..HEAD`:
+  * Terdapat 3 komit lokal yang belum terdorong (`43f2d6e`, `48256dd`, `769c270`).
+  * Dari 238 berkas, teridentifikasi 76 berkas PDF (termasuk naskah paper di `literature/pdf/`) dan 1 berkas biner DLL (`telemetry/plugins/scs-telemetry.dll`).
+  * Menahan perintah `git push` sesuai instruksi, menunggu konfirmasi pengguna apakah berkas biner & PDF berhak cipta perlu dieksklusikan terlebih dahulu dari riwayat git sebelum diunggah ke publik.

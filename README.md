@@ -68,26 +68,48 @@ TUGAS Deep Learning/
 > (bukan di dalam notebook) agar `DataLoader(num_workers>1)` dapat bekerja di Windows + Jupyter.
 > Worker multiprocessing perlu mengimpor kelas `Dataset` dari sebuah modul, bukan dari `__main__`.
 
-## 4. Environment
+## 4. Environment & Setup
 
 - **Python:** 3.13.x
 - **Framework:** PyTorch 2.12 (CUDA 12.6)
-- **Virtual environment:** `C:\laragon\www\NLP Version 2\.venv`
+- **Virtual environment:** `.venv` lokal proyek (`c:\laragon\www\TUGAS Deep Learning\.venv`)
 - **GPU:** NVIDIA RTX 3050 Laptop (4 GB VRAM)
 - **Jupyter kernel:** `Python 3.13 (.venv CUDA - GTSRB)` (nama internal: `gtsrb-venv313`)
 
-### Setup
+### Setup Lingkungan Proyek (.venv)
 
 ```powershell
-# Aktifkan venv
-& "C:\laragon\www\NLP Version 2\.venv\Scripts\Activate.ps1"
+# 1. Buat virtual environment lokal proyek (bila belum ada):
+python -m venv .venv
 
-# Install dependensi
+# 2. Aktifkan venv lokal proyek:
+.\.venv\Scripts\Activate.ps1
+
+# 3. Install dependensi utama:
 pip install -r requirements.txt
 
-# Verifikasi GPU
-python -c "import torch; print(torch.cuda.is_available())"
+# 4. Verifikasi GPU PyTorch:
+python -c "import torch; print('CUDA Available:', torch.cuda.is_available())"
 ```
+
+### Panduan Instalasi Driver Aktuator Virtual Gamepad (ViGEmBus & vgamepad)
+
+Modul aktuator ADAS (`src/actuator.py`) mengendalikan pedal gas dan rem simulator Euro Truck Simulator 2 via emulasi USB controller Xbox 360 virtual menggunakan pustaka `vgamepad`:
+
+1. **Instal Driver Kernel ViGEmBus (Wajib Sistem Windows):**
+   * Unduh installer resmi ViGEmBus:  
+     `https://github.com/nefarius/ViGEmBus/releases/latest` (misal: `ViGEmBus_Setup_1.22.0.exe`).
+   * Jalankan installer hingga selesai. *(Catatan: Driver ini beroperasi di level kernel Windows dan memungkinkan sistem membuat controller Xbox 360 virtual)*.
+2. **Instalasi Paket Python `vgamepad` ke `.venv`:**
+   * Pastikan `.venv` lokal telah aktif, lalu jalankan:
+     ```powershell
+     pip install vgamepad
+     ```
+   * *Catatan:* Bila installer ViGEmBus sudah terpasang di Windows, pustaka `vgamepad` langsung mendeteksi driver tanpa hambatan.
+3. **Verifikasi Aktuator Virtual:**
+   ```powershell
+   python -c "import vgamepad as vg; pad = vg.VX360Gamepad(); print('[OK] ViGEmBus & vgamepad siap digunakan')"
+   ```
 
 ## 5. Alur Eksperimen
 

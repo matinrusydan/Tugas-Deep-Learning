@@ -72,6 +72,19 @@ desktop.ini
 .idea/
 *.swp
 
+# ===== Binaries & Compiled Plugins =====
+*.dll
+*.so
+*.exe
+telemetry/plugins/
+
+# ===== Literature PDFs (Hak Cipta / File Besar) =====
+literature/pdf/
+uts/paper/
+diktat/*.pdf
+materi/*.pdf
+materi/*.pptx
+
 # ===== Sensitive =====
 .env
 *.env

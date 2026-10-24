@@ -150,6 +150,22 @@ class TestOverrideIsolation(unittest.TestCase):
         physical_disengaged, _ = self.detector.check_disengagement()
         self.assertFalse(physical_disengaged, "Physical detector correctly ignores ADAS brake command.")
 
+    def test_config_loading_custom_keys(self):
+        """Verifies that custom keys from config/controls.json or explicit dict are respected."""
+        custom_detector = ManualOverrideDetector(
+            key_state_getter=self.mock_keys.get_state,
+            killswitch_vk=0x1B,  # ESC
+            brake_keys=[0x41]     # 'A' key
+        )
+        self.assertEqual(custom_detector.killswitch_vk, 0x1B)
+        self.assertIn(0x41, custom_detector.brake_keys)
+        
+        self.mock_keys.press(0x41)
+        needed, reason = custom_detector.check_disengagement()
+        self.assertTrue(needed)
+        self.assertIn("Driver Physical Brake Override Detected", reason)
+        self.mock_keys.release(0x41)
+
 
 if __name__ == "__main__":
     unittest.main()

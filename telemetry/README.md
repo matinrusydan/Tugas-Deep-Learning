@@ -4,13 +4,13 @@ Direktori ini memuat spesifikasi teknis dan berkas resmi untuk integrasi antarmu
 
 ---
 
-## 1. Berkas Header Resmi SCS Software Telemetry SDK
+## 1. Berkas Header Telemetry SDK (Salinan Pihak Ketiga)
 
 * **Nama Berkas:** `scssdk_telemetry_truck_common_channels.h`
 * **Lokasi di Repo:** `telemetry/include/scssdk_telemetry_truck_common_channels.h`
-* **URL Sumber Resmi / Mirror Repositori:**
-  `https://raw.githubusercontent.com/dmariaa/ets2-data-capture/main/scs_sdk_1_12/include/common/scssdk_telemetry_truck_common_channels.h`  
-  *(Berkas SDK versi 1.12 yang dirilis resmi oleh SCS Software untuk Euro Truck Simulator 2 dan American Truck Simulator)*.
+* **Sumber Berkas:** Berasal dari **salinan repositori pihak ketiga** (`dmariaa/ets2-data-capture`), **BUKAN mirror resmi langsung dari SCS Software**.  
+  URL: `https://raw.githubusercontent.com/dmariaa/ets2-data-capture/main/scs_sdk_1_12/include/common/scssdk_telemetry_truck_common_channels.h`  
+  *(Mencerminkan header SCS SDK versi 1.12 untuk Euro Truck Simulator 2 dan American Truck Simulator)*.
 
 ### Saluran Kecepatan & Batas Kecepatan (Dikutip Persis dari Komentar Header):
 ```c

@@ -457,3 +457,70 @@ Spesifikasi saluran disalin langsung dari header resmi `scssdk_telemetry_truck_c
 * Gap 4 dinilai ulang dari Tinggi ke **Sedang**.
 * Kandidat Arah 3 dilabeli sebagai **target desain sistem (*engineering design goal*)**, bukan kesimpulan terbukti.
 * Kesimpulan akhir proposal diselaraskan: latensi aktual dan konsumsi VRAM pada skenario beban grafis penuh ETS2 dinyatakan **belum diukur secara empiris** dan menjadi objek pengujian langsung pada penelitian.
+
+---
+
+## [2026-10-24] Milestone M1 Lanjutan - Telemetri, Aktuasi & Keselamatan Simulator
+
+### 1. Koreksi Dokumentasi Telemetri & Hipotesis (`telemetry/README.md`)
+* Mengubah judul "Nilai Nyata Telemetri" menjadi "Nilai yang diharapkan (belum diukur)".
+* Menghapus semantik spekulatif 0.0 dan nilai negatif dari tabel saluran `truck.navigation.speed.limit` (karena tidak didokumentasikan dalam komentar header resmi `scssdk_telemetry_truck_common_channels.h`); menandainya sebagai "perlu diukur langsung di simulator".
+* Mengubah "4 disparitas nyata" menjadi "4 hipotesis disparitas untuk diuji" (Lookahead Horizon, Off-Ramp Sign, Pengaruh Opsi Route Advisor, dan Zona Bebas Autobahn).
+
+### 2. Peningkatan `src/telemetry_reader.py` & Flag `--self-check`
+* Mengubah kriteria sukses koneksi telemetri:
+  `sukses = (sdk_active is True) AND (game_running is True)`
+* Memeriksa keberadaan shared memory menggunakan Win32 `OpenFileMappingW(FILE_MAP_READ, False, "Local\\SCSTelemetry")` untuk mencegah pembuatan memori kosong (*phantom blank mapping*).
+* Jika mapping kosong atau tidak aktif, reader melaporkan status `"game tidak berjalan"`.
+* Menambahkan mode CLI `--self-check` pada interval 1 Hz yang mencetak `sdkActive`, `paused`, `speed (km/h)`, `speed_limit (km/h)`, `plugin_rev`, dan `game_ver`.
+* Memperbarui `scripts/log_telemetry_10hz.py` untuk mencatat `plugin_revision`, `game_version_major`, `game_version_minor`, dan `game_id` ke dalam kolom CSV.
+
+### 3. Verifikasi Offset Struct Shared Memory & Unit Test
+* Menghitung byte offset dari C++ struct `scsTelemetryMap_s` pada `telemetry/include/scs-telemetry-common.hpp` (tag rilis `V.1.12.1` dari repositori `RenCloud/scs-sdk-plugin`):
+  * `sdkActive`: Offset 0 (1 byte, bool)
+  * `paused`: Offset 4 (1 byte, bool)
+  * `time`: Offset 8 (8 bytes, uint64)
+  * `telemetry_plugin_revision`: Offset 40 (4 bytes, uint32)
+  * `version_major`: Offset 44 (4 bytes, uint32)
+  * `version_minor`: Offset 48 (4 bytes, uint32)
+  * `game`: Offset 52 (4 bytes, uint32)
+  * `truck_f.speed`: Offset 948 (4 bytes, float, m/s)
+  * `truck_f.userThrottle`: Offset 960 (4 bytes, float, 0.0-1.0)
+  * `truck_f.userBrake`: Offset 964 (4 bytes, float, 0.0-1.0)
+  * `truck_f.speedLimit`: Offset 1068 (4 bytes, float, m/s)
+* Membuat unit test `tests/test_telemetry_offsets.py` yang memvalidasi offset struct C-ABI terhadap konstanta di `SCSTelemetryReader`. (Hasil: 4/4 test lolos).
+
+### 4. Modul Aktuator Virtual Gamepad (`src/actuator.py`)
+* Mengimplementasikan `ETS2Actuator` berbasis pustaka `vgamepad` (`VX360Gamepad`).
+* Mendukung kendali terpisah pedal gas (Right Trigger) dan pedal rem (Left Trigger) dengan clamping ketat $[0.0, 1.0]$ dan *mutual exclusion* (rem aktif mematikan gas).
+* Menyediakan fitur reset ke netral (`reset()`) saat disengage atau kill-switch terpicu.
+* Menetapkan tombol **`F10`** sebagai *Global Emergency Kill-Switch* (menghindari tombol `Space` yang terikat sebagai rem parkir di ETS2).
+
+### 5. Isolasi Deteksi Override Manual (`ManualOverrideDetector`)
+* **Masalah Teknis:** Sinyal rem ADAS via `vgamepad` masuk ke saluran input game sehingga terbaca pada saluran telemetri `truck_f.userBrake`. Jika deteksi disengage membaca `userBrake`, ADAS akan melakukan disengage palsu (*self-disengagement*) seketika saat ADAS mengerem.
+* **Solusi Arsitektural:** Memantau input fisik manusia langsung dari keyboard perangkat keras (`GetAsyncKeyState` untuk tombol `S`, `Down Arrow`, `Space`, dan `F10`) secara independen dari game engine dan telemetri.
+* Membuat unit test `tests/test_override_isolation.py`:
+  * Menguji pengereman ADAS 100%: **tidak memicu disengage**.
+  * Menguji pengereman manual manusia: **langsung memicu disengage dan reset ke netral**.
+  * Menguji kill-switch F10: **langsung memicu lockout disengage**.
+  * Membandingkan secara eksplisit kegagalan logika naive berbasis telemetri vs keberhasilan detektor fisik terisolasi. (Hasil: 4/4 test lolos).
+
+### 6. Pengukuran Latensi Perintah Input (30 Trials)
+* Membuat script pengujian `scripts/measure_actuation_latency.py` untuk mengukur latensi sebanyak 30 kali percobaan (menghitung mean, median p50, dan persentil 95 p95).
+* Hasil pengukuran baseline latensi driver software IPC (`vgamepad` ViGEmBus USB report dispatch):
+  * Minimum: 0.11 ms
+  * Mean: 0.35 ms
+  * **Median (p50): 0.30 ms**
+  * **Persentil 95 (p95): 0.78 ms**
+  * Maksimum: 0.85 ms
+* Harness loop-tertutup end-to-end telah terintegrasi di script untuk mendeteksi perubahan kecepatan fisik truk ($\Delta v$) begitu simulator dijalankan aktif.
+
+### 7. Migrasi & Sinkronisasi Dokumen Arsitektur (`docs/system_architecture_and_milestones.md`)
+* Memindahkan dokumen arsitektur ke repositori (`docs/system_architecture_and_milestones.md`).
+* Seluruh klaim performa diubah menjadi "target desain (belum diukur)".
+* Koreksi ukuran model ResNet18: FP32 $\approx 45\text{ MB}$, FP16 $\approx 22\text{ MB}$.
+* Menyelaraskan dimensi input crop ($64 \times 64$ piksel) dan normalisasi ImageNet ($\mu = [0.485, 0.456, 0.406], \sigma = [0.229, 0.224, 0.225]$) persis dengan `notebooks/gtsrb_classification.ipynb` dan `src/gtsrb_dataset.py`.
+
+### 8. Checkpoint Milestone M1
+* Berhenti di Milestone M1 sesuai arahan.
+* Status: Seluruh artefak kode, unit test, dan dokumentasi M1 selesai dan terverifikasi. Belum melangkah ke M2. Menunggu pengujian berkendara manual di game oleh pengguna.

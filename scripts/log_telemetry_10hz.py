@@ -2,8 +2,8 @@
 """
 Script: log_telemetry_10hz.py
 Description: High-frequency (10 Hz) telemetry logging script for Euro Truck Simulator 2.
-             Captures actual truck speed and navigation speed limits to CSV for
-             telemetry vs visual speed sign discrepancy analysis.
+             Captures actual truck speed, navigation speed limits, plugin revision,
+             and game version to CSV for telemetry vs visual speed sign analysis.
 """
 
 import os
@@ -29,18 +29,31 @@ def run_logger(output_csv: str = None, duration_sec: float = None):
     print("=" * 70)
     print(f"Output CSV : {output_csv}")
     print("Sampling   : 10 Hz (100 ms interval)")
-    print("Waiting for game telemetry...")
+    print("Waiting for game telemetry and active driving session...")
 
-    # Wait for connection
-    while not reader.connect():
-        print("  [Waiting] Local\\SCSTelemetry not ready. Ensure ETS2 is running...", end="\r")
-        time.sleep(1.0)
-    
-    print("\n[CONNECTED] Starting 10 Hz logging session. Press Ctrl+C to stop.")
+    # Wait for active connection and driving session
+    last_print = 0
+    while True:
+        data = reader.read()
+        if data.connected and data.game_running and data.sdk_active:
+            print(f"\n[CONNECTED] Game running (ETS2 v{data.version_major}.{data.version_minor}, Plugin rev {data.plugin_revision}).")
+            print("SDK is active. Starting 10 Hz logging session. Press Ctrl+C to stop.")
+            break
+        
+        now = time.monotonic()
+        if now - last_print > 1.0:
+            status = data.status_message if data.connected else "game tidak berjalan"
+            print(f"  [Waiting] Status: {status}...", end="\r")
+            last_print = now
+        time.sleep(0.5)
 
     fieldnames = [
         "timestamp_iso",
         "elapsed_sec",
+        "plugin_revision",
+        "game_version_major",
+        "game_version_minor",
+        "game_id",
         "sdk_active",
         "paused",
         "speed_ms",
@@ -70,10 +83,17 @@ def run_logger(output_csv: str = None, duration_sec: float = None):
                     break
 
                 data = reader.read()
-                
+                if not data.connected or not data.game_running:
+                    print(f"\n[WARNING] Game connection lost: {data.status_message}")
+                    break
+
                 row = {
                     "timestamp_iso": datetime.now().isoformat(),
                     "elapsed_sec": f"{elapsed:.3f}",
+                    "plugin_revision": data.plugin_revision,
+                    "game_version_major": data.version_major,
+                    "game_version_minor": data.version_minor,
+                    "game_id": data.game_id,
                     "sdk_active": data.sdk_active,
                     "paused": data.paused,
                     "speed_ms": f"{data.speed_ms:.4f}",
@@ -91,22 +111,22 @@ def run_logger(output_csv: str = None, duration_sec: float = None):
                 # Live status display every 10 frames (1 sec)
                 if frame_idx % 10 == 0:
                     f.flush()
-                    limit_str = "No Limit (Autobahn 0.0 m/s)" if data.is_unrestricted_autobahn else f"{data.speed_limit_kmh:.0f} km/h"
+                    limit_str = "No Limit" if data.is_unrestricted_autobahn else f"{data.speed_limit_kmh:.0f} km/h"
                     if data.is_opposing_or_unmapped:
-                        limit_str = "Opposing/Unmapped (<0)"
-                    print(f"[{elapsed:6.1f}s] Speed: {data.speed_kmh:5.1f} km/h | Limit: {limit_str:22s} | Gas: {data.user_throttle:.2f} | Brake: {data.user_brake:.2f}", end="\r")
+                        limit_str = "Opposing/Unmapped"
+                    print(f"[{elapsed:6.1f}s] Speed: {data.speed_kmh:5.1f} km/h | Limit: {limit_str:18s} | Gas: {data.user_throttle:.2f} | Brake: {data.user_brake:.2f}", end="\r")
 
                 # Sleep to maintain 10 Hz (100 ms)
                 loop_duration = time.monotonic() - loop_start
-                sleep_time = max(0.0, 0.100 - loop_duration)
-                time.sleep(sleep_time)
+                sleep_time = 0.100 - loop_duration
+                if sleep_time > 0:
+                    time.sleep(sleep_time)
 
         except KeyboardInterrupt:
-            print("\n[STOP] Logging stopped by user.")
+            print("\n[INFO] Logging session terminated by user (Ctrl+C).")
         finally:
             reader.close()
-
-    print(f"\n[SUCCESS] Session saved to {output_csv} ({frame_idx} samples logged).")
+            print(f"[COMPLETED] Log saved to {output_csv} ({frame_idx} samples captured).")
 
 
 if __name__ == "__main__":

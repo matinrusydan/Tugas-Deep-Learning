@@ -1,0 +1,79 @@
+{
+  "run_command": "\"C:\\laragon\\www\\NLP Version 2\\.venv\\Scripts\\python.exe\" scripts/p4_validation.py --split track_grouped --output \"C:\\laragon\\www\\TUGAS Deep Learning\\outputs\\p4_validation_cuda_grouped\"",
+  "run_exit_status": 0,
+  "run_log_last_line": "RUNNER_EXIT_STATUS=0",
+  "compile_command": "& \"C:\\laragon\\www\\NLP Version 2\\.venv\\Scripts\\python.exe\" -m py_compile scripts/p4_validation.py tests/test_p4_validation.py",
+  "compile_exit_status": 0,
+  "focused_tests_command": "& \"C:\\laragon\\www\\NLP Version 2\\.venv\\Scripts\\python.exe\" -c \"import runpy; t=runpy.run_path('tests/test_p4_validation.py'); names=('test_split_is_reproducible_stratified_and_covers_rows','test_group_leakage_detects_shared_track','test_cuda_batch_configuration_preserves_effective_batch','test_grouped_split_is_reproducible_class_complete_and_leak_free'); [ (t[n](), print(n + ' PASS')) for n in names ]\"",
+  "focused_tests_exit_status": 0,
+  "focused_tests": {
+    "test_split_is_reproducible_stratified_and_covers_rows": "PASS",
+    "test_group_leakage_detects_shared_track": "PASS",
+    "test_cuda_batch_configuration_preserves_effective_batch": "PASS",
+    "test_grouped_split_is_reproducible_class_complete_and_leak_free": "PASS"
+  },
+  "official_test_used": false,
+  "evidence_split": "validation",
+  "rows": {
+    "source_train_csv": 39209,
+    "train": 31349,
+    "validation": 7860,
+    "predictions": 7860,
+    "prediction_summary": 7860,
+    "confusion_matrix_sum": 7860
+  },
+  "classes": {
+    "train_unique": 43,
+    "validation_unique": 43,
+    "per_class_rows": 43,
+    "matrix_shape": [
+      43,
+      43
+    ]
+  },
+  "track_group_audit": {
+    "group_definition": "(filename class component, track component)",
+    "train_unique_groups": 1045,
+    "validation_unique_groups": 262,
+    "overlap_groups": 0,
+    "validation_rows_in_overlapping_groups": 0
+  },
+  "metric_recomputation": {
+    "accuracy_from_predictions": 0.9968193384223919,
+    "accuracy_summary": 0.9968193384223919,
+    "macro_precision_from_predictions": 0.997862631858896,
+    "macro_precision_summary": 0.997862631858896,
+    "macro_recall_from_predictions": 0.9959371420999328,
+    "macro_recall_summary": 0.9959371420999328,
+    "macro_f1_from_predictions": 0.9968646667423863,
+    "macro_f1_summary": 0.9968646667423863,
+    "per_class_precision_recall_f1_support_match": true
+  },
+  "probabilities": {
+    "all_finite": true,
+    "row_sums_one_atol_1e-5": true,
+    "argmax_matches_prediction": true
+  },
+  "history": {
+    "rows": 12,
+    "epoch_count_summary": 12,
+    "best_epoch_from_min_val_loss": 10,
+    "best_epoch_summary": 10
+  },
+  "sha256": {
+    "train_csv": "4e00ce71e4bdd9fc424d93f81ff82056c6b5cb9bbc48269741e628a134c4712b",
+    "summary_train_csv": "4e00ce71e4bdd9fc424d93f81ff82056c6b5cb9bbc48269741e628a134c4712b",
+    "checkpoint": "128d52bc2d03d4154711a26e59b59e0bbb0b5c4019974095a9241e246b6ac24b",
+    "checkpoint_summary": "128d52bc2d03d4154711a26e59b59e0bbb0b5c4019974095a9241e246b6ac24b",
+    "checkpoint_manifest": "128d52bc2d03d4154711a26e59b59e0bbb0b5c4019974095a9241e246b6ac24b",
+    "script_current": "54e717651e72b4e51995a1d16bf194b299d9e9ab0daa4d61618d0a3248745660",
+    "script_at_start": "54e717651e72b4e51995a1d16bf194b299d9e9ab0daa4d61618d0a3248745660",
+    "script_at_end": "54e717651e72b4e51995a1d16bf194b299d9e9ab0daa4d61618d0a3248745660",
+    "script_hash_match_start_end": true,
+    "script_hash_matches_current": true
+  },
+  "device": "cuda",
+  "gpu": "NVIDIA GeForce RTX 3050 Laptop GPU",
+  "torch": "2.12.0+cu126",
+  "cuda": "12.6"
+}

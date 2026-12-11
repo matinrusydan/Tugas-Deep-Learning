@@ -52,6 +52,11 @@ models/
 # outputs/ IKUT di-commit (plot, metrik, laporan hasil eksperimen)
 # kecuali file log besar:
 outputs/*.log
+outputs/actuation_tests/
+outputs/telemetry_logs/
+outputs/p4_validation/
+outputs/p4_validation_cuda/
+outputs/p5_final_cuda_grouped/_cache/
 *.log
 runs/
 tensorboard/
@@ -89,3 +94,37 @@ materi/*.pptx
 .env
 *.env
 secrets.*
+
+# ===== Local coursework and simulator workspace (not part of public GTSRB repo) =====
+.hermes/
+CLAUDE.md
+LOG.md
+config/
+diktat/
+docs/
+gambar/
+literature/
+literature_extracted.json
+materi/
+paper_analysis.json
+soal_uts/
+telemetry/
+scripts/
+tests/
+uts/
+laporan_uas/
+ppt-master/
+p3just-test.txt
+p4_error.txt
+p4_test_output.txt
+p4log.txt
+
+# Only the eight open-access PDFs in paper/references/ belong to the public repo.
+paper/*
+!paper/references/
+paper/references/*
+!paper/references/*.pdf
+
+# Only the dataset/model module belongs to the public src directory.
+src/*
+!src/gtsrb_dataset.py

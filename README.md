@@ -51,14 +51,8 @@ TUGAS Deep Learning/
 ├── notebooks/
 │   └── gtsrb_classification.ipynb   # EDA dan arsip eksperimen; ringkasan hasil P5 tersimpan
 ├── outputs/                  # Plot, metrik, laporan hasil (di-commit)
-├── paper/                    # Paper format IEEE (LaTeX + PDF + DOCX)
-│   ├── main.tex
-│   ├── main.pdf              # PDF hasil compile LaTeX
-│   ├── main.docx             # DOCX format IEEE
-│   ├── build.ps1             # Script build otomatis
-│   ├── build_docx.py         # Script styles+numbering IEEE untuk DOCX
-│   ├── figures/              # Gambar untuk paper
-│   └── references/           # 8 PDF referensi (open access)
+├── paper/
+│   └── references/           # 8 PDF referensi (open access); paper lengkap belum dipublikasikan
 ├── src/
 │   └── gtsrb_dataset.py      # Modul Dataset, transform, model, training & kalibrasi
 ├── requirements.txt
@@ -175,19 +169,12 @@ utilisasi GPU dan kecepatan training:
 | `num_workers=0` | ~62 s | 1–40% |
 | `num_workers=4` | ~19 s | ~97% |
 
-## 7. Paper
+## 7. Referensi untuk paper
 
-Paper ilmiah format **IEEE Conference** tersedia di folder `paper/`:
-
-- `paper/main.pdf` — PDF hasil compile LaTeX (format IEEE asli, 2 kolom)
-- `paper/main.docx` — DOCX format IEEE (heading I/II/III, caption italic, 2 kolom)
-- `paper/main.tex` — sumber LaTeX (IEEEtran)
-- 8 referensi **open access** (arXiv) dapat diunduh di `paper/references/`
-
-Build ulang paper (PDF + DOCX) dengan satu perintah:
-```powershell
-powershell -ExecutionPolicy Bypass -File paper\build.ps1
-```
+Folder `paper/references/` berisi 8 PDF referensi **open access**. Sumber dan
+hasil paper IEEE (`main.tex`, `main.pdf`, `main.docx`, serta skrip build) belum
+dipublikasikan di repositori ini. Berkas laporan kuliah dan bahan lokal lain
+disimpan terpisah dari struktur repositori publik.
 
 ## 8. Deliverables
 
@@ -195,8 +182,9 @@ powershell -ExecutionPolicy Bypass -File paper\build.ps1
 - [x] Modul pendukung (`src/gtsrb_dataset.py`)
 - [x] Model terlatih (`models/`)
 - [x] Plot & metrik evaluasi (`outputs/`)
-- [x] Paper format IEEE (`paper/` — LaTeX, PDF, DOCX)
-- [ ] Slide presentasi
+- [x] Delapan PDF referensi untuk paper (`paper/references/`)
+- [ ] Paper format IEEE belum dipublikasikan di repositori ini
+- [x] Slide presentasi disimpan lokal, di luar struktur repositori publik
 
 ## 9. Referensi
 

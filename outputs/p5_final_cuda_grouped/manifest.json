@@ -1,0 +1,30 @@
+{
+  "stage": "Progres 5 Final Experiments",
+  "selected_best_model": "resnet18_focal_loss",
+  "official_test_used": true,
+  "selection_done_before_test_evaluation": true,
+  "track_leakage_audit": {
+    "group_definition": "(filename class component, track component)",
+    "train_unique_groups": 1045,
+    "validation_unique_groups": 262,
+    "overlap_groups": 0,
+    "validation_rows_in_overlapping_groups": 0
+  },
+  "files": {
+    "summary": "summary.json",
+    "model_comparison": "model_comparison.csv",
+    "calibration": "calibration_results.json",
+    "best_test_predictions": "test_predictions_resnet18_focal_loss.csv",
+    "best_test_confusion_matrix": "test_confusion_matrix_resnet18_focal_loss.csv",
+    "best_test_per_class_metrics": "test_per_class_metrics_resnet18_focal_loss.csv",
+    "best_test_examples": "test_sample_examples_resnet18_focal_loss.json",
+    "figures": {
+      "model_comparison": "C:\\laragon\\www\\TUGAS Deep Learning\\outputs\\p5_final_cuda_grouped\\figures\\fig_p5_model_comparison.png",
+      "training_curves": "C:\\laragon\\www\\TUGAS Deep Learning\\outputs\\p5_final_cuda_grouped\\figures\\fig_p5_training_curves_compare.png",
+      "confusion_matrix": "C:\\laragon\\www\\TUGAS Deep Learning\\outputs\\p5_final_cuda_grouped\\figures\\fig_p5_test_confusion_matrix.png",
+      "per_class_f1": "C:\\laragon\\www\\TUGAS Deep Learning\\outputs\\p5_final_cuda_grouped\\figures\\fig_p5_test_per_class_f1.png",
+      "test_examples": "C:\\laragon\\www\\TUGAS Deep Learning\\outputs\\p5_final_cuda_grouped\\figures\\fig_p5_test_examples.png",
+      "calibration": "C:\\laragon\\www\\TUGAS Deep Learning\\outputs\\p5_final_cuda_grouped\\figures\\fig_p5_calibration_reliability.png"
+    }
+  }
+}

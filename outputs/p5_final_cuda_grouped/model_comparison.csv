@@ -1,0 +1,6 @@
+key,label,imbalance_method,params,epochs,best_epoch,train_seconds,val_accuracy,val_macro_f1,val_ce_loss,test_accuracy,test_macro_precision,test_macro_recall,test_macro_f1,test_weighted_f1,test_minority5_mean_recall,test_errors,selected_best
+resnet18_baseline,ResNet18 Baseline (P4 Checkpoint),None (CrossEntropy),11198571,12,10,962.67,0.996819,0.996865,0.011237,0.984561,0.972864,0.968226,0.967673,0.984184,0.89,195,False
+baseline_cnn,Baseline CNN (From Scratch),None (CrossEntropy),331979,12,12,395.86,0.977481,0.966452,0.076625,0.961441,0.945766,0.937046,0.93404,0.960953,0.893333,487,False
+resnet18_weighted_loss,ResNet18 + Weighted Loss,Inverse-Frequency Weighted CrossEntropy,11198571,12,12,357.36,0.994656,0.992409,0.016594,0.991211,0.985258,0.988868,0.986558,0.991215,1.0,111,False
+resnet18_weighted_sampler,ResNet18 + Weighted Random Sampler,WeightedRandomSampler (Oversampling),11198571,12,11,332.76,0.995674,0.992189,0.017518,0.988915,0.979607,0.976452,0.97596,0.988556,0.9,140,False
+resnet18_focal_loss,ResNet18 + Focal Loss (gamma=2.0),FocalLoss (gamma=2.0),11198571,12,12,392.77,0.996692,0.996939,0.021588,0.990816,0.987546,0.980664,0.981907,0.990508,0.9,116,True

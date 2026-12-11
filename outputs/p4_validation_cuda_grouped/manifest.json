@@ -1,0 +1,28 @@
+{
+  "evidence_split": "validation",
+  "official_test_used": false,
+  "split_strategy": "StratifiedGroupKFold(n_splits=5, shuffle=True, random_state=42), fold 0; grouped by class and GTSRB filename track; validation-only evaluation",
+  "summary": "summary.json",
+  "history": "epoch_history.csv",
+  "predictions": "predictions.csv",
+  "predictions_jsonl": "validation_predictions.jsonl",
+  "per_class_metrics": "per_class_metrics.csv",
+  "confusion_matrix": "confusion_matrix.csv",
+  "curves": "training_curves.png",
+  "sample_examples": "sample_examples.json",
+  "checkpoint": "resnet18_p4_best.pth",
+  "source_data_sha256": "4e00ce71e4bdd9fc424d93f81ff82056c6b5cb9bbc48269741e628a134c4712b",
+  "checkpoint_sha256": "128d52bc2d03d4154711a26e59b59e0bbb0b5c4019974095a9241e246b6ac24b",
+  "script_sha256_at_start": "54e717651e72b4e51995a1d16bf194b299d9e9ab0daa4d61618d0a3248745660",
+  "script_sha256_at_end": "54e717651e72b4e51995a1d16bf194b299d9e9ab0daa4d61618d0a3248745660",
+  "script_hash_match_at_start_end": true,
+  "track_leakage_audit": {
+    "group_definition": "(filename class component, track component)",
+    "train_unique_groups": 1045,
+    "validation_unique_groups": 262,
+    "overlap_groups": 0,
+    "validation_rows_in_overlapping_groups": 0
+  },
+  "command": "\"C:\\laragon\\www\\NLP Version 2\\.venv\\Scripts\\python.exe\" scripts/p4_validation.py --split track_grouped --output \"C:\\laragon\\www\\TUGAS Deep Learning\\outputs\\p4_validation_cuda_grouped\"",
+  "exit_status": 0
+}

@@ -1,8 +1,0 @@
-{
-  "description": "Konfigurasi tombol override manual dan emergency kill-switch ADAS",
-  "override_keys": ["S", "DOWN", "SPACE"],
-  "killswitch_key": "F10",
-  "enable_xinput_polling": false,
-  "xinput_controller_index": 0,
-  "xinput_brake_threshold": 0.10
-}

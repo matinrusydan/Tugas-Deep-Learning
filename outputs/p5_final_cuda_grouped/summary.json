@@ -1,0 +1,1075 @@
+{
+  "started_utc": "2026-12-10T13:45:29.243256+00:00",
+  "finished_utc": "2026-12-10T14:12:04.599927+00:00",
+  "total_elapsed_seconds": 1595.3566811084747,
+  "environment": {
+    "python": "3.13.3 (tags/v3.13.3:6280bb5, Apr  8 2025, 14:47:33) [MSC v.1943 64 bit (AMD64)]",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "torch": "2.12.0+cu126",
+    "cuda_version": "12.6",
+    "gpu_name": "NVIDIA GeForce RTX 3050 Laptop GPU",
+    "gpu_total_memory_bytes": 4294443008
+  },
+  "config": {
+    "seed": 42,
+    "input_size": [
+      3,
+      64,
+      64
+    ],
+    "num_classes": 43,
+    "microbatch_size": 32,
+    "gradient_accumulation_steps": 8,
+    "effective_batch_size": 256,
+    "epochs_max": 12,
+    "patience": 5,
+    "num_workers": 4,
+    "split": "StratifiedGroupKFold(n_splits=5, shuffle=True, random_state=42), fold 0"
+  },
+  "data": {
+    "train_csv_sha256": "4e00ce71e4bdd9fc424d93f81ff82056c6b5cb9bbc48269741e628a134c4712b",
+    "test_csv_sha256": "7d67912235e4570d19fb6bc96e9b227b4d89e4cd2ed47e14b8e8d976e1eb82b1",
+    "train_rows": 31349,
+    "validation_rows": 7860,
+    "official_test_rows": 12630,
+    "track_leakage_audit": {
+      "group_definition": "(filename class component, track component)",
+      "train_unique_groups": 1045,
+      "validation_unique_groups": 262,
+      "overlap_groups": 0,
+      "validation_rows_in_overlapping_groups": 0
+    },
+    "minority_bottom5": [
+      {
+        "class_id": 0,
+        "class_name": "Speed limit 20",
+        "train_full_support": 210,
+        "val_support": 30,
+        "test_support": 60
+      },
+      {
+        "class_id": 19,
+        "class_name": "Dangerous curve left",
+        "train_full_support": 210,
+        "val_support": 30,
+        "test_support": 60
+      },
+      {
+        "class_id": 37,
+        "class_name": "Go straight or left",
+        "train_full_support": 210,
+        "val_support": 30,
+        "test_support": 60
+      },
+      {
+        "class_id": 27,
+        "class_name": "Pedestrians",
+        "train_full_support": 240,
+        "val_support": 60,
+        "test_support": 60
+      },
+      {
+        "class_id": 32,
+        "class_name": "End speed & passing limits",
+        "train_full_support": 240,
+        "val_support": 30,
+        "test_support": 60
+      }
+    ]
+  },
+  "selection_criterion": "highest grouped validation macro_f1 (tie-break: lowest validation cross-entropy loss)",
+  "selected_best_model": "resnet18_focal_loss",
+  "models": {
+    "resnet18_baseline": {
+      "label": "ResNet18 Baseline (P4 Checkpoint)",
+      "imbalance_method": "None (CrossEntropy)",
+      "lr": 0.0005,
+      "train_info": {
+        "checkpoint_path": "C:\\laragon\\www\\TUGAS Deep Learning\\outputs\\p4_validation_cuda_grouped\\resnet18_p4_best.pth",
+        "checkpoint_sha256": "128d52bc2d03d4154711a26e59b59e0bbb0b5c4019974095a9241e246b6ac24b",
+        "history_path": "C:\\laragon\\www\\TUGAS Deep Learning\\outputs\\p5_final_cuda_grouped\\epoch_history_resnet18_baseline.csv",
+        "parameter_count": 11198571,
+        "trainable_parameter_count": 11198571,
+        "epochs_completed": 12,
+        "best_epoch": 10,
+        "best_criterion_val_loss": 0.011237048010793414,
+        "elapsed_seconds": 962.6717026233673,
+        "reused_from_p4": true
+      },
+      "validation": {
+        "accuracy": 0.9968193384223919,
+        "macro_precision": 0.997862631858896,
+        "macro_recall": 0.9959371420999328,
+        "macro_f1": 0.9968646667423863,
+        "weighted_f1": 0.9968143406838104,
+        "ce_loss": 0.0112365847453475,
+        "minority5_mean_recall": 0.9933333333333334,
+        "minority5_recalls": {
+          "0": 0.9666666666666667,
+          "19": 1.0,
+          "37": 1.0,
+          "27": 1.0,
+          "32": 1.0
+        },
+        "error_count": 25,
+        "total_samples": 7860
+      },
+      "test": {
+        "accuracy": 0.9845605700712589,
+        "macro_precision": 0.9728638704439543,
+        "macro_recall": 0.9682257127492214,
+        "macro_f1": 0.9676731794705906,
+        "weighted_f1": 0.984183935553979,
+        "ce_loss": 0.05785464495420456,
+        "minority5_mean_recall": 0.89,
+        "minority5_recalls": {
+          "0": 1.0,
+          "19": 1.0,
+          "37": 1.0,
+          "27": 0.45,
+          "32": 1.0
+        },
+        "error_count": 195,
+        "total_samples": 12630
+      }
+    },
+    "baseline_cnn": {
+      "label": "Baseline CNN (From Scratch)",
+      "imbalance_method": "None (CrossEntropy)",
+      "lr": 0.001,
+      "train_info": {
+        "checkpoint_path": "C:\\laragon\\www\\TUGAS Deep Learning\\outputs\\p5_final_cuda_grouped\\baseline_cnn_best.pth",
+        "checkpoint_sha256": "38b45adeaa7a7fc4d5028c3e9957755fedc352971b7ca70044ed822b4204cfa9",
+        "history_path": "C:\\laragon\\www\\TUGAS Deep Learning\\outputs\\p5_final_cuda_grouped\\epoch_history_baseline_cnn.csv",
+        "parameter_count": 331979,
+        "trainable_parameter_count": 331979,
+        "epochs_completed": 12,
+        "best_epoch": 12,
+        "best_criterion_val_loss": 0.07662490253376146,
+        "elapsed_seconds": 395.8568391799927
+      },
+      "validation": {
+        "accuracy": 0.9774809160305343,
+        "macro_precision": 0.9739659436104965,
+        "macro_recall": 0.9641392651276371,
+        "macro_f1": 0.9664515693082394,
+        "weighted_f1": 0.9774694593444305,
+        "ce_loss": 0.07662490010261536,
+        "minority5_mean_recall": 0.9400000000000001,
+        "minority5_recalls": {
+          "0": 0.7,
+          "19": 1.0,
+          "37": 1.0,
+          "27": 1.0,
+          "32": 1.0
+        },
+        "error_count": 177,
+        "total_samples": 7860
+      },
+      "test": {
+        "accuracy": 0.9614410134600159,
+        "macro_precision": 0.9457658933614299,
+        "macro_recall": 0.937046464835393,
+        "macro_f1": 0.9340396756860018,
+        "weighted_f1": 0.9609527092353453,
+        "ce_loss": 0.1422109603881836,
+        "minority5_mean_recall": 0.8933333333333333,
+        "minority5_recalls": {
+          "0": 0.9833333333333333,
+          "19": 1.0,
+          "37": 0.9833333333333333,
+          "27": 0.5,
+          "32": 1.0
+        },
+        "error_count": 487,
+        "total_samples": 12630
+      }
+    },
+    "resnet18_weighted_loss": {
+      "label": "ResNet18 + Weighted Loss",
+      "imbalance_method": "Inverse-Frequency Weighted CrossEntropy",
+      "lr": 0.0005,
+      "train_info": {
+        "checkpoint_path": "C:\\laragon\\www\\TUGAS Deep Learning\\outputs\\p5_final_cuda_grouped\\resnet18_weighted_loss_best.pth",
+        "checkpoint_sha256": "7e90b419aecb27117577167ffeda430f212129471e7efa8da69991beffd82277",
+        "history_path": "C:\\laragon\\www\\TUGAS Deep Learning\\outputs\\p5_final_cuda_grouped\\epoch_history_resnet18_weighted_loss.csv",
+        "parameter_count": 11198571,
+        "trainable_parameter_count": 11198571,
+        "epochs_completed": 12,
+        "best_epoch": 12,
+        "best_criterion_val_loss": 0.018221454381398185,
+        "elapsed_seconds": 357.3592336177826
+      },
+      "validation": {
+        "accuracy": 0.9946564885496183,
+        "macro_precision": 0.9929219189617037,
+        "macro_recall": 0.9924049464747141,
+        "macro_f1": 0.9924087449346654,
+        "weighted_f1": 0.9946631678033118,
+        "ce_loss": 0.016593502834439278,
+        "minority5_mean_recall": 0.96,
+        "minority5_recalls": {
+          "0": 0.9333333333333333,
+          "19": 1.0,
+          "37": 0.8666666666666667,
+          "27": 1.0,
+          "32": 1.0
+        },
+        "error_count": 42,
+        "total_samples": 7860
+      },
+      "test": {
+        "accuracy": 0.9912114014251782,
+        "macro_precision": 0.9852580688068885,
+        "macro_recall": 0.9888679210913791,
+        "macro_f1": 0.9865578418351486,
+        "weighted_f1": 0.9912152489388244,
+        "ce_loss": 0.03848939388990402,
+        "minority5_mean_recall": 1.0,
+        "minority5_recalls": {
+          "0": 1.0,
+          "19": 1.0,
+          "37": 1.0,
+          "27": 1.0,
+          "32": 1.0
+        },
+        "error_count": 111,
+        "total_samples": 12630
+      }
+    },
+    "resnet18_weighted_sampler": {
+      "label": "ResNet18 + Weighted Random Sampler",
+      "imbalance_method": "WeightedRandomSampler (Oversampling)",
+      "lr": 0.0005,
+      "train_info": {
+        "checkpoint_path": "C:\\laragon\\www\\TUGAS Deep Learning\\outputs\\p5_final_cuda_grouped\\resnet18_weighted_sampler_best.pth",
+        "checkpoint_sha256": "bf5d1fce4fcdb9387c1df7fff143014cf6f610fa2791c7497b9e671f783b4240",
+        "history_path": "C:\\laragon\\www\\TUGAS Deep Learning\\outputs\\p5_final_cuda_grouped\\epoch_history_resnet18_weighted_sampler.csv",
+        "parameter_count": 11198571,
+        "trainable_parameter_count": 11198571,
+        "epochs_completed": 12,
+        "best_epoch": 11,
+        "best_criterion_val_loss": 0.0175175374578622,
+        "elapsed_seconds": 332.7612946033478
+      },
+      "validation": {
+        "accuracy": 0.9956743002544529,
+        "macro_precision": 0.9944032682811815,
+        "macro_recall": 0.9904534741744045,
+        "macro_f1": 0.992188962524946,
+        "weighted_f1": 0.9956277697594174,
+        "ce_loss": 0.017517531290650368,
+        "minority5_mean_recall": 0.96,
+        "minority5_recalls": {
+          "0": 0.9,
+          "19": 1.0,
+          "37": 0.9,
+          "27": 1.0,
+          "32": 1.0
+        },
+        "error_count": 34,
+        "total_samples": 7860
+      },
+      "test": {
+        "accuracy": 0.9889152810768013,
+        "macro_precision": 0.9796074119667841,
+        "macro_recall": 0.9764523073170697,
+        "macro_f1": 0.975959528938661,
+        "weighted_f1": 0.9885564384453872,
+        "ce_loss": 0.046893876045942307,
+        "minority5_mean_recall": 0.9,
+        "minority5_recalls": {
+          "0": 1.0,
+          "19": 1.0,
+          "37": 1.0,
+          "27": 0.5,
+          "32": 1.0
+        },
+        "error_count": 140,
+        "total_samples": 12630
+      }
+    },
+    "resnet18_focal_loss": {
+      "label": "ResNet18 + Focal Loss (gamma=2.0)",
+      "imbalance_method": "FocalLoss (gamma=2.0)",
+      "lr": 0.0005,
+      "train_info": {
+        "checkpoint_path": "C:\\laragon\\www\\TUGAS Deep Learning\\outputs\\p5_final_cuda_grouped\\resnet18_focal_loss_best.pth",
+        "checkpoint_sha256": "176023fb1ed0f152ba3d8d696ab9fe8c84ffc119193bff8bc08bfa9556926ff1",
+        "history_path": "C:\\laragon\\www\\TUGAS Deep Learning\\outputs\\p5_final_cuda_grouped\\epoch_history_resnet18_focal_loss.csv",
+        "parameter_count": 11198571,
+        "trainable_parameter_count": 11198571,
+        "epochs_completed": 12,
+        "best_epoch": 12,
+        "best_criterion_val_loss": 0.005393842393893968,
+        "elapsed_seconds": 392.7694902420044
+      },
+      "validation": {
+        "accuracy": 0.9966921119592875,
+        "macro_precision": 0.9979875476290182,
+        "macro_recall": 0.9959444775723846,
+        "macro_f1": 0.9969388150342006,
+        "weighted_f1": 0.9966827840445707,
+        "ce_loss": 0.021588407456874847,
+        "minority5_mean_recall": 0.9933333333333334,
+        "minority5_recalls": {
+          "0": 0.9666666666666667,
+          "19": 1.0,
+          "37": 1.0,
+          "27": 1.0,
+          "32": 1.0
+        },
+        "error_count": 26,
+        "total_samples": 7860
+      },
+      "test": {
+        "accuracy": 0.9908155186064925,
+        "macro_precision": 0.9875459094010941,
+        "macro_recall": 0.9806640942475118,
+        "macro_f1": 0.9819073040670482,
+        "weighted_f1": 0.9905080416343314,
+        "ce_loss": 0.047113269567489624,
+        "minority5_mean_recall": 0.9,
+        "minority5_recalls": {
+          "0": 1.0,
+          "19": 1.0,
+          "37": 1.0,
+          "27": 0.5,
+          "32": 1.0
+        },
+        "error_count": 116,
+        "total_samples": 12630
+      }
+    }
+  },
+  "calibration": {
+    "best_model_selected_by_validation": "resnet18_focal_loss",
+    "models": {
+      "resnet18_focal_loss": {
+        "label": "ResNet18 + Focal Loss (gamma=2.0)",
+        "fitted_on": "grouped validation logits (7,860 samples)",
+        "evaluated_on": "official Test.csv logits (12,630 samples)",
+        "temperature": 0.6560561060905457,
+        "before": {
+          "temperature": 1.0,
+          "n_bins": 15,
+          "ece": 0.013958712750404308,
+          "mce": 0.5045974552631378,
+          "nll": 0.047113269567489624,
+          "accuracy": 0.9908155186064925,
+          "mean_confidence": 0.9768567681312561,
+          "bins": [
+            {
+              "bin": 0,
+              "lo": 0.0,
+              "hi": 0.06666666666666667,
+              "count": 0,
+              "accuracy": 0.0,
+              "confidence": 0.0,
+              "gap": 0.0
+            },
+            {
+              "bin": 1,
+              "lo": 0.06666666666666667,
+              "hi": 0.13333333333333333,
+              "count": 0,
+              "accuracy": 0.0,
+              "confidence": 0.0,
+              "gap": 0.0
+            },
+            {
+              "bin": 2,
+              "lo": 0.13333333333333333,
+              "hi": 0.2,
+              "count": 3,
+              "accuracy": 0.6666666666666666,
+              "confidence": 0.17748747766017914,
+              "gap": 0.4891791890064875
+            },
+            {
+              "bin": 3,
+              "lo": 0.2,
+              "hi": 0.26666666666666666,
+              "count": 4,
+              "accuracy": 0.75,
+              "confidence": 0.24540254473686218,
+              "gap": 0.5045974552631378
+            },
+            {
+              "bin": 4,
+              "lo": 0.26666666666666666,
+              "hi": 0.3333333333333333,
+              "count": 10,
+              "accuracy": 0.5,
+              "confidence": 0.3101341426372528,
+              "gap": 0.1898658573627472
+            },
+            {
+              "bin": 5,
+              "lo": 0.3333333333333333,
+              "hi": 0.4,
+              "count": 27,
+              "accuracy": 0.4444444444444444,
+              "confidence": 0.35632896423339844,
+              "gap": 0.08811548021104598
+            },
+            {
+              "bin": 6,
+              "lo": 0.4,
+              "hi": 0.4666666666666667,
+              "count": 28,
+              "accuracy": 0.5,
+              "confidence": 0.4353047311306,
+              "gap": 0.06469526886940002
+            },
+            {
+              "bin": 7,
+              "lo": 0.4666666666666667,
+              "hi": 0.5333333333333333,
+              "count": 41,
+              "accuracy": 0.6585365853658537,
+              "confidence": 0.4953595697879791,
+              "gap": 0.16317701557787456
+            },
+            {
+              "bin": 8,
+              "lo": 0.5333333333333333,
+              "hi": 0.6,
+              "count": 46,
+              "accuracy": 0.6304347826086957,
+              "confidence": 0.5643255114555359,
+              "gap": 0.06610927115315979
+            },
+            {
+              "bin": 9,
+              "lo": 0.6,
+              "hi": 0.6666666666666666,
+              "count": 52,
+              "accuracy": 0.7115384615384616,
+              "confidence": 0.6363300681114197,
+              "gap": 0.07520839342704189
+            },
+            {
+              "bin": 10,
+              "lo": 0.6666666666666666,
+              "hi": 0.7333333333333333,
+              "count": 48,
+              "accuracy": 0.8541666666666666,
+              "confidence": 0.7004177570343018,
+              "gap": 0.15374890963236487
+            },
+            {
+              "bin": 11,
+              "lo": 0.7333333333333333,
+              "hi": 0.8,
+              "count": 79,
+              "accuracy": 0.9493670886075949,
+              "confidence": 0.7654674053192139,
+              "gap": 0.18389968328838102
+            },
+            {
+              "bin": 12,
+              "lo": 0.8,
+              "hi": 0.8666666666666667,
+              "count": 131,
+              "accuracy": 0.9465648854961832,
+              "confidence": 0.8375983834266663,
+              "gap": 0.10896650206951697
+            },
+            {
+              "bin": 13,
+              "lo": 0.8666666666666667,
+              "hi": 0.9333333333333333,
+              "count": 301,
+              "accuracy": 0.9800664451827242,
+              "confidence": 0.9080145359039307,
+              "gap": 0.07205190927879357
+            },
+            {
+              "bin": 14,
+              "lo": 0.9333333333333333,
+              "hi": 1.0,
+              "count": 11860,
+              "accuracy": 0.9991568296795953,
+              "confidence": 0.9911289215087891,
+              "gap": 0.00802790817080623
+            }
+          ]
+        },
+        "after": {
+          "temperature": 0.6560561060905457,
+          "n_bins": 15,
+          "ece": 0.0021252855741118694,
+          "mce": 0.7034108340740204,
+          "nll": 0.03939998149871826,
+          "accuracy": 0.9908155186064925,
+          "mean_confidence": 0.9920404553413391,
+          "bins": [
+            {
+              "bin": 0,
+              "lo": 0.0,
+              "hi": 0.06666666666666667,
+              "count": 0,
+              "accuracy": 0.0,
+              "confidence": 0.0,
+              "gap": 0.0
+            },
+            {
+              "bin": 1,
+              "lo": 0.06666666666666667,
+              "hi": 0.13333333333333333,
+              "count": 0,
+              "accuracy": 0.0,
+              "confidence": 0.0,
+              "gap": 0.0
+            },
+            {
+              "bin": 2,
+              "lo": 0.13333333333333333,
+              "hi": 0.2,
+              "count": 0,
+              "accuracy": 0.0,
+              "confidence": 0.0,
+              "gap": 0.0
+            },
+            {
+              "bin": 3,
+              "lo": 0.2,
+              "hi": 0.26666666666666666,
+              "count": 1,
+              "accuracy": 0.0,
+              "confidence": 0.25092655420303345,
+              "gap": 0.25092655420303345
+            },
+            {
+              "bin": 4,
+              "lo": 0.26666666666666666,
+              "hi": 0.3333333333333333,
+              "count": 3,
+              "accuracy": 1.0,
+              "confidence": 0.2965891659259796,
+              "gap": 0.7034108340740204
+            },
+            {
+              "bin": 5,
+              "lo": 0.3333333333333333,
+              "hi": 0.4,
+              "count": 5,
+              "accuracy": 0.4,
+              "confidence": 0.37762466073036194,
+              "gap": 0.022375339269638084
+            },
+            {
+              "bin": 6,
+              "lo": 0.4,
+              "hi": 0.4666666666666667,
+              "count": 14,
+              "accuracy": 0.42857142857142855,
+              "confidence": 0.4404902458190918,
+              "gap": 0.01191881724766325
+            },
+            {
+              "bin": 7,
+              "lo": 0.4666666666666667,
+              "hi": 0.5333333333333333,
+              "count": 27,
+              "accuracy": 0.6296296296296297,
+              "confidence": 0.5082250237464905,
+              "gap": 0.12140460588313917
+            },
+            {
+              "bin": 8,
+              "lo": 0.5333333333333333,
+              "hi": 0.6,
+              "count": 24,
+              "accuracy": 0.5,
+              "confidence": 0.5678475499153137,
+              "gap": 0.06784754991531372
+            },
+            {
+              "bin": 9,
+              "lo": 0.6,
+              "hi": 0.6666666666666666,
+              "count": 30,
+              "accuracy": 0.4,
+              "confidence": 0.6386212706565857,
+              "gap": 0.23862127065658567
+            },
+            {
+              "bin": 10,
+              "lo": 0.6666666666666666,
+              "hi": 0.7333333333333333,
+              "count": 28,
+              "accuracy": 0.7142857142857143,
+              "confidence": 0.7076739072799683,
+              "gap": 0.00661180700574604
+            },
+            {
+              "bin": 11,
+              "lo": 0.7333333333333333,
+              "hi": 0.8,
+              "count": 47,
+              "accuracy": 0.6808510638297872,
+              "confidence": 0.7696207165718079,
+              "gap": 0.08876965274202064
+            },
+            {
+              "bin": 12,
+              "lo": 0.8,
+              "hi": 0.8666666666666667,
+              "count": 57,
+              "accuracy": 0.8070175438596491,
+              "confidence": 0.8358743786811829,
+              "gap": 0.028856834821533783
+            },
+            {
+              "bin": 13,
+              "lo": 0.8666666666666667,
+              "hi": 0.9333333333333333,
+              "count": 85,
+              "accuracy": 0.8941176470588236,
+              "confidence": 0.9042553305625916,
+              "gap": 0.01013768350376798
+            },
+            {
+              "bin": 14,
+              "lo": 0.9333333333333333,
+              "hi": 1.0,
+              "count": 12309,
+              "accuracy": 0.9982939312698026,
+              "confidence": 0.9987223744392395,
+              "gap": 0.0004284431694369095
+            }
+          ]
+        },
+        "ece_reduction_pct": 84.7744873605891,
+        "nll_reduction_pct": 16.371795334055726
+      },
+      "resnet18_baseline": {
+        "label": "ResNet18 Baseline (P4 Checkpoint)",
+        "fitted_on": "grouped validation logits (7,860 samples)",
+        "evaluated_on": "official Test.csv logits (12,630 samples)",
+        "temperature": 0.9446823000907898,
+        "before": {
+          "temperature": 1.0,
+          "n_bins": 15,
+          "ece": 0.007418646850429277,
+          "mce": 0.8388686031103134,
+          "nll": 0.05785464495420456,
+          "accuracy": 0.9845605700712589,
+          "mean_confidence": 0.9908083081245422,
+          "bins": [
+            {
+              "bin": 0,
+              "lo": 0.0,
+              "hi": 0.06666666666666667,
+              "count": 0,
+              "accuracy": 0.0,
+              "confidence": 0.0,
+              "gap": 0.0
+            },
+            {
+              "bin": 1,
+              "lo": 0.06666666666666667,
+              "hi": 0.13333333333333333,
+              "count": 0,
+              "accuracy": 0.0,
+              "confidence": 0.0,
+              "gap": 0.0
+            },
+            {
+              "bin": 2,
+              "lo": 0.13333333333333333,
+              "hi": 0.2,
+              "count": 2,
+              "accuracy": 1.0,
+              "confidence": 0.16113139688968658,
+              "gap": 0.8388686031103134
+            },
+            {
+              "bin": 3,
+              "lo": 0.2,
+              "hi": 0.26666666666666666,
+              "count": 7,
+              "accuracy": 0.7142857142857143,
+              "confidence": 0.234626904129982,
+              "gap": 0.4796588101557323
+            },
+            {
+              "bin": 4,
+              "lo": 0.26666666666666666,
+              "hi": 0.3333333333333333,
+              "count": 8,
+              "accuracy": 0.375,
+              "confidence": 0.29480263590812683,
+              "gap": 0.08019736409187317
+            },
+            {
+              "bin": 5,
+              "lo": 0.3333333333333333,
+              "hi": 0.4,
+              "count": 19,
+              "accuracy": 0.15789473684210525,
+              "confidence": 0.3644742965698242,
+              "gap": 0.20657955972771896
+            },
+            {
+              "bin": 6,
+              "lo": 0.4,
+              "hi": 0.4666666666666667,
+              "count": 17,
+              "accuracy": 0.5294117647058824,
+              "confidence": 0.42840084433555603,
+              "gap": 0.10101092037032633
+            },
+            {
+              "bin": 7,
+              "lo": 0.4666666666666667,
+              "hi": 0.5333333333333333,
+              "count": 32,
+              "accuracy": 0.3125,
+              "confidence": 0.5024794340133667,
+              "gap": 0.1899794340133667
+            },
+            {
+              "bin": 8,
+              "lo": 0.5333333333333333,
+              "hi": 0.6,
+              "count": 34,
+              "accuracy": 0.35294117647058826,
+              "confidence": 0.5578907132148743,
+              "gap": 0.204949536744286
+            },
+            {
+              "bin": 9,
+              "lo": 0.6,
+              "hi": 0.6666666666666666,
+              "count": 20,
+              "accuracy": 0.55,
+              "confidence": 0.6278745532035828,
+              "gap": 0.07787455320358272
+            },
+            {
+              "bin": 10,
+              "lo": 0.6666666666666666,
+              "hi": 0.7333333333333333,
+              "count": 24,
+              "accuracy": 0.375,
+              "confidence": 0.6996819972991943,
+              "gap": 0.32468199729919434
+            },
+            {
+              "bin": 11,
+              "lo": 0.7333333333333333,
+              "hi": 0.8,
+              "count": 36,
+              "accuracy": 0.5833333333333334,
+              "confidence": 0.768077552318573,
+              "gap": 0.18474421898523963
+            },
+            {
+              "bin": 12,
+              "lo": 0.8,
+              "hi": 0.8666666666666667,
+              "count": 60,
+              "accuracy": 0.65,
+              "confidence": 0.8380177021026611,
+              "gap": 0.1880177021026611
+            },
+            {
+              "bin": 13,
+              "lo": 0.8666666666666667,
+              "hi": 0.9333333333333333,
+              "count": 72,
+              "accuracy": 0.6666666666666666,
+              "confidence": 0.9026216864585876,
+              "gap": 0.23595501979192102
+            },
+            {
+              "bin": 14,
+              "lo": 0.9333333333333333,
+              "hi": 1.0,
+              "count": 12299,
+              "accuracy": 0.9970729327587609,
+              "confidence": 0.9991105198860168,
+              "gap": 0.002037587127255991
+            }
+          ]
+        },
+        "after": {
+          "temperature": 0.9446823000907898,
+          "n_bins": 15,
+          "ece": 0.007839200287608962,
+          "mce": 0.8297821432352066,
+          "nll": 0.059419892728328705,
+          "accuracy": 0.9845605700712589,
+          "mean_confidence": 0.991593062877655,
+          "bins": [
+            {
+              "bin": 0,
+              "lo": 0.0,
+              "hi": 0.06666666666666667,
+              "count": 0,
+              "accuracy": 0.0,
+              "confidence": 0.0,
+              "gap": 0.0
+            },
+            {
+              "bin": 1,
+              "lo": 0.06666666666666667,
+              "hi": 0.13333333333333333,
+              "count": 0,
+              "accuracy": 0.0,
+              "confidence": 0.0,
+              "gap": 0.0
+            },
+            {
+              "bin": 2,
+              "lo": 0.13333333333333333,
+              "hi": 0.2,
+              "count": 2,
+              "accuracy": 1.0,
+              "confidence": 0.1702178567647934,
+              "gap": 0.8297821432352066
+            },
+            {
+              "bin": 3,
+              "lo": 0.2,
+              "hi": 0.26666666666666666,
+              "count": 6,
+              "accuracy": 0.6666666666666666,
+              "confidence": 0.24384619295597076,
+              "gap": 0.42282047371069587
+            },
+            {
+              "bin": 4,
+              "lo": 0.26666666666666666,
+              "hi": 0.3333333333333333,
+              "count": 7,
+              "accuracy": 0.42857142857142855,
+              "confidence": 0.30024242401123047,
+              "gap": 0.12832900456019808
+            },
+            {
+              "bin": 5,
+              "lo": 0.3333333333333333,
+              "hi": 0.4,
+              "count": 15,
+              "accuracy": 0.26666666666666666,
+              "confidence": 0.3649947941303253,
+              "gap": 0.09832812746365865
+            },
+            {
+              "bin": 6,
+              "lo": 0.4,
+              "hi": 0.4666666666666667,
+              "count": 18,
+              "accuracy": 0.3888888888888889,
+              "confidence": 0.4286653697490692,
+              "gap": 0.03977648086018032
+            },
+            {
+              "bin": 7,
+              "lo": 0.4666666666666667,
+              "hi": 0.5333333333333333,
+              "count": 28,
+              "accuracy": 0.2857142857142857,
+              "confidence": 0.504146158695221,
+              "gap": 0.21843187298093525
+            },
+            {
+              "bin": 8,
+              "lo": 0.5333333333333333,
+              "hi": 0.6,
+              "count": 38,
+              "accuracy": 0.3157894736842105,
+              "confidence": 0.5669872760772705,
+              "gap": 0.25119780239306
+            },
+            {
+              "bin": 9,
+              "lo": 0.6,
+              "hi": 0.6666666666666666,
+              "count": 20,
+              "accuracy": 0.6,
+              "confidence": 0.6357218027114868,
+              "gap": 0.03572180271148684
+            },
+            {
+              "bin": 10,
+              "lo": 0.6666666666666666,
+              "hi": 0.7333333333333333,
+              "count": 19,
+              "accuracy": 0.3157894736842105,
+              "confidence": 0.6975513696670532,
+              "gap": 0.3817618959828427
+            },
+            {
+              "bin": 11,
+              "lo": 0.7333333333333333,
+              "hi": 0.8,
+              "count": 31,
+              "accuracy": 0.5806451612903226,
+              "confidence": 0.7674040794372559,
+              "gap": 0.18675891814693324
+            },
+            {
+              "bin": 12,
+              "lo": 0.8,
+              "hi": 0.8666666666666667,
+              "count": 49,
+              "accuracy": 0.6122448979591837,
+              "confidence": 0.8364882469177246,
+              "gap": 0.22424334895854092
+            },
+            {
+              "bin": 13,
+              "lo": 0.8666666666666667,
+              "hi": 0.9333333333333333,
+              "count": 77,
+              "accuracy": 0.7142857142857143,
+              "confidence": 0.8995069861412048,
+              "gap": 0.18522127185549053
+            },
+            {
+              "bin": 14,
+              "lo": 0.9333333333333333,
+              "hi": 1.0,
+              "count": 12320,
+              "accuracy": 0.9962662337662338,
+              "confidence": 0.9992738962173462,
+              "gap": 0.0030076624511123917
+            }
+          ]
+        },
+        "ece_reduction_pct": -5.668869885016164,
+        "nll_reduction_pct": -2.7054833287165336
+      }
+    }
+  },
+  "best_model_diagnostics": {
+    "lowest_f1_classes": [
+      {
+        "class_id": 27,
+        "class_name": "Pedestrians",
+        "precision": 1.0,
+        "recall": 0.5,
+        "f1": 0.6666666666666666,
+        "support": 60
+      },
+      {
+        "class_id": 23,
+        "class_name": "Slippery road",
+        "precision": 0.8563218390804598,
+        "recall": 0.9933333333333333,
+        "f1": 0.9197530864197531,
+        "support": 150
+      },
+      {
+        "class_id": 29,
+        "class_name": "Bicycles crossing",
+        "precision": 0.8910891089108911,
+        "recall": 1.0,
+        "f1": 0.9424083769633508,
+        "support": 90
+      },
+      {
+        "class_id": 22,
+        "class_name": "Bumpy road",
+        "precision": 1.0,
+        "recall": 0.9333333333333333,
+        "f1": 0.9655172413793104,
+        "support": 120
+      },
+      {
+        "class_id": 30,
+        "class_name": "Beware ice/snow",
+        "precision": 0.9731543624161074,
+        "recall": 0.9666666666666667,
+        "f1": 0.9698996655518395,
+        "support": 150
+      }
+    ],
+    "top_confused_pairs": [
+      {
+        "actual": 27,
+        "actual_name": "Pedestrians",
+        "predicted": 23,
+        "predicted_name": "Slippery road",
+        "count": 20
+      },
+      {
+        "actual": 3,
+        "actual_name": "Speed limit 60",
+        "predicted": 2,
+        "predicted_name": "Speed limit 50",
+        "count": 9
+      },
+      {
+        "actual": 3,
+        "actual_name": "Speed limit 60",
+        "predicted": 5,
+        "predicted_name": "Speed limit 80",
+        "count": 8
+      },
+      {
+        "actual": 5,
+        "actual_name": "Speed limit 80",
+        "predicted": 2,
+        "predicted_name": "Speed limit 50",
+        "count": 8
+      },
+      {
+        "actual": 27,
+        "actual_name": "Pedestrians",
+        "predicted": 25,
+        "predicted_name": "Road work",
+        "count": 6
+      },
+      {
+        "actual": 11,
+        "actual_name": "Right-of-way intersection",
+        "predicted": 30,
+        "predicted_name": "Beware ice/snow",
+        "count": 4
+      },
+      {
+        "actual": 27,
+        "actual_name": "Pedestrians",
+        "predicted": 29,
+        "predicted_name": "Bicycles crossing",
+        "count": 4
+      },
+      {
+        "actual": 35,
+        "actual_name": "Ahead only",
+        "predicted": 34,
+        "predicted_name": "Turn left ahead",
+        "count": 4
+      },
+      {
+        "actual": 5,
+        "actual_name": "Speed limit 80",
+        "predicted": 1,
+        "predicted_name": "Speed limit 30",
+        "count": 3
+      },
+      {
+        "actual": 11,
+        "actual_name": "Right-of-way intersection",
+        "predicted": 23,
+        "predicted_name": "Slippery road",
+        "count": 3
+      }
+    ]
+  },
+  "figures": {
+    "model_comparison": "C:\\laragon\\www\\TUGAS Deep Learning\\outputs\\p5_final_cuda_grouped\\figures\\fig_p5_model_comparison.png",
+    "training_curves": "C:\\laragon\\www\\TUGAS Deep Learning\\outputs\\p5_final_cuda_grouped\\figures\\fig_p5_training_curves_compare.png",
+    "confusion_matrix": "C:\\laragon\\www\\TUGAS Deep Learning\\outputs\\p5_final_cuda_grouped\\figures\\fig_p5_test_confusion_matrix.png",
+    "per_class_f1": "C:\\laragon\\www\\TUGAS Deep Learning\\outputs\\p5_final_cuda_grouped\\figures\\fig_p5_test_per_class_f1.png",
+    "test_examples": "C:\\laragon\\www\\TUGAS Deep Learning\\outputs\\p5_final_cuda_grouped\\figures\\fig_p5_test_examples.png",
+    "calibration": "C:\\laragon\\www\\TUGAS Deep Learning\\outputs\\p5_final_cuda_grouped\\figures\\fig_p5_calibration_reliability.png"
+  },
+  "p4_baseline_ckpt_sha256": "128d52bc2d03d4154711a26e59b59e0bbb0b5c4019974095a9241e246b6ac24b"
+}

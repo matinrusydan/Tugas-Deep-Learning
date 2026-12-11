@@ -1,0 +1,119 @@
+{
+  "model_key": "resnet18_focal_loss",
+  "correct": [
+    {
+      "path": "Test/00000.png",
+      "actual": 16,
+      "predicted": 16,
+      "confidence": 1.0,
+      "correct": true
+    },
+    {
+      "path": "Test/00001.png",
+      "actual": 1,
+      "predicted": 1,
+      "confidence": 0.9953800439834595,
+      "correct": true
+    },
+    {
+      "path": "Test/00002.png",
+      "actual": 38,
+      "predicted": 38,
+      "confidence": 0.9998044371604919,
+      "correct": true
+    },
+    {
+      "path": "Test/00003.png",
+      "actual": 33,
+      "predicted": 33,
+      "confidence": 0.9999985694885254,
+      "correct": true
+    },
+    {
+      "path": "Test/00004.png",
+      "actual": 11,
+      "predicted": 11,
+      "confidence": 0.9999841451644897,
+      "correct": true
+    },
+    {
+      "path": "Test/00005.png",
+      "actual": 38,
+      "predicted": 38,
+      "confidence": 0.9996566772460938,
+      "correct": true
+    },
+    {
+      "path": "Test/00006.png",
+      "actual": 18,
+      "predicted": 18,
+      "confidence": 0.9999076128005981,
+      "correct": true
+    },
+    {
+      "path": "Test/00007.png",
+      "actual": 12,
+      "predicted": 12,
+      "confidence": 0.9999973773956299,
+      "correct": true
+    }
+  ],
+  "incorrect": [
+    {
+      "path": "Test/00114.png",
+      "actual": 30,
+      "predicted": 31,
+      "confidence": 0.6991434693336487,
+      "correct": false
+    },
+    {
+      "path": "Test/00237.png",
+      "actual": 30,
+      "predicted": 20,
+      "confidence": 0.9096280336380005,
+      "correct": false
+    },
+    {
+      "path": "Test/00339.png",
+      "actual": 22,
+      "predicted": 23,
+      "confidence": 0.8418810367584229,
+      "correct": false
+    },
+    {
+      "path": "Test/00492.png",
+      "actual": 4,
+      "predicted": 2,
+      "confidence": 0.7771374583244324,
+      "correct": false
+    },
+    {
+      "path": "Test/00496.png",
+      "actual": 30,
+      "predicted": 11,
+      "confidence": 0.9961144924163818,
+      "correct": false
+    },
+    {
+      "path": "Test/00499.png",
+      "actual": 40,
+      "predicted": 8,
+      "confidence": 0.5981029272079468,
+      "correct": false
+    },
+    {
+      "path": "Test/00513.png",
+      "actual": 22,
+      "predicted": 23,
+      "confidence": 0.4466041028499603,
+      "correct": false
+    },
+    {
+      "path": "Test/00550.png",
+      "actual": 4,
+      "predicted": 5,
+      "confidence": 0.25092655420303345,
+      "correct": false
+    }
+  ]
+}

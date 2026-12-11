@@ -2,7 +2,9 @@
 
 **Topik:** Traffic Sign Classification menggunakan GTSRB (German Traffic Sign Recognition Benchmark)
 **Mata Kuliah:** Deep Learning
-**Anggota:** Matin Rusydan (237006030) — *[tambahkan anggota lain bila ada]*
+**Anggota Kelompok:**
+- Matin Rusydan (237006030)
+- Amelia Dwi Ningsih (237006015)
 
 ---
 
@@ -47,7 +49,7 @@ TUGAS Deep Learning/
 ├── data/                     # Dataset GTSRB (tidak di-commit)
 ├── models/                   # Bobot model tersimpan (.pth, tidak di-commit)
 ├── notebooks/
-│   └── gtsrb_classification.ipynb   # Notebook utama (EDA → modelling → evaluasi → autopilot)
+│   └── gtsrb_classification.ipynb   # EDA dan arsip eksperimen; ringkasan hasil P5 tersimpan
 ├── outputs/                  # Plot, metrik, laporan hasil (di-commit)
 ├── paper/                    # Paper format IEEE (LaTeX + PDF + DOCX)
 │   ├── main.tex
@@ -189,7 +191,7 @@ powershell -ExecutionPolicy Bypass -File paper\build.ps1
 
 ## 8. Deliverables
 
-- [x] Notebook eksperimen lengkap (`notebooks/gtsrb_classification.ipynb`)
+- [x] Notebook EDA, eksperimen historis, dan ringkasan hasil P5 (`notebooks/gtsrb_classification.ipynb`)
 - [x] Modul pendukung (`src/gtsrb_dataset.py`)
 - [x] Model terlatih (`models/`)
 - [x] Plot & metrik evaluasi (`outputs/`)
